@@ -1,0 +1,349 @@
+{
+  "published_at": "2026-11-29T18:40:13.461989+00:00",
+  "story_count": 10,
+  "stories": [
+    {
+      "rank": 1,
+      "headline": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "summary": "Israeli political rivals Netanyahu and Eisenkot have held talks exploring a potential unity government but have not scheduled additional meetings. The discussions represent an attempt to bridge differences between their factions, though the lack of planned follow-up conversations suggests significant gaps remain in their negotiations.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government"
+        }
+      ],
+      "source_count": 17,
+      "regions": [
+        "Africa",
+        "Australia",
+        "Canada",
+        "Europe",
+        "Germany",
+        "India",
+        "Indonesia",
+        "Middle East",
+        "Pakistan",
+        "Southeast Asia",
+        "Thailand",
+        "UK",
+        "US"
+      ],
+      "score": 0.849,
+      "mentions": 22,
+      "diversity": 7
+    },
+    {
+      "rank": 2,
+      "headline": "What voters in Madrid say they want from Spain’s election",
+      "summary": "Madrid voters prioritize housing affordability, economic stability, and immigration policy as Spain heads toward an election with potential for significant political shifts. The contest reflects broader European tensions between traditional parties and rising right-wing movements, with turnout suggesting high civic engagement despite polarization.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/spain-elections-voters-come-out-in-historic-numbers-as-right-wing-bloc-eyes-victory/live-80088854?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 9,
+      "regions": [
+        "Brazil",
+        "Canada",
+        "Germany",
+        "India",
+        "Middle East",
+        "Pakistan",
+        "Southeast Asia",
+        "US",
+        "Ukraine"
+      ],
+      "score": 0.718,
+      "mentions": 13,
+      "diversity": 6
+    },
+    {
+      "rank": 3,
+      "headline": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "summary": "Pakistan is deploying troops to Saudi Arabia as part of a defense agreement, responding to recent attacks by Houthi militants on Saudi infrastructure including the Riyadh airport and energy facilities. The move strengthens the security partnership between the two countries as Saudi Arabia faces ongoing threats from the Iran-backed group.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/pakistan-confirms-saudi-arabia-troop-deployment-under-defense-pact/a-80091629?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks"
+        }
+      ],
+      "source_count": 8,
+      "regions": [
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Indonesia",
+        "Middle East",
+        "Southeast Asia",
+        "US"
+      ],
+      "score": 0.6856,
+      "mentions": 14,
+      "diversity": 6
+    },
+    {
+      "rank": 4,
+      "headline": "Antonelli wins in Qatar despite offering victory to Russell",
+      "summary": "Antonelli wins the Qatar Grand Prix after offering his victory to teammate Russell earlier in the race, a gesture Russell ultimately cannot capitalize on due to race incidents. Debris from an earlier collision removes Russell from contention while Piastri secures another podium finish, continuing his consistent performance this season.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/sport/formula1/articles/c3pw4v8z9p2yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/sports/2026/11/29/f1-champ-antonelli-wins-dramatic-qatar-gp-as-debris-dashes-russells-hopes?traffic_source=rss"
+        },
+        {
+          "name": "ABC News Australia",
+          "link": "https://www.abc.net.au/news/2026-11-30/f1-live-qatar-grand-prix-oscar-piastri-george-russell/106998758"
+        }
+      ],
+      "source_count": 4,
+      "regions": [
+        "Australia",
+        "Middle East",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.5597,
+      "mentions": 5,
+      "diversity": 4
+    },
+    {
+      "rank": 5,
+      "headline": "Switzerland votes to ease strict arms export rules",
+      "summary": "Swiss voters narrowly approve easing restrictions on weapons exports, allowing the country to sell arms to NATO allies and other nations meeting certain conditions. The referendum marks a significant shift for Switzerland, which has maintained strict export controls for decades as part of its traditional neutrality policy.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/neutral-switzerland-narrowly-votes-to-ease-weapons-export-rules/a-80089598?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/5aefef8f-a0f8-4345-8b51-3b2fd07893ef?syn-25a6b1a6=1"
+        }
+      ],
+      "source_count": 7,
+      "regions": [
+        "Canada",
+        "Germany",
+        "Hong Kong",
+        "Southeast Asia",
+        "Thailand",
+        "UK"
+      ],
+      "score": 0.5188,
+      "mentions": 7,
+      "diversity": 4
+    },
+    {
+      "rank": 6,
+      "headline": "The Beach Boys co-founder Mike Love dies aged 85",
+      "summary": "Mike Love, who co-founded The Beach Boys and sang lead vocals on many of their biggest hits, has died at 85. His decades-long career with the band made him one of the most recognizable voices in popular music, though his tenure was marked by creative tensions and legal disputes with bandmates.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/mike-love-beach-boys-co-founder-has-died-aged-85/a-80089029?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "UK",
+        "US"
+      ],
+      "score": 0.4851,
+      "mentions": 6,
+      "diversity": 3
+    },
+    {
+      "rank": 7,
+      "headline": "SpaceX rejects Washington Post report Iran used Elon Musk’s Starlink to attack US",
+      "summary": "SpaceX and U.S. officials deny a Washington Post report claiming Iran used Starlink satellite internet to coordinate attacks on American forces. The dispute centers on whether Iran gained access to Starlink's network and, if so, whether the company or government could have prevented such use.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3376209/spacex-rejects-washington-post-report-iran-used-elon-musks-starlink-attack-us"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/iran-used-starlink-in-attacks-on-us-forces-report/article71756732.ece"
+        },
+        {
+          "name": "The Express Tribune",
+          "link": "https://tribune.com.pk/story/2643003/us-disputes-report-alleging-iranian-military-used-starlink-during-operations-against-american-forces"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "Pakistan",
+        "Southeast Asia",
+        "Ukraine"
+      ],
+      "score": 0.4455,
+      "mentions": 7,
+      "diversity": 5
+    },
+    {
+      "rank": 8,
+      "headline": "Taiwan's local elections could have big impact on geopolitics across the region",
+      "summary": "Taiwan's local elections test voter sentiment on economic issues and cross-strait relations ahead of the 2028 presidential race, with results likely influencing which party candidates emerge as frontrunners. The opposition KMT retained control of Taipei but lost ground in other regions, signaling potential shifts in how Taiwanese voters view their major political parties' approaches to governance and China relations.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/china/politics/article/3376196/taiwan-elections-kmt-faces-reckoning-after-setbacks-cloud-2028-bid"
+        },
+        {
+          "name": "Nikkei Asia",
+          "link": "https://asia.nikkei.com/politics/taiwan-s-kmt-holds-taipei-mayorships-suffers-shock-defeat-in-central-city"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Hong Kong",
+        "Japan",
+        "US"
+      ],
+      "score": 0.4211,
+      "mentions": 7,
+      "diversity": 2
+    },
+    {
+      "rank": 9,
+      "headline": "Myanmar air raids kill at least 70 civilians, including children",
+      "summary": "Myanmar's military conducted airstrikes over the weekend that killed at least 70 civilians, with attacks reported at a wedding venue and market in areas controlled by opposition groups. The death toll continues to emerge as rescue efforts proceed in regions where the military has escalated operations against armed opposition forces.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/asia/southeast-asia/article/3376190/50-dead-following-myanmar-weekend-air-strikes-wedding-venue-market"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/myanmar-opposition-groups-report-more-than-70-killed-in-military-airstrikes/article71758312.ece"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Hong Kong",
+        "India",
+        "Indonesia",
+        "Middle East",
+        "Southeast Asia",
+        "Thailand"
+      ],
+      "score": 0.3584,
+      "mentions": 6,
+      "diversity": 4
+    },
+    {
+      "rank": 10,
+      "headline": "‘War can end tomorrow’: Saudi-led coalition urges Houthis to join UN plan",
+      "summary": "The Saudi-led coalition has proposed a United Nations plan to end the Yemen conflict and called on the Houthis to participate in negotiations to implement it. The coalition's statement suggests that accepting this framework could resolve the nearly decade-long war that has displaced millions and created a humanitarian crisis.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss"
+        },
+        {
+          "name": "The Express Tribune",
+          "link": "https://tribune.com.pk/story/2642949/saudi-led-coalition-says-it-intercepted-three-houthi-missiles-vows-response"
+        },
+        {
+          "name": "Middle East Eye",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition"
+        }
+      ],
+      "source_count": 4,
+      "regions": [
+        "Middle East",
+        "Pakistan",
+        "Southeast Asia"
+      ],
+      "score": 0.3439,
+      "mentions": 4,
+      "diversity": 3
+    }
+  ]
+}
