@@ -1,147 +1,258 @@
 {
-  "published_at": "2026-11-30T23:16:33.188145+00:00",
+  "published_at": "2026-12-02T07:47:30.758217+00:00",
   "story_count": 10,
   "stories": [
     {
       "rank": 1,
-      "headline": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-      "summary": "Spain's conservative People's Party, which won the most seats in recent elections, is now pursuing coalition negotiations after the outgoing prime minister stepped down as party leader. The right-wing bloc seeks to form a majority government from a fragmented parliament where no single party holds an outright majority.",
+      "headline": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+      "summary": "Nvidia CEO Jensen Huang testified before US lawmakers in a closed-door hearing about his past personal relationship with a woman later identified as a Chinese intelligence operative, with Republicans claiming he gave evasive answers and demonstrated willful disregard for security risks. Huang maintained that he did not believe the relationship involved espionage and stated he had not disclosed secrets during the affair.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-palestine-just-lose-its-staunchest-supporter-in-europe?traffic_source=rss"
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/us-lawmakers-react-to-jensen-huang-closed-door-testimony?traffic_source=rss"
         },
         {
-          "name": "NPR News",
-          "link": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping"
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/nvidia-ceo-jensen-huang-grilled-by-us-lawmakers-over-china-links/a-80112862?maca=en-rss-en-all-1573-xml-mrss"
         }
       ],
-      "source_count": 22,
+      "source_count": 17,
       "regions": [
         "Africa",
         "Australia",
         "Canada",
-        "Eastern Europe",
+        "Germany",
+        "Global",
+        "Hong Kong",
+        "India",
+        "Indonesia",
+        "Japan",
+        "Middle East",
+        "North Africa",
+        "South America",
+        "Southeast Asia",
+        "Thailand",
+        "UK",
+        "US"
+      ],
+      "score": 0.7444,
+      "mentions": 31,
+      "diversity": 10
+    },
+    {
+      "rank": 2,
+      "headline": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+      "summary": "Warren Buffett, the longtime chief of Berkshire Hathaway whose investment strategies made him one of the world's wealthiest people, has died at age 96. He had committed the vast majority of his fortune to philanthropic causes, particularly through the Bill & Melinda Gates Foundation, reshaping how billionaires approach wealth distribution.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/economy/2026/12/2/business-leaders-pay-tribute-to-legendary-investor-warren-buffett?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 18,
+      "regions": [
+        "Australia",
+        "Canada",
         "Europe",
         "Germany",
         "Global",
+        "Hong Kong",
         "India",
         "Indonesia",
-        "Mexico",
+        "Japan",
         "Middle East",
         "Pakistan",
         "South Africa",
         "South America",
         "Southeast Asia",
-        "Thailand",
         "UK",
         "US",
-        "Ukraine"
+        "West Africa"
       ],
-      "score": 0.7965,
-      "mentions": 41,
-      "diversity": 9
-    },
-    {
-      "rank": 2,
-      "headline": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-      "summary": "Nvidia CEO Jensen Huang faces congressional scrutiny over the company's compliance with US export controls on advanced chips, particularly regarding sales to China. His testimony comes as the US government escalates warnings about investment risks in China and Nvidia itself introduces new compliance measures to navigate increasingly complex restrictions on semiconductor technology exports.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss"
-        },
-        {
-          "name": "Financial Times",
-          "link": "https://www.ft.com/content/694649bf-6a63-4159-8aa4-51f06c3c5054?syn-25a6b1a6=1"
-        }
-      ],
-      "source_count": 10,
-      "regions": [
-        "Australia",
-        "Hong Kong",
-        "India",
-        "Middle East",
-        "Southeast Asia",
-        "Thailand",
-        "UK"
-      ],
-      "score": 0.6668,
-      "mentions": 18,
-      "diversity": 6
+      "score": 0.7397,
+      "mentions": 34,
+      "diversity": 10
     },
     {
       "rank": 3,
-      "headline": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
-      "summary": "The International Criminal Court is prosecuting former Philippine president Rodrigo Duterte for crimes against humanity, stemming from his drug war campaign that resulted in thousands of deaths between 2016 and 2022. Duterte has pleaded not guilty, while prosecutors argue the killings constituted a systematic attack on civilians rather than legitimate law enforcement.",
+      "headline": "N Korea’s Kim pledges ‘most special’ ties with China in talks with Xi",
+      "summary": "North Korea's leader Kim Jong-un met with China's Xi Jinping and emphasized that strengthening relations with China represents his country's top strategic priority. The visit signals North Korea's commitment to its closest ally as regional tensions and international sanctions persist.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/videos/c6wy45jpp0gxo?at_medium=RSS&at_campaign=rss"
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi?traffic_source=rss"
         },
         {
-          "name": "NPR News",
-          "link": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice"
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/china/diplomacy/article/3376544/xi-jinping-pledges-closer-party-ties-north-korea-during-kim-jong-uns-historic-visit"
         },
         {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/former-philippine-president-duterte-pleads-not-guilty-at-his-icc-trial-over-killings-during-his-war-on-drugs/a-80094935?maca=en-rss-en-all-1573-xml-mrss"
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/north-koreas-kim-tells-xi-ties-with-china-are-first-strategic-task/article71768003.ece"
         }
       ],
       "source_count": 11,
       "regions": [
+        "Africa",
+        "Australia",
         "Canada",
-        "Germany",
+        "Europe",
+        "Global",
+        "Hong Kong",
         "India",
-        "Indonesia",
         "Japan",
-        "North Africa",
-        "Pakistan",
-        "South Africa",
-        "Thailand",
-        "UK",
-        "US"
+        "Middle East",
+        "Thailand"
       ],
-      "score": 0.6055,
-      "mentions": 13,
-      "diversity": 7
+      "score": 0.6363,
+      "mentions": 19,
+      "diversity": 9
     },
     {
       "rank": 4,
-      "headline": "Estonia's border shutdown with Russia poses dilemma for families",
-      "summary": "Estonia is closing its border with Russia, citing concerns about alleged sabotage plots and the broader security threat posed by Russia's invasion of Ukraine. The closure separates families with ties across the border and deepens the diplomatic rift between the two countries.",
+      "headline": "Sir Michael Caine 'blew the doors off life': Royal Family leads tributes to acting legend",
+      "summary": "Sir Michael Caine, a prominent British actor known for roles spanning decades of cinema, has died, prompting tributes from the Royal Family and entertainment world. His career demonstrated remarkable range, from dramatic performances to iconic supporting roles, establishing him as a defining figure in both British and Hollywood film history.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift?traffic_source=rss"
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/tributes-flow-for-michael-caine-dead-at-93?traffic_source=rss"
         },
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/estonia-shuts-border-with-russia-over-alleged-russian-sabotage-plot/a-80102441?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/oscar-winner-michael-caine-dies-aged-93/a-80110632?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 9,
+      "regions": [
+        "Canada",
+        "Germany",
+        "Hong Kong",
+        "Middle East",
+        "New Zealand",
+        "South Africa",
+        "South America",
+        "UK",
+        "US"
+      ],
+      "score": 0.5532,
+      "mentions": 14,
+      "diversity": 7
+    },
+    {
+      "rank": 5,
+      "headline": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
+      "summary": "Russian missile strikes on Kyiv during daylight hours have killed at least five to six people and damaged civilian infrastructure including the British Ambassador's residence. The attacks represent a continuation of Russia's sustained campaign against Ukraine's capital, targeting both residential areas and diplomatic facilities.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/inside-europes-efforts-to-tackle-russias-shadow-fleet/article71767810.ece"
+        },
+        {
+          "name": "The Globe and Mail",
+          "link": "https://www.theglobeandmail.com/world/article-russia-ukraine-attacks/"
+        }
+      ],
+      "source_count": 8,
+      "regions": [
+        "Canada",
+        "Europe",
+        "India",
+        "Russia",
+        "Southeast Asia",
+        "Thailand",
+        "UK",
+        "Ukraine"
+      ],
+      "score": 0.436,
+      "mentions": 23,
+      "diversity": 4
+    },
+    {
+      "rank": 6,
+      "headline": "India wants a bigger parliament – but who wins, who loses?",
+      "summary": "India's government moves to expand parliament by increasing Lok Sabha seats from 543 to 1,280, with seat reapportionment based on the 2021 census that is expected to shift representation toward faster-growing southern and western states. The redistricting could reduce the opposition's foothold in slower-growing regions while giving the ruling BJP advantages in areas of demographic growth, reshaping India's electoral map for decades.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/opinions/2026/12/2/indias-delimitation-bill-is-a-blueprint-for-permanent-bjp-rule?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/india-news-rajya-sabha-debates-parliament-expansion-after-lok-sabha-nod/live-80112968?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 4,
+      "regions": [
+        "Asia-Pacific",
+        "Germany",
+        "Middle East",
+        "UK"
+      ],
+      "score": 0.429,
+      "mentions": 4,
+      "diversity": 3
+    },
+    {
+      "rank": 7,
+      "headline": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case",
+      "summary": "Senate Democrats reelect Chuck Schumer as their majority leader, securing his position despite internal pressure from colleagues seeking change in party direction. The Supreme Court prepares to hear arguments on a gun law case that will shape Second Amendment protections in the coming term.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/schumer-wins-another-term-as-senate-democratic-leader/a-80109870?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/01/us/politics/schumer-majority-leader-insider.html"
         }
       ],
       "source_count": 8,
@@ -149,223 +260,111 @@
         "Canada",
         "Germany",
         "Hong Kong",
-        "India",
-        "Middle East",
-        "Russia",
+        "Pakistan",
         "Southeast Asia",
-        "UK"
+        "US"
       ],
-      "score": 0.5878,
+      "score": 0.419,
       "mentions": 9,
-      "diversity": 6
+      "diversity": 5
     },
     {
-      "rank": 5,
-      "headline": "Court rejects Sarkozy appeal in Libya campaign financing case",
-      "summary": "France's appeals court has upheld a five-year prison sentence against former president Nicolas Sarkozy for illegally financing his 2007 reelection campaign with money from Libya. The conviction stems from a conspiracy to conceal the origin of campaign funds allegedly provided by Muammar Gaddafi's regime, with Sarkozy now able to pursue a final appeal to France's highest court.",
+      "rank": 8,
+      "headline": "Suspicious package investigated at RAF Molesworth",
+      "summary": "A suspicious package discovered at RAF Molesworth, a British air base hosting U.S. military operations, prompted an investigation by security personnel. Military authorities determined the package posed no threat after examining it.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cm3wg78j8qdwo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/uk-no-threat-after-suspicious-package-found-at-us-run-air-base/a-80112064?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
           "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/europe/article/3376319/former-french-president-sarkozy-could-return-jail-over-alleged-libya-deal"
-        }
-      ],
-      "source_count": 9,
-      "regions": [
-        "Africa",
-        "Canada",
-        "Germany",
-        "Hong Kong",
-        "India",
-        "Pakistan",
-        "Southeast Asia",
-        "UK"
-      ],
-      "score": 0.5802,
-      "mentions": 9,
-      "diversity": 6
-    },
-    {
-      "rank": 6,
-      "headline": "Board of Peace officials due to brief Trump on Gaza stabilization force",
-      "summary": "Officials from the Board of Peace plan to present Trump with details about a proposed international stabilization force for Gaza, as discussions advance on potential foreign peacekeeper deployment. Israel has approved a limited international presence, with foreign personnel potentially entering Gaza as early as January.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss"
-        },
-        {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/united-states-canada/article/3376349/board-peace-officials-are-briefing-trump-and-un-gaza-developments"
-        },
-        {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/foreign-peacekeepers-expected-to-enter-gaza-as-soon-as-january-sources-say/article71762525.ece"
-        }
-      ],
-      "source_count": 9,
-      "regions": [
-        "Australia",
-        "Canada",
-        "Hong Kong",
-        "India",
-        "Indonesia",
-        "Middle East",
-        "Pakistan",
-        "Southeast Asia"
-      ],
-      "score": 0.5456,
-      "mentions": 11,
-      "diversity": 6
-    },
-    {
-      "rank": 7,
-      "headline": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
-      "summary": "Lebanon has arrested a former Syrian general sought for his alleged role in coordinating chemical weapons attacks during Syria's civil war, particularly the 2013 Ghouta incident that killed hundreds of civilians. The arrest marks a rare enforcement action against a senior Assad-era official and reflects ongoing international efforts to pursue accountability for documented war crimes.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss"
-        },
-        {
-          "name": "NPR News",
-          "link": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice"
+          "link": "https://www.scmp.com/news/world/europe/article/3376491/uk-investigates-suspicious-package-airbase-used-us-forces"
         }
       ],
       "source_count": 5,
       "regions": [
-        "Middle East",
+        "Canada",
+        "Germany",
+        "Hong Kong",
         "Southeast Asia",
-        "UK",
-        "US"
+        "UK"
       ],
-      "score": 0.5309,
+      "score": 0.3856,
       "mentions": 5,
       "diversity": 4
     },
     {
-      "rank": 8,
-      "headline": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
-      "summary": "UK officials are expressing concern that artificial intelligence development is accelerating beyond the pace at which safety measures can keep up, prompting calls for coordinated global safeguards. Companies like Anthropic are already adjusting their release schedules to prioritize safety work, reflecting growing recognition across industry and government that the technology requires deliberate oversight.",
+      "rank": 9,
+      "headline": "Lebanese soldier killed during Hezbollah protests",
+      "summary": "A Lebanese soldier dies during street demonstrations in which Hezbollah supporters block roads to protest a weapons case against the organization. The incident reflects deepening tensions between Lebanon's government, which is taking a firmer stance on Hezbollah, and the group's supporters mobilizing in response.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/lebanese-soldier-killed-during-hezbollah-protests?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/lebanon-hezbollah-protesters-block-roads-over-weapons-case/a-80112514?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/lebanon-government-hardens-stance-on-hezbollah-despite-street-protests/article71767683.ece"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Germany",
+        "India",
+        "Middle East"
+      ],
+      "score": 0.3606,
+      "mentions": 3,
+      "diversity": 3
+    },
+    {
+      "rank": 10,
+      "headline": "'Gnarly' storm causes flash flooding and rescues across southern California",
+      "summary": "A severe atmospheric river storm moves through Southern California, triggering flash floods, mudslides, and multiple water rescues across the region. At least one person is reported missing and feared dead as heavy rainfall continues to threaten communities with life-threatening conditions.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology?traffic_source=rss"
-        },
-        {
-          "name": "Financial Times",
-          "link": "https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1"
-        }
-      ],
-      "source_count": 5,
-      "regions": [
-        "Hong Kong",
-        "Middle East",
-        "Southeast Asia",
-        "UK"
-      ],
-      "score": 0.5206,
-      "mentions": 7,
-      "diversity": 4
-    },
-    {
-      "rank": 9,
-      "headline": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
-      "summary": "North Korea's Kim Jong Un will make his first state visit to China at Xi Jinping's invitation, marking a significant diplomatic engagement between the two allies. The visit reflects efforts to reinforce their bilateral relationship amid broader regional tensions and shifting international dynamics.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "NPR News",
-          "link": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit"
+          "link": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/california-storm-at-least-one-person-missing-feared-dead/a-80112786?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/china/diplomacy/article/3376313/north-korean-leader-kim-jong-uns-china-trip-linked-xi-trump-summit"
+          "name": "The Globe and Mail",
+          "link": "https://www.theglobeandmail.com/world/article-storm-southern-california-rains-flood-watch/"
         }
       ],
-      "source_count": 9,
+      "source_count": 6,
       "regions": [
         "Canada",
-        "Europe",
         "Germany",
-        "Hong Kong",
-        "India",
-        "Japan",
-        "US",
-        "Ukraine"
-      ],
-      "score": 0.5052,
-      "mentions": 9,
-      "diversity": 4
-    },
-    {
-      "rank": 10,
-      "headline": "Can Eisenkot break Israel’s political deadlock?",
-      "summary": "Former Israeli military chief Gadi Eisenkot has rejected Prime Minister Netanyahu's coalition offer, citing an impasse in unity negotiations between their parties. His refusal signals continued fragmentation in Israeli politics as the country navigates security tensions, including reported recent developments regarding Iran.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/inside-story/2026/11/30/can-eisenkot-break-israels-political-deadlock?traffic_source=rss"
-        },
-        {
-          "name": "The Express Tribune",
-          "link": "https://tribune.com.pk/story/2643113/us-military-says-it-destroyed-iranian-drone-boat-trying-to-lay-mines-in-strait-of-hormuz"
-        },
-        {
-          "name": "Middle East Eye",
-          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/netanyahu-reportedly-step-away-iran-attack-last-week"
-        }
-      ],
-      "source_count": 9,
-      "regions": [
-        "Africa",
-        "Middle East",
-        "North Africa",
-        "Pakistan",
-        "South Africa",
-        "South America",
+        "New Zealand",
         "Southeast Asia",
-        "Thailand"
+        "Thailand",
+        "UK"
       ],
-      "score": 0.4774,
-      "mentions": 11,
-      "diversity": 5
+      "score": 0.3587,
+      "mentions": 7,
+      "diversity": 4
     }
   ]
 }
