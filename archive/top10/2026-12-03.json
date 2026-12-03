@@ -1,0 +1,354 @@
+{
+  "published_at": "2026-12-03T12:28:16.226126+00:00",
+  "story_count": 10,
+  "stories": [
+    {
+      "rank": 1,
+      "headline": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+      "summary": "A woman suspected of espionage sought employment at Nvidia through the company's CEO Jensen Huang, according to a U.S. lawmaker's statement during congressional scrutiny of the chipmaker. The incident has drawn attention to security vulnerabilities in tech hiring and broader concerns about protecting advanced AI technology from foreign intelligence efforts.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake?traffic_source=rss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html"
+        }
+      ],
+      "source_count": 12,
+      "regions": [
+        "Canada",
+        "Europe",
+        "Global",
+        "Hong Kong",
+        "India",
+        "Japan",
+        "Middle East",
+        "Southeast Asia",
+        "Thailand",
+        "UK",
+        "US"
+      ],
+      "score": 0.7636,
+      "mentions": 25,
+      "diversity": 7
+    },
+    {
+      "rank": 2,
+      "headline": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "summary": "Russia conducted multiple strikes across Kyiv, targeting civilian infrastructure including a shopping center and opera house, resulting in deaths and injuries. Germany summoned Russia's ambassador over damage to its embassy in the city, while the attacks triggered broader diplomatic tensions amid the ongoing conflict.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/germany-news-merkel-issues-warning-about-likely-afd-state-premier/live-80126284?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html"
+        }
+      ],
+      "source_count": 14,
+      "regions": [
+        "Africa",
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "North Africa",
+        "Russia",
+        "Southeast Asia",
+        "Thailand",
+        "UK",
+        "US",
+        "Ukraine"
+      ],
+      "score": 0.7417,
+      "mentions": 31,
+      "diversity": 7
+    },
+    {
+      "rank": 3,
+      "headline": "Six Israeli MPs defect from Bennett’s party, enter talks with Eisenkot",
+      "summary": "Six Israeli MPs from Naftali Bennett's party are negotiating with Gadi Eisenkot's political bloc, seeking to shift the balance in Israel's coalition negotiations. Bennett's refusal to join a government that includes Arab-led parties has pushed these MPs elsewhere, complicating efforts to build an alternative to Prime Minister Netanyahu's government.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/former-israeli-prime-minister-naftali-bennett-rejects-a-government-reliant-on-an-arab-led-bloc-complicating-gadi-eisenkot-s-bid-to-oust-netanyahu/a-80124488?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html"
+        }
+      ],
+      "source_count": 9,
+      "regions": [
+        "Africa",
+        "Canada",
+        "Germany",
+        "India",
+        "Middle East",
+        "Southeast Asia",
+        "Thailand",
+        "US"
+      ],
+      "score": 0.6249,
+      "mentions": 10,
+      "diversity": 6
+    },
+    {
+      "rank": 4,
+      "headline": "India’s electoral overhaul: Will Muslims, marginalised groups lose out?",
+      "summary": "India's parliament has approved bills to expand the legislature and redraw electoral district boundaries, a process called delimitation that will reshape representation across the country. The redrawing coincides with proposed women's quotas in parliament and raises concerns among opposition parties and minority groups that boundary changes could dilute Muslim and marginalized communities' electoral influence.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/features/2026/12/3/indias-electoral-overhaul-will-muslims-marginalised-groups-lose-out?traffic_source=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/india-rajya-sabha-approves-delimitation-bill-after-fiery-debate/live-80125171?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Germany",
+        "Hong Kong",
+        "Middle East",
+        "Southeast Asia",
+        "US"
+      ],
+      "score": 0.6032,
+      "mentions": 5,
+      "diversity": 5
+    },
+    {
+      "rank": 5,
+      "headline": "Tech companies issue urgent call for advanced security over AI threat",
+      "summary": "Tech companies and U.S. officials are calling for widespread adoption of post-quantum encryption to protect data against threats posed by advancing artificial intelligence and quantum computing capabilities. The push reflects concerns that current encryption methods may become vulnerable as AI and quantum technologies develop, prompting organizations to upgrade their security infrastructure now.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning?traffic_source=rss"
+        },
+        {
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Canada",
+        "Middle East",
+        "South Africa",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.502,
+      "mentions": 7,
+      "diversity": 5
+    },
+    {
+      "rank": 6,
+      "headline": "Kim Jong Un signals focus on economic development during China visit",
+      "summary": "North Korea's leader Kim Jong Un has concluded a state visit to China by touring the industrial city of Tianjin, emphasizing economic development as a priority for his government. The visit reflects strengthening diplomatic ties between Beijing and Pyongyang and signals Kim's interest in learning from China's economic model.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/kim-jong-un-signals-focus-on-economic-development-during-china-visit/a-80126194?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/china/diplomacy/article/3376728/what-kim-jong-uns-china-visit-tells-us-about-north-koreas-strategic-goals"
+        },
+        {
+          "name": "Nikkei Asia",
+          "link": "https://asia.nikkei.com/politics/international-relations/north-korea-leader-kim-praises-xi-for-china-s-rising-global-clout"
+        }
+      ],
+      "source_count": 8,
+      "regions": [
+        "Africa",
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "Japan",
+        "Thailand",
+        "Ukraine"
+      ],
+      "score": 0.4909,
+      "mentions": 10,
+      "diversity": 4
+    },
+    {
+      "rank": 7,
+      "headline": "Nepal declares dead thousands of people missing after August floods",
+      "summary": "Nepal's disaster authority has officially declared thousands of people missing since August's devastating floods dead, with death tolls ranging from roughly 4,000 to over 5,000 across different reports. The declaration, made more than three months after the flash floods struck the Himalayan border region, allows families to pursue legal closure and begin the process of moving forward.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/nepal-declares-3-915-people-dead-more-than-three-months-after-a-flash-flood-devastated-its-himalayan-border-region/a-80125183?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/nepal-death-toll-jumps-to-5366-in-august-flood-disaster-authority/article71771846.ece"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Australia",
+        "Germany",
+        "India",
+        "Middle East",
+        "Pakistan"
+      ],
+      "score": 0.4832,
+      "mentions": 5,
+      "diversity": 4
+    },
+    {
+      "rank": 8,
+      "headline": "US court clears way for Nidal Hasan's execution by firing squad",
+      "summary": "A federal appeals court has lifted a stay that had delayed the execution of Nidal Hasan, the Army psychiatrist convicted of killing 13 people at Fort Hood in 2009. The ruling allows the U.S. Army to proceed with carrying out Hasan's execution by firing squad, the method he selected as his preferred form of capital punishment.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/us-court-clears-way-for-nidal-hasan-s-execution-by-firing-squad/a-80125184?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3376636/fort-hood-gunman-nidal-hasans-execution-can-proceed-us-appeal-court-rules"
+        }
+      ],
+      "source_count": 8,
+      "regions": [
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "Pakistan",
+        "South Africa",
+        "US"
+      ],
+      "score": 0.4699,
+      "mentions": 8,
+      "diversity": 6
+    },
+    {
+      "rank": 9,
+      "headline": "Heavyweight great Louis given posthumous pardon by Trump",
+      "summary": "President Trump has pardoned Joe Louis, the legendary boxer who died in 1981, clearing a decades-old tax debt that stemmed from his fighting career. The pardon resolves a financial dispute that had shadowed Louis's legacy since the 1950s, when he owed substantial back taxes to the federal government.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/sport/boxing/articles/c90k6ejllyeko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/3/trump-pardons-boxing-legend-joe-louis-over-tax-issues?traffic_source=rss"
+        },
+        {
+          "name": "The Straits Times",
+          "link": "https://www.straitstimes.com/world/united-states/trump-pardons-boxing-legend-joe-louis-over-tax-issues"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Middle East",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.45,
+      "mentions": 3,
+      "diversity": 3
+    },
+    {
+      "rank": 10,
+      "headline": "Marco Rubio says Russia-Ukraine war could spill into other countries",
+      "summary": "Marco Rubio, a Trump administration official, warns that the Russia-Ukraine conflict risks expanding beyond its current borders and destabilizing neighboring regions. His concern reflects broader European anxieties about escalation, particularly as NATO allies like Poland push for expanded military involvement and Russia continues testing Western response thresholds.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/rubio-warns-of-growing-threat-of-ukraine-war-spilling-over/article71768534.ece"
+        },
+        {
+          "name": "Sydney Morning Herald",
+          "link": "https://www.smh.com.au/world/trump-official-warns-ukraine-war-risks-spilling-over-borders-20261203-p61jpa.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Australia",
+        "Global",
+        "India",
+        "US",
+        "Ukraine"
+      ],
+      "score": 0.4205,
+      "mentions": 6,
+      "diversity": 5
+    }
+  ]
+}
