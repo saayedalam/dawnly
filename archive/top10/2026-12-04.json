@@ -1,0 +1,358 @@
+{
+  "published_at": "2026-12-04T18:55:34.468422+00:00",
+  "story_count": 10,
+  "stories": [
+    {
+      "rank": 1,
+      "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "summary": "Former President Trump publicly defended Nvidia CEO Jensen Huang following a contentious Senate hearing where lawmakers questioned the company's practices and leadership. The defense comes as senators push for subpoenas related to Nvidia's board and broader concerns about the company's operations.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/trump-defends-jensen-huang-after-senate-grilling?traffic_source=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick"
+        }
+      ],
+      "source_count": 18,
+      "regions": [
+        "Australia",
+        "Canada",
+        "Europe",
+        "Global",
+        "Hong Kong",
+        "India",
+        "Japan",
+        "Middle East",
+        "South Africa",
+        "South America",
+        "Southeast Asia",
+        "Thailand",
+        "UK",
+        "US"
+      ],
+      "score": 0.8687,
+      "mentions": 31,
+      "diversity": 10
+    },
+    {
+      "rank": 2,
+      "headline": "Moscow's claims of Burnham-Macron call 'a new low', say UK and France",
+      "summary": "Russia has claimed a conversation occurred between UK Labour leader Keir Starmer and French President Emmanuel Macron that the UK and France say never took place, prompting both nations to condemn the fabrication as disinformation. The alleged fake transcript represents Moscow's latest attempt to sow discord among Western allies supporting Ukraine.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/ukraine-uk-france-dismiss-call-transcript-as-nonsense/live-80140321?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 12,
+      "regions": [
+        "Australia",
+        "Canada",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "South Africa",
+        "Southeast Asia",
+        "Thailand",
+        "UK",
+        "Ukraine"
+      ],
+      "score": 0.7645,
+      "mentions": 20,
+      "diversity": 8
+    },
+    {
+      "rank": 3,
+      "headline": "Five killed in explosion at Russian nuclear centre, officials say",
+      "summary": "An explosion at a Russian nuclear research facility in Sarov kills five employees working at the center. The incident occurs at a site involved in nuclear weapons research, though officials have not yet disclosed the cause of the blast.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/explosion-at-russian-nuclear-research-center-kills-5-employees/a-80138476?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html"
+        }
+      ],
+      "source_count": 13,
+      "regions": [
+        "Australia",
+        "Canada",
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Pakistan",
+        "Russia",
+        "Southeast Asia",
+        "UK",
+        "US",
+        "Ukraine"
+      ],
+      "score": 0.6365,
+      "mentions": 16,
+      "diversity": 6
+    },
+    {
+      "rank": 4,
+      "headline": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "summary": "John Bolton, who served as national security adviser under President Trump, receives a six-month prison sentence for mishandling classified documents. The conviction addresses a separate matter from the broader classified documents cases involving other Trump administration officials.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/ex-trump-adviser-john-bolton-receives-6-month-prison-sentence/a-80146641?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 7,
+      "regions": [
+        "Australia",
+        "Germany",
+        "Middle East",
+        "Southeast Asia",
+        "UK",
+        "US"
+      ],
+      "score": 0.552,
+      "mentions": 7,
+      "diversity": 5
+    },
+    {
+      "rank": 5,
+      "headline": "Jet drops leaflets over Havana that call for free elections in Cuba",
+      "summary": "A small aircraft dropped thousands of leaflets over Havana calling for free elections and political change in Cuba. Cuban authorities condemned the incident as an airspace violation, though the origin and operators of the plane remain unclear.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/cuba-plane-drops-independence-leaflets-over-havana/a-80145361?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Germany",
+        "Hong Kong",
+        "Middle East",
+        "Southeast Asia",
+        "US"
+      ],
+      "score": 0.5391,
+      "mentions": 5,
+      "diversity": 5
+    },
+    {
+      "rank": 6,
+      "headline": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+      "summary": "Edmundo González, the opposition candidate who claimed victory in Venezuela's disputed 2024 presidential election, has returned to the country after two years in exile in Spain. His arrival marks a significant moment for Venezuela's opposition movement as supporters gather to welcome him back amid ongoing political tensions over the election results.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/edmundo-gonzalez-widely-recognised-as-venezuelas-presidential-election-winner-returns-from-exile/article71775709.ece"
+        },
+        {
+          "name": "The Express Tribune",
+          "link": "https://tribune.com.pk/story/2643875/venezuelan-candidate-who-claimed-2024-victory-returns-from-exile"
+        }
+      ],
+      "source_count": 7,
+      "regions": [
+        "Africa",
+        "Canada",
+        "Europe",
+        "India",
+        "Pakistan",
+        "South America",
+        "US"
+      ],
+      "score": 0.4895,
+      "mentions": 7,
+      "diversity": 5
+    },
+    {
+      "rank": 7,
+      "headline": "Eisenkot’s party insists Netanyahu must go as Israeli PM offers concessions",
+      "summary": "Former Israeli military chief Gadi Eisenkot's political party maintains that Prime Minister Netanyahu must step down, even as Netanyahu attempts to retain power through offered concessions. Eisenkot is pursuing coalition negotiations to form an alternative government, though success depends on securing support from multiple political factions including ultra-Orthodox parties.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions?traffic_source=rss"
+        },
+        {
+          "name": "Euronews",
+          "link": "https://www.euronews.com/2026/12/04/eisenkot-promises-new-israel-government-next-week-without-netanyahu"
+        },
+        {
+          "name": "Sydney Morning Herald",
+          "link": "https://www.smh.com.au/world/middle-east/eisenkot-s-coalition-talks-hinge-on-two-ultra-orthodox-rabbis-20261204-p61juz.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Australia",
+        "Canada",
+        "Europe",
+        "Middle East",
+        "Southeast Asia"
+      ],
+      "score": 0.4789,
+      "mentions": 6,
+      "diversity": 5
+    },
+    {
+      "rank": 8,
+      "headline": "Russia lost 68,000 soldiers in November to gain 20sq km of Ukraine",
+      "summary": "Russia sustained approximately 68,000 military casualties in November while advancing roughly 20 square kilometers of territory in Ukraine, reflecting the ongoing attrition on the eastern front. Ukraine's strikes on Russian infrastructure—including an explosives facility and oil drilling operations—demonstrate simultaneous efforts to degrade Moscow's military production capacity and economic resources.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/4/russia-lost-68000-soldiers-in-november-to-gain-20sq-km-of-ukraine?traffic_source=rss"
+        },
+        {
+          "name": "The Straits Times",
+          "link": "https://www.straitstimes.com/world/europe/zelenskiy-says-ukraine-hit-russian-explosives-maker-other-military-targets"
+        },
+        {
+          "name": "Kyiv Post",
+          "link": "https://www.kyivpost.com/post/92096"
+        }
+      ],
+      "source_count": 4,
+      "regions": [
+        "Europe",
+        "Middle East",
+        "Southeast Asia",
+        "Ukraine"
+      ],
+      "score": 0.476,
+      "mentions": 13,
+      "diversity": 3
+    },
+    {
+      "rank": 9,
+      "headline": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
+      "summary": "A UK forensics student has been sentenced to life imprisonment for murdering a 24-year-old woman in an attack he modeled after the fictional serial killer Dexter Morgan. The killer binge-watched the television series intensively before committing the crime, raising questions about the influence of violent entertainment on vulnerable individuals.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/europe/article/3376922/uk-student-20-jailed-murder-inspired-tv-serial-killer-dexter"
+        },
+        {
+          "name": "The Express Tribune",
+          "link": "https://tribune.com.pk/story/2643928/uk-forensics-student-jailed-for-murder-inspired-by-tv-serial-killer-dexter"
+        }
+      ],
+      "source_count": 4,
+      "regions": [
+        "Hong Kong",
+        "Pakistan",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.4523,
+      "mentions": 6,
+      "diversity": 4
+    },
+    {
+      "rank": 10,
+      "headline": "US job market shrinks unexpectedly as economy loses 6,000 jobs in November",
+      "summary": "The US economy shed 6,000 jobs in November, marking an unexpected contraction after months of steady hiring growth. The decline reflects a tightening labor supply alongside reduced hiring activity, though the unemployment rate remained stable as fewer people actively sought work.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html"
+        },
+        {
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1"
+        }
+      ],
+      "source_count": 4,
+      "regions": [
+        "Hong Kong",
+        "Middle East",
+        "UK",
+        "US"
+      ],
+      "score": 0.425,
+      "mentions": 5,
+      "diversity": 4
+    }
+  ]
+}
