@@ -1,358 +1,380 @@
 {
-  "published_at": "2026-12-04T18:55:34.468422+00:00",
+  "published_at": "2026-12-05T18:44:56.213656+00:00",
   "story_count": 10,
   "stories": [
     {
       "rank": 1,
-      "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "summary": "Former President Trump publicly defended Nvidia CEO Jensen Huang following a contentious Senate hearing where lawmakers questioned the company's practices and leadership. The defense comes as senators push for subpoenas related to Nvidia's board and broader concerns about the company's operations.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
+      "headline": "Trump reshapes administration with staffing moves and pardons",
+      "summary": "Trump has appointed Michael Waltz, his current UN ambassador, as White House press secretary, a role that will make him the administration's chief spokesperson to journalists and the public. Waltz, a former Army officer and congressman, previously faced criticism over \"Signalgate,\" an incident involving his addition of a journalist to a private Signal messaging group.",
+      "is_grouped": true,
+      "angle_count": 3,
+      "angles": [
+        {
+          "headline": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+          "summary": "Trump has appointed Michael Waltz, his current UN ambassador, as White House press secretary, a role that will make him the administration's chief spokesperson to journalists and the public. Waltz, a former Army officer and congressman, previously faced criticism over \"Signalgate,\" an incident involving his addition of a journalist to a private Signal messaging group."
+        },
+        {
+          "headline": "Why has Trump granted a posthumous pardon to Billie Holiday?",
+          "summary": "President Trump has granted a posthumous pardon to jazz singer Billie Holiday for her 1947 federal drug conviction, acknowledging the injustice of her prosecution during an era when drug laws were applied unequally. The pardon recognizes Holiday's cultural legacy and addresses the discriminatory enforcement that disrupted her career and contributed to her early death in 1959."
+        },
+        {
+          "headline": "Trump adviser-turned-critic John Bolton gets 6 months in prison",
+          "summary": "John Bolton, who served as Trump's national security adviser before becoming a public critic, receives a six-month prison sentence for mishandling classified documents. The conviction stems from his handling of sensitive materials while in office, marking a significant legal consequence for a prominent former administration official."
+        }
+      ],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/trump-defends-jensen-huang-after-senate-grilling?traffic_source=rss"
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
-          "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick"
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3376961/trump-picks-un-envoy-mike-waltz-his-new-white-house-press-secretary"
         }
       ],
-      "source_count": 18,
+      "source_count": 10,
       "regions": [
         "Australia",
         "Canada",
         "Europe",
-        "Global",
+        "Germany",
         "Hong Kong",
         "India",
-        "Japan",
         "Middle East",
-        "South Africa",
-        "South America",
+        "Pakistan",
         "Southeast Asia",
-        "Thailand",
-        "UK",
-        "US"
+        "UK"
       ],
-      "score": 0.8687,
-      "mentions": 31,
+      "score": 0.6003,
+      "mentions": 16,
       "diversity": 10
     },
     {
       "rank": 2,
-      "headline": "Moscow's claims of Burnham-Macron call 'a new low', say UK and France",
-      "summary": "Russia has claimed a conversation occurred between UK Labour leader Keir Starmer and French President Emmanuel Macron that the UK and France say never took place, prompting both nations to condemn the fabrication as disinformation. The alleged fake transcript represents Moscow's latest attempt to sow discord among Western allies supporting Ukraine.",
+      "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "summary": "A US F-16 fighter jet was shot down over the Strait of Hormuz, a strategically important waterway between Iran and Oman through which much of the world's oil passes. The pilot was successfully recovered by a US drone boat and is reported to be in good condition.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss"
         },
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/ukraine-uk-france-dismiss-call-transcript-as-nonsense/live-80140321?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-xml-mrss"
         }
       ],
-      "source_count": 12,
+      "source_count": 13,
       "regions": [
+        "Africa",
         "Australia",
+        "Canada",
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "Southeast Asia",
+        "UK",
+        "Ukraine"
+      ],
+      "score": 0.7914,
+      "mentions": 16,
+      "diversity": 8
+    },
+    {
+      "rank": 3,
+      "headline": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+      "summary": "The head of MI6 publicly attributes sabotage operations, targeted killings, and digital intrusions across multiple countries to Russian state actors, calling for international response. The accusation reflects escalating tensions over covert Russian operations in Western nations and Ukraine amid ongoing conflict and geopolitical instability.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 13,
+      "regions": [
         "Canada",
         "Germany",
         "Hong Kong",
         "India",
         "Middle East",
-        "South Africa",
+        "North Africa",
+        "Pakistan",
+        "Russia",
         "Southeast Asia",
-        "Thailand",
         "UK",
         "Ukraine"
       ],
-      "score": 0.7645,
-      "mentions": 20,
-      "diversity": 8
+      "score": 0.7223,
+      "mentions": 30,
+      "diversity": 6
     },
     {
-      "rank": 3,
-      "headline": "Five killed in explosion at Russian nuclear centre, officials say",
-      "summary": "An explosion at a Russian nuclear research facility in Sarov kills five employees working at the center. The incident occurs at a site involved in nuclear weapons research, though officials have not yet disclosed the cause of the blast.",
+      "rank": 4,
+      "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "summary": "Militants attacked a mining operation in Pakistan's Balochistan province, resulting in eight deaths that include three foreign nationals. Pakistani security forces responded to the assault and reportedly killed the attackers, though reports differ on casualty totals and the number of people initially taken hostage.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
+        }
+      ],
+      "source_count": 10,
+      "regions": [
+        "Canada",
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "North Africa",
+        "Southeast Asia",
+        "UK",
+        "US"
+      ],
+      "score": 0.6889,
+      "mentions": 13,
+      "diversity": 6
+    },
+    {
+      "rank": 5,
+      "headline": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
+      "summary": "Nvidia's C.E.O. Jensen Huang met with Chinese official Alice Huang following Donald Trump's May visit to China, raising questions about the timing of diplomatic engagement around chip technology policy. The meeting occurs as Huang faces congressional scrutiny over Nvidia's business practices and the company identifies internal control deficiencies in its financial reporting systems.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html"
+        },
+        {
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/opinion/china-opinion/article/3376624/how-us-and-china-tech-sell-offs-are-different-and-same"
+        }
+      ],
+      "source_count": 9,
+      "regions": [
+        "Australia",
+        "Global",
+        "Hong Kong",
+        "Japan",
+        "North Africa",
+        "Pakistan",
+        "Southeast Asia",
+        "UK",
+        "US"
+      ],
+      "score": 0.6627,
+      "mentions": 24,
+      "diversity": 8
+    },
+    {
+      "rank": 6,
+      "headline": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "summary": "The U.S. Army is proceeding with the execution of Nidal Hasan, the Fort Hood shooter, by firing squad after the Supreme Court declined to intervene. Witnesses to firing squad executions describe the experience as psychologically difficult to anticipate, raising questions about the method's use during a period of renewed capital punishment in America.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/explosion-at-russian-nuclear-research-center-kills-5-employees/a-80138476?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/us-supreme-court-refuses-to-halt-nidal-hasan-s-firing-squad-execution/a-80125184?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
           "name": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html"
+          "link": "https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html"
         }
       ],
-      "source_count": 13,
+      "source_count": 10,
       "regions": [
-        "Australia",
         "Canada",
         "Europe",
         "Germany",
         "Hong Kong",
         "India",
         "Pakistan",
-        "Russia",
         "Southeast Asia",
         "UK",
-        "US",
-        "Ukraine"
+        "US"
       ],
-      "score": 0.6365,
-      "mentions": 16,
-      "diversity": 6
+      "score": 0.6186,
+      "mentions": 15,
+      "diversity": 5
     },
     {
-      "rank": 4,
-      "headline": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "summary": "John Bolton, who served as national security adviser under President Trump, receives a six-month prison sentence for mishandling classified documents. The conviction addresses a separate matter from the broader classified documents cases involving other Trump administration officials.",
+      "rank": 7,
+      "headline": "Saudi-led coalition launches response as Houthis threaten Riyadh",
+      "summary": "Saudi-led coalition forces have launched military operations following Houthi attacks, including a reported missile strike on a Red Sea port and claims of an attack on Riyadh's financial district. The escalation reflects ongoing tensions in Yemen's conflict, where the Iran-aligned Houthis regularly target Saudi infrastructure while the coalition conducts air and ground operations.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss"
         },
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/ex-trump-adviser-john-bolton-receives-6-month-prison-sentence/a-80146641?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/yemen-saudi-coalition-launches-operation-against-houthis/a-80150972?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/saudi-coalition-says-houthi-missile-targeted-red-sea-port/article71780938.ece"
         }
       ],
       "source_count": 7,
       "regions": [
-        "Australia",
+        "Canada",
         "Germany",
+        "India",
         "Middle East",
-        "Southeast Asia",
-        "UK",
-        "US"
+        "Pakistan",
+        "Southeast Asia"
       ],
-      "score": 0.552,
-      "mentions": 7,
+      "score": 0.593,
+      "mentions": 10,
       "diversity": 5
     },
     {
-      "rank": 5,
-      "headline": "Jet drops leaflets over Havana that call for free elections in Cuba",
-      "summary": "A small aircraft dropped thousands of leaflets over Havana calling for free elections and political change in Cuba. Cuban authorities condemned the incident as an airspace violation, though the origin and operators of the plane remain unclear.",
+      "rank": 8,
+      "headline": "Polls close in The Gambia as Adama Barrow seeks third term",
+      "summary": "Voting has ended in The Gambia's presidential election, where incumbent Adama Barrow is attempting to secure a third consecutive term in office. The election tests whether Gambians will continue supporting Barrow's leadership or shift to an alternative candidate.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss"
-        },
-        {
-          "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba"
+          "link": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss"
         },
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/cuba-plane-drops-independence-leaflets-over-havana/a-80145361?maca=en-rss-en-all-1573-xml-mrss"
-        }
-      ],
-      "source_count": 5,
-      "regions": [
-        "Germany",
-        "Hong Kong",
-        "Middle East",
-        "Southeast Asia",
-        "US"
-      ],
-      "score": 0.5391,
-      "mentions": 5,
-      "diversity": 5
-    },
-    {
-      "rank": 6,
-      "headline": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
-      "summary": "Edmundo González, the opposition candidate who claimed victory in Venezuela's disputed 2024 presidential election, has returned to the country after two years in exile in Spain. His arrival marks a significant moment for Venezuela's opposition movement as supporters gather to welcome him back amid ongoing political tensions over the election results.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return"
+          "link": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/edmundo-gonzalez-widely-recognised-as-venezuelas-presidential-election-winner-returns-from-exile/article71775709.ece"
-        },
-        {
-          "name": "The Express Tribune",
-          "link": "https://tribune.com.pk/story/2643875/venezuelan-candidate-who-claimed-2024-victory-returns-from-exile"
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/africa/article/3376986/gambians-vote-president-incumbent-barrow-seeks-3rd-term"
         }
       ],
       "source_count": 7,
       "regions": [
         "Africa",
-        "Canada",
-        "Europe",
+        "Germany",
+        "Hong Kong",
         "India",
-        "Pakistan",
-        "South America",
-        "US"
+        "Middle East",
+        "Southeast Asia",
+        "West Africa"
       ],
-      "score": 0.4895,
-      "mentions": 7,
-      "diversity": 5
+      "score": 0.567,
+      "mentions": 9,
+      "diversity": 6
     },
     {
-      "rank": 7,
-      "headline": "Eisenkot’s party insists Netanyahu must go as Israeli PM offers concessions",
-      "summary": "Former Israeli military chief Gadi Eisenkot's political party maintains that Prime Minister Netanyahu must step down, even as Netanyahu attempts to retain power through offered concessions. Eisenkot is pursuing coalition negotiations to form an alternative government, though success depends on securing support from multiple political factions including ultra-Orthodox parties.",
+      "rank": 9,
+      "headline": "ICE officers shoot and critically injure Texas man",
+      "summary": "ICE officers shot a man in Texas during an enforcement operation, leaving him with critical injuries requiring surgery. The incident raises questions about the circumstances that led to the shooting and the protocols followed during the encounter.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions?traffic_source=rss"
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/ice-officers-shoot-and-critically-injure-texas-man?traffic_source=rss"
         },
         {
-          "name": "Euronews",
-          "link": "https://www.euronews.com/2026/12/04/eisenkot-promises-new-israel-government-next-week-without-netanyahu"
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/us-immigration-agent-shoots-critically-injures-man-in-texas/a-80147265?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
-          "name": "Sydney Morning Herald",
-          "link": "https://www.smh.com.au/world/middle-east/eisenkot-s-coalition-talks-hinge-on-two-ultra-orthodox-rabbis-20261204-p61juz.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3376965/us-immigration-agent-shoots-man-texas-leaving-him-critical-surgery"
         }
       ],
       "source_count": 5,
       "regions": [
-        "Australia",
-        "Canada",
-        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
         "Middle East",
         "Southeast Asia"
       ],
-      "score": 0.4789,
-      "mentions": 6,
+      "score": 0.5356,
+      "mentions": 5,
       "diversity": 5
     },
     {
-      "rank": 8,
-      "headline": "Russia lost 68,000 soldiers in November to gain 20sq km of Ukraine",
-      "summary": "Russia sustained approximately 68,000 military casualties in November while advancing roughly 20 square kilometers of territory in Ukraine, reflecting the ongoing attrition on the eastern front. Ukraine's strikes on Russian infrastructure—including an explosives facility and oil drilling operations—demonstrate simultaneous efforts to degrade Moscow's military production capacity and economic resources.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/4/russia-lost-68000-soldiers-in-november-to-gain-20sq-km-of-ukraine?traffic_source=rss"
-        },
-        {
-          "name": "The Straits Times",
-          "link": "https://www.straitstimes.com/world/europe/zelenskiy-says-ukraine-hit-russian-explosives-maker-other-military-targets"
-        },
-        {
-          "name": "Kyiv Post",
-          "link": "https://www.kyivpost.com/post/92096"
-        }
-      ],
-      "source_count": 4,
-      "regions": [
-        "Europe",
-        "Middle East",
-        "Southeast Asia",
-        "Ukraine"
-      ],
-      "score": 0.476,
-      "mentions": 13,
-      "diversity": 3
-    },
-    {
-      "rank": 9,
-      "headline": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
-      "summary": "A UK forensics student has been sentenced to life imprisonment for murdering a 24-year-old woman in an attack he modeled after the fictional serial killer Dexter Morgan. The killer binge-watched the television series intensively before committing the crime, raising questions about the influence of violent entertainment on vulnerable individuals.",
+      "rank": 10,
+      "headline": "Man Utd game goes ahead after fan protest blocked team bus",
+      "summary": "Manchester United's match against Coventry proceeded after protesters blocked the team's bus at the training ground, causing a delay to kickoff. The demonstration, which involved masked fans, reflects ongoing tensions between supporters and the club's management.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss"
         },
-        {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/europe/article/3376922/uk-student-20-jailed-murder-inspired-tv-serial-killer-dexter"
-        },
-        {
-          "name": "The Express Tribune",
-          "link": "https://tribune.com.pk/story/2643928/uk-forensics-student-jailed-for-murder-inspired-by-tv-serial-killer-dexter"
-        }
-      ],
-      "source_count": 4,
-      "regions": [
-        "Hong Kong",
-        "Pakistan",
-        "Southeast Asia",
-        "UK"
-      ],
-      "score": 0.4523,
-      "mentions": 6,
-      "diversity": 4
-    },
-    {
-      "rank": 10,
-      "headline": "US job market shrinks unexpectedly as economy loses 6,000 jobs in November",
-      "summary": "The US economy shed 6,000 jobs in November, marking an unexpected contraction after months of steady hiring growth. The decline reflects a tightening labor supply alongside reduced hiring activity, though the unemployment rate remained stable as fewer people actively sought work.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss"
-        },
-        {
-          "name": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html"
+          "link": "https://www.aljazeera.com/sports/2026/12/5/manchester-united-protestors-stop-team-bus-doubts-over-coventry-epl-game?traffic_source=rss"
         },
         {
           "name": "Financial Times",
-          "link": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1"
+          "link": "https://www.ft.com/content/60b8aa40-7036-4abc-bd79-b48ecc771b01?syn-25a6b1a6=1"
         }
       ],
       "source_count": 4,
       "regions": [
-        "Hong Kong",
         "Middle East",
-        "UK",
-        "US"
+        "Southeast Asia",
+        "UK"
       ],
-      "score": 0.425,
+      "score": 0.4776,
       "mentions": 5,
-      "diversity": 4
+      "diversity": 3
     }
   ]
 }
