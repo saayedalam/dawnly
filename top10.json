@@ -1,66 +1,118 @@
 {
-  "published_at": "2026-12-06T18:40:17.999686+00:00",
+  "published_at": "2026-12-07T23:45:43.213129+00:00",
   "story_count": 10,
   "stories": [
     {
       "rank": 1,
-      "headline": "Hamas military chief killed in overnight Gaza strike",
-      "summary": "An Israeli military strike in Gaza killed Nafez Sabih, the military chief of Hamas, overnight. The death marks the fifth senior Hamas commander killed during the recent conflict and signals continued Israeli operations targeting the organization's leadership structure.",
+      "headline": "UK navigates social media rules, security concerns, Brexit tensions",
+      "summary": "The UK's social media ban for users under 16 takes effect on 26 May, making platforms legally responsible for preventing minors from accessing their services. The law follows similar legislation in Australia and reflects growing government concerns about social media's effects on child mental health and development.",
+      "is_grouped": true,
+      "angle_count": 3,
+      "angles": [
+        {
+          "headline": "UK social media ban for under-16s to start on 26 May",
+          "summary": "The UK's social media ban for users under 16 takes effect on 26 May, making platforms legally responsible for preventing minors from accessing their services. The law follows similar legislation in Australia and reflects growing government concerns about social media's effects on child mental health and development."
+        },
+        {
+          "headline": "UK police probe packages sent to barracks, Ireland links suspected",
+          "summary": "UK counter-terrorism police are investigating suspicious packages sent to military barracks, with investigators exploring possible connections to individuals or groups based in Ireland. The nature of the packages and specific locations targeted remain under active investigation."
+        },
+        {
+          "headline": "MPs back Burnham's EU reset bill as Brexit divisions return",
+          "summary": "The UK Parliament advances legislation that would realign Britain with certain European Union regulations, marking a shift from the country's post-Brexit divergence strategy. The bill's progression reopens longstanding divisions between lawmakers over whether closer EU alignment serves the nation's economic interests."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/europe/article/3377202/uk-social-media-ban-children-under-16-set-come-force-may"
+        },
+        {
+          "name": "Channel NewsAsia",
+          "link": "https://www.channelnewsasia.com/business/britains-sweeping-social-media-ban-under-16s-begin-in-may-2027-6618706"
+        }
+      ],
+      "source_count": 8,
+      "regions": [
+        "Europe",
+        "Hong Kong",
+        "Middle East",
+        "Pakistan",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.3937,
+      "mentions": 13,
+      "diversity": 6
+    },
+    {
+      "rank": 2,
+      "headline": "Israel is on the verge of a new government. What next?",
+      "summary": "Gadi Eisenkot is poised to become Israel's next prime minister following a shift in the country's political coalitions. His incoming government faces multiple pressing challenges, including security concerns, economic issues, and the need to rebuild institutional stability after months of political turbulence.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/7/what-does-chuck-schumers-retirement-in-2028-mean-for-democrats?traffic_source=rss"
         },
         {
           "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
+          "link": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz"
         }
       ],
-      "source_count": 10,
+      "source_count": 15,
       "regions": [
+        "Africa",
+        "Australia",
         "Canada",
         "Europe",
-        "Hong Kong",
+        "Global",
         "India",
         "Middle East",
+        "North Africa",
         "Pakistan",
+        "South Africa",
         "Southeast Asia",
         "UK",
-        "US"
+        "US",
+        "Ukraine"
       ],
-      "score": 0.8717,
-      "mentions": 15,
-      "diversity": 6
+      "score": 0.7667,
+      "mentions": 27,
+      "diversity": 8
     },
     {
-      "rank": 2,
-      "headline": "US military executes Fort Hood shooter by firing squad",
-      "summary": "The U.S. military carried out a firing squad execution of former Army Major Nidal Hasan at Fort Hood in Texas, more than a decade after he killed 13 people and wounded others in a 2009 shooting at the base. The execution concludes one of the military justice system's longest capital cases, bringing a mixture of closure and complicated emotions for the families and survivors affected by the attack.",
+      "rank": 3,
+      "headline": "UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William",
+      "summary": "The UK commits to supplying Ukraine with additional Storm Shadow long-range missiles during President Zelensky's visit to London, where he meets with the Prime Minister and Prince William. The move reinforces British military support for Ukraine as the country continues to defend against Russian attacks across multiple regions.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/us-military-executes-fort-hood-shooter-by-firing-squad/a-80151053?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/ukraine-zelenskyy-meets-with-uk-s-andy-burnham-in-london/live-80155178?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
           "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/united-states-canada/article/3376993/us-firing-squad-executes-nidal-hasan-fort-hood-where-he-killed-13-people"
-        },
-        {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/what-are-the-debates-surrounding-nidal-hasans-execution-explained/article71577926.ece"
+          "link": "https://www.scmp.com/news/world/europe/article/3377190/uk-supply-ukraine-more-long-range-missiles-burnham-says-during-zelensky-visit"
         }
       ],
-      "source_count": 8,
+      "source_count": 12,
       "regions": [
         "Australia",
         "Canada",
@@ -68,199 +120,242 @@
         "Germany",
         "Hong Kong",
         "India",
+        "Russia",
+        "South America",
         "Southeast Asia",
-        "US"
+        "UK",
+        "Ukraine"
       ],
-      "score": 0.7355,
-      "mentions": 13,
-      "diversity": 6
+      "score": 0.7107,
+      "mentions": 26,
+      "diversity": 7
     },
     {
-      "rank": 3,
-      "headline": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "summary": "Chuck Schumer, who has served as the Senate's Democratic leader since 2005, will step down after the 2028 election concludes nearly five decades in elected office. His departure creates an opening for a new party leader in the chamber and sets the stage for succession planning within Senate Democratic ranks.",
+      "rank": 4,
+      "headline": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
+      "summary": "Nvidia's top legal officer acknowledged that discovering CEO Jensen Huang's affair created difficulties for the company, amid ongoing scrutiny surrounding his personal conduct and business dealings. The situation has sparked investor litigation over the board's decision to retain Huang and raised questions about tax practices and regulatory oversight of the semiconductor executive.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss"
+          "link": "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang?traffic_source=rss"
         },
         {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/chuck-schumer-to-retire-from-us-senate-in-2029/a-80153184?maca=en-rss-en-all-1573-xml-mrss"
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/07/us/politics/jd-vance-jensen-huang.html"
         }
       ],
-      "source_count": 8,
+      "source_count": 9,
       "regions": [
-        "Canada",
-        "Germany",
+        "Global",
         "Hong Kong",
+        "India",
         "Middle East",
+        "Pakistan",
         "Southeast Asia",
         "UK",
         "US"
       ],
-      "score": 0.7118,
-      "mentions": 9,
-      "diversity": 5
+      "score": 0.6619,
+      "mentions": 15,
+      "diversity": 7
     },
     {
-      "rank": 4,
-      "headline": "Iran says women can ride motorcycles - but only if they wear a hijab",
-      "summary": "Iran has lifted a ban on women obtaining motorcycle licenses, though the government stipulates that female riders must wear a hijab while operating the vehicles. The move reflects a partial shift in restrictions on women's mobility, while maintaining requirements that align with the country's Islamic dress codes.",
+      "rank": 5,
+      "headline": "Belgian murderer swaps clothes with daughter to escape prison",
+      "summary": "A woman imprisoned for murder left a Belgian prison by exchanging clothes with her daughter during a visit, allowing her to walk out undetected. Authorities discovered the escape when staff realized the inmate was missing, prompting an investigation that revealed the deception.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/7/murderer-swaps-places-with-daughter-to-escape-belgian-prison?traffic_source=rss"
         },
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/iran-allows-women-to-get-motorcycle-licenses-with-hijab-mandatory/a-80153641?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/belgian-murderer-escapes-prison-by-swapping-clothes-with-teen-daughter/a-80163475?maca=en-rss-en-all-1573-xml-mrss"
         }
       ],
-      "source_count": 6,
+      "source_count": 7,
       "regions": [
+        "Australia",
         "Germany",
-        "India",
+        "Hong Kong",
         "Middle East",
         "Southeast Asia",
         "UK"
       ],
-      "score": 0.5924,
-      "mentions": 6,
-      "diversity": 4
+      "score": 0.5729,
+      "mentions": 8,
+      "diversity": 5
     },
     {
-      "rank": 5,
-      "headline": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-      "summary": "Yemen's Houthi movement claims responsibility for striking the Faisaliah Tower in Riyadh with a projectile or drone, marking another attack on Saudi Arabia's capital. The incident continues a pattern of cross-border strikes that the Saudi-led coalition attributes to Iranian support for the Houthis.",
+      "rank": 6,
+      "headline": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
+      "summary": "Malaysia has deported 1,450 Myanmar nationals, including children, using naval vessels to transport them back to their home country. Human rights organizations have raised concerns about the safety of returnees given the ongoing instability and military conflict in Myanmar.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+          "link": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears"
         },
         {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/skyscraper-in-saudi-arabias-capital-hit-by-yemens-houthi-rebels/article71784649.ece"
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/malaysia-begins-deporting-1-450-myanmar-nationals/a-80155639?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
-          "name": "The Express Tribune",
-          "link": "https://tribune.com.pk/story/2644158/saudi-led-coalition-intercepts-houthi-drone-targeting-riyadh-region"
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/week-asia/politics/article/3377145/malaysias-latest-deportation-myanmar-nationals-spurs-rights-concerns"
         }
       ],
-      "source_count": 6,
+      "source_count": 7,
       "regions": [
+        "Europe",
+        "Germany",
+        "Hong Kong",
         "India",
-        "Middle East",
-        "Pakistan",
         "Southeast Asia",
+        "Thailand",
         "US"
       ],
-      "score": 0.5383,
+      "score": 0.5229,
       "mentions": 8,
-      "diversity": 4
+      "diversity": 5
     },
     {
-      "rank": 6,
-      "headline": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-      "summary": "Marine Le Pen and Giorgia Meloni, leaders of their respective right-wing parties in France and Italy, appear together at a festival to strengthen political coordination across Europe. The meeting reflects efforts by nationalist movements to build broader alliances ahead of potential electoral contests and shifting European political dynamics.",
+      "rank": 7,
+      "headline": "What we know about New York subway killing of chef Liang Jie Cai",
+      "summary": "A teenager has been indicted for the murder of chef Liang Jie Cai, who was killed in a New York City subway in an incident that has drawn attention from both local authorities and the Chinese government. The case has generated significant concern in New York and diplomatic attention from Beijing, which has called for severe punishment in the case.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/6/le-pen-to-meet-meloni-can-europes-far-right-unite?traffic_source=rss"
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/china-condemns-killing-of-immigrant-chef-liang-jie-cai-in-new-york/a-80161349?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
           "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/europe/article/3377040/le-pen-meets-meloni-rome-europes-conservatives-and-far-right-weigh-their-next-moves"
+          "link": "https://www.scmp.com/news/us/article/3377198/teen-indicted-murder-new-york-subway-killing-chinese-chef-jacky-liang"
         }
       ],
-      "source_count": 5,
+      "source_count": 8,
       "regions": [
+        "Europe",
+        "Germany",
         "Hong Kong",
-        "Middle East",
+        "India",
         "Southeast Asia",
         "Thailand",
         "UK"
       ],
-      "score": 0.5178,
-      "mentions": 5,
+      "score": 0.4959,
+      "mentions": 10,
       "diversity": 4
     },
     {
-      "rank": 7,
-      "headline": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
-      "summary": "Zelenskyy attends Ukraine's Army Day celebrations in Kyiv, marking the military holiday as Ukrainian forces continue active operations. The occasion comes as the president emphasizes territorial gains and maintains international engagement, including diplomatic visits to reinforce support for Ukraine's defense efforts.",
+      "rank": 8,
+      "headline": "Is Pakistan able to stem rising security threats in Balochistan?",
+      "summary": "Pakistan faces mounting militant attacks in Balochistan, most recently at the Reko Diq mining complex where foreign workers were killed, raising questions about the state's capacity to protect critical infrastructure and foreign personnel. The violence threatens Pakistan's efforts to attract international investment and develop major projects in the resource-rich but volatile province.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss"
+          "link": "https://www.aljazeera.com/video/inside-story/2026/12/7/is-pakistan-struggling-to-contain-the-worsening-security?traffic_source=rss"
         },
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/ukraine-volodymyr-zelenskyy-in-uk-to-strengthen-cooperation/live-80149246?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/will-balochistan-militancy-harm-pakistan-s-foreign-investment-push/a-80161468?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
           "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/europe/article/3377037/ukraines-zelensky-uk-surprise-visit-aimed-strengthening-cooperation"
+          "link": "https://www.scmp.com/news/asia/south-asia/article/3377184/bodies-foreigners-killed-pakistan-mining-camp-attack-flown-karachi"
         }
       ],
       "source_count": 5,
       "regions": [
+        "Asia-Pacific",
+        "Canada",
         "Germany",
         "Hong Kong",
-        "Middle East",
-        "Southeast Asia",
-        "Ukraine"
+        "Middle East"
       ],
-      "score": 0.5178,
-      "mentions": 5,
+      "score": 0.4916,
+      "mentions": 7,
       "diversity": 4
     },
     {
-      "rank": 8,
-      "headline": "One year on from Bondi Beach shooting, Australia remembers",
-      "summary": "Australia marks the anniversary of the 2022 Bondi Beach mass shooting, which killed six people and injured several others in one of the country's deadliest gun violence incidents. Thousands gathered at the beach to honor the victims and reflect on a tragedy that prompted national conversations about public safety.",
+      "rank": 9,
+      "headline": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
+      "summary": "Trump has threatened to halt Ukraine military aid and redirect U.S. troop deployments if the federal government shuts down over budget disagreements with Democrats. The threat ties international security commitments to domestic fiscal negotiations, potentially affecting both weapons supplies to Ukraine and American military positioning abroad.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html"
+        },
+        {
+          "name": "Euronews",
+          "link": "https://www.euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Brazil",
+        "Europe",
+        "Middle East",
+        "Southeast Asia",
+        "US",
+        "Ukraine"
+      ],
+      "score": 0.4016,
+      "mentions": 7,
+      "diversity": 5
+    },
+    {
+      "rank": 10,
+      "headline": "Two Major League Baseball pitchers convicted in six-figure gambling scheme",
+      "summary": "Two Cleveland Guardians pitchers, Emmanuel Clase and Luis Ortiz, face conviction for operating a gambling scheme involving hundreds of thousands of dollars. The case represents a rare criminal prosecution of active MLB players for sports betting violations.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cwjd78p4v98zo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/australians-honour-bondi-victims-one-year-since-mass-shooting?traffic_source=rss"
+          "link": "https://www.aljazeera.com/sports/2026/12/7/star-pitcher-found-guilty-in-mlb-spot-fixing-trial?traffic_source=rss"
         },
         {
           "name": "The Globe and Mail",
-          "link": "https://www.theglobeandmail.com/world/article-sydney-bondi-beach-anniversary-attack/"
+          "link": "https://www.theglobeandmail.com/sports/baseball/article-cleveland-guardians-pitchers-emmanuel-clase-luis-ortiz-convicted/"
         }
       ],
       "source_count": 3,
@@ -269,74 +364,9 @@
         "Middle East",
         "UK"
       ],
-      "score": 0.4876,
-      "mentions": 4,
+      "score": 0.4,
+      "mentions": 3,
       "diversity": 3
-    },
-    {
-      "rank": 9,
-      "headline": "Huge car bomb exploded near Pakistani copper mine, officials say",
-      "summary": "A large car bomb detonated near a mining operation in Pakistan, killing eight people including three foreign nationals. Regional officials report that all attackers involved in the assault have been eliminated.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/huge-car-bomb-exploded-near-pakistani-copper-mine-officials-say/a-80152476?maca=en-rss-en-all-1573-xml-mrss"
-        },
-        {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/pakistan-gold-mine-was-attacked-using-massive-car-bomb-official-says/article71784068.ece"
-        },
-        {
-          "name": "Sydney Morning Herald",
-          "link": "https://www.smh.com.au/world/middle-east/huge-car-bomb-was-used-in-pakistan-gold-mine-attack-regional-minister-says-20261207-p61k8s.html?ref=rss&utm_medium=rss&utm_source=rss_world"
-        }
-      ],
-      "source_count": 4,
-      "regions": [
-        "Australia",
-        "Germany",
-        "India",
-        "Indonesia"
-      ],
-      "score": 0.4509,
-      "mentions": 7,
-      "diversity": 4
-    },
-    {
-      "rank": 10,
-      "headline": "Jerusalem Daily: Eisenkot poised to announce government",
-      "summary": "Gadi Eisenkot, a former Israeli military chief, is working to assemble a government coalition before a December 6 deadline that could unseat Prime Minister Benjamin Netanyahu. The formation of a new government would require Eisenkot to secure agreements among enough political parties to command a parliamentary majority.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss"
-        },
-        {
-          "name": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html"
-        },
-        {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/eisenkot-has-until-midnight-to-form-new-israeli-government-unseat-netanyahu/article71783664.ece"
-        }
-      ],
-      "source_count": 5,
-      "regions": [
-        "India",
-        "Middle East",
-        "Pakistan",
-        "Southeast Asia",
-        "US"
-      ],
-      "score": 0.4478,
-      "mentions": 5,
-      "diversity": 4
     }
   ]
 }
