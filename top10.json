@@ -1,82 +1,201 @@
 {
-  "published_at": "2026-12-07T23:45:43.213129+00:00",
+  "published_at": "2026-12-08T21:54:19.879977+00:00",
   "story_count": 10,
   "stories": [
     {
       "rank": 1,
-      "headline": "UK navigates social media rules, security concerns, Brexit tensions",
-      "summary": "The UK's social media ban for users under 16 takes effect on 26 May, making platforms legally responsible for preventing minors from accessing their services. The law follows similar legislation in Australia and reflects growing government concerns about social media's effects on child mental health and development.",
+      "headline": "Illegal chip diversions and espionage expose China's tech acquisition networks",
+      "summary": "A U.S. executive faces charges for allegedly redirecting advanced Nvidia processors intended for domestic use to Chinese buyers, circumventing export controls on sensitive technology. The case implicates Megaspeed, a company with documented connections to Chinese intelligence agencies, in what authorities describe as a systematic effort to acquire restricted artificial intelligence chips.",
       "is_grouped": true,
       "angle_count": 3,
       "angles": [
         {
-          "headline": "UK social media ban for under-16s to start on 26 May",
-          "summary": "The UK's social media ban for users under 16 takes effect on 26 May, making platforms legally responsible for preventing minors from accessing their services. The law follows similar legislation in Australia and reflects growing government concerns about social media's effects on child mental health and development."
+          "headline": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "summary": "A U.S. executive faces charges for allegedly redirecting advanced Nvidia processors intended for domestic use to Chinese buyers, circumventing export controls on sensitive technology. The case implicates Megaspeed, a company with documented connections to Chinese intelligence agencies, in what authorities describe as a systematic effort to acquire restricted artificial intelligence chips."
         },
         {
-          "headline": "UK police probe packages sent to barracks, Ireland links suspected",
-          "summary": "UK counter-terrorism police are investigating suspicious packages sent to military barracks, with investigators exploring possible connections to individuals or groups based in Ireland. The nature of the packages and specific locations targeted remain under active investigation."
+          "headline": "Australian police charge accountant with spying for China",
+          "summary": "Australian police have charged an accountant with foreign interference after alleging he conducted surveillance on Hong Kong activists at the direction of Chinese intelligence. The case reflects ongoing concerns about espionage activities within Australia and efforts by foreign governments to gather intelligence on political dissidents abroad."
         },
         {
-          "headline": "MPs back Burnham's EU reset bill as Brexit divisions return",
-          "summary": "The UK Parliament advances legislation that would realign Britain with certain European Union regulations, marking a shift from the country's post-Brexit divergence strategy. The bill's progression reopens longstanding divisions between lawmakers over whether closer EU alignment serves the nation's economic interests."
+          "headline": "Zhuhai air show: Flying Blade highlights China’s push for modular naval drones",
+          "summary": "China displays the Flying Blade, a modular naval drone designed for flexible mission configurations, as part of a broader defense technology portfolio revealed at the Zhuhai air show. The showcase reflects China's strategic focus on autonomous systems and anti-submarine capabilities to protect its expanding naval assets, including newly commissioned light carriers."
         }
       ],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/europe/article/3377202/uk-social-media-ban-children-under-16-set-come-force-may"
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss"
         },
         {
-          "name": "Channel NewsAsia",
-          "link": "https://www.channelnewsasia.com/business/britains-sweeping-social-media-ban-under-16s-begin-in-may-2027-6618706"
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html"
         }
       ],
-      "source_count": 8,
+      "source_count": 14,
       "regions": [
-        "Europe",
+        "Canada",
+        "Germany",
         "Hong Kong",
+        "India",
+        "Indonesia",
+        "Japan",
         "Middle East",
         "Pakistan",
+        "South Africa",
         "Southeast Asia",
-        "UK"
+        "UK",
+        "US"
       ],
-      "score": 0.3937,
-      "mentions": 13,
-      "diversity": 6
+      "score": 0.545,
+      "mentions": 19,
+      "diversity": 12
     },
     {
       "rank": 2,
-      "headline": "Israel is on the verge of a new government. What next?",
-      "summary": "Gadi Eisenkot is poised to become Israel's next prime minister following a shift in the country's political coalitions. His incoming government faces multiple pressing challenges, including security concerns, economic issues, and the need to rebuild institutional stability after months of political turbulence.",
+      "headline": "Far right takes power in a German state for first time since World War Two",
+      "summary": "The far-right Alternative for Germany (AfD) has secured a governing role in Saxony-Anhalt, marking the first time a far-right party leads a German state since the Nazi era ended in 1945. The party's ascent reflects growing support in eastern Germany and raises questions about policy shifts on immigration, EU relations, and social issues under its leadership.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/7/what-does-chuck-schumers-retirement-in-2028-mean-for-democrats?traffic_source=rss"
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss"
         },
         {
           "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz"
+          "link": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
         }
       ],
-      "source_count": 15,
+      "source_count": 20,
       "regions": [
         "Africa",
         "Australia",
+        "Brazil",
         "Canada",
         "Europe",
-        "Global",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "North Africa",
+        "Pakistan",
+        "South Africa",
+        "South America",
+        "Southeast Asia",
+        "Thailand",
+        "UK",
+        "US"
+      ],
+      "score": 0.825,
+      "mentions": 32,
+      "diversity": 9
+    },
+    {
+      "rank": 3,
+      "headline": "Ukraine: Zelenskyy says US 'pressure' on Russia can stop the war",
+      "summary": "Zelenskyy argues that American diplomatic and economic pressure on Russia represents the most viable path to ending the war, shifting focus toward negotiation rather than military escalation. The statement comes as Trump administration officials propose conditioning Ukraine aid on domestic political outcomes, creating tension between Kyiv's reliance on US support and Washington's shifting priorities.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/ukraine-zelenskyy-says-us-pressure-on-russia-can-stop-the-war/live-80164143?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a?syn-25a6b1a6=1"
+        },
+        {
+          "name": "The Express Tribune",
+          "link": "https://tribune.com.pk/story/2644530/hegseth-drafts-order-to-halt-us-aid-to-ukraine-pull-troops-from-europe-if-govt-shuts-down-report"
+        }
+      ],
+      "source_count": 7,
+      "regions": [
+        "Australia",
+        "Canada",
+        "Germany",
+        "Pakistan",
+        "South America",
+        "UK",
+        "Ukraine"
+      ],
+      "score": 0.6571,
+      "mentions": 22,
+      "diversity": 5
+    },
+    {
+      "rank": 4,
+      "headline": "Beijing residents react to NYC Subway killing of Chinese immigrant",
+      "summary": "A Chinese chef was killed on the New York City subway, prompting reactions in Beijing and raising questions about whether the death was motivated by anti-Asian sentiment. The incident has sparked concern among both Chinese residents and Asian communities in New York about safety and discrimination.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/china/diplomacy/article/3377330/was-it-because-he-was-chinese-new-york-subway-murder-heightens-concerns-about-hate-crime"
+        }
+      ],
+      "source_count": 7,
+      "regions": [
+        "Africa",
+        "Europe",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "Southeast Asia",
+        "US"
+      ],
+      "score": 0.6374,
+      "mentions": 9,
+      "diversity": 7
+    },
+    {
+      "rank": 5,
+      "headline": "AOC announces Senate bid, forgoing campaign for president",
+      "summary": "Alexandria Ocasio-Cortez has announced she will run for the U.S. Senate in 2028 to represent New York, choosing to pursue a statewide office rather than the presidency. Her decision to skip the presidential race reshapes the Democratic field and positions her as a potential successor to Chuck Schumer's seat.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/aoc-announces-senate-bid-forgoing-campaign-for-president?traffic_source=rss"
+        },
+        {
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/3360bdb0-c8b5-430a-9c7e-aea6decdcaae?syn-25a6b1a6=1"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3377337/ocasio-cortez-announces-2028-senate-run-replace-schumer-skips-white-house"
+        }
+      ],
+      "source_count": 12,
+      "regions": [
+        "Australia",
+        "Canada",
+        "Hong Kong",
         "India",
         "Middle East",
         "North Africa",
@@ -84,288 +203,173 @@
         "South Africa",
         "Southeast Asia",
         "UK",
-        "US",
-        "Ukraine"
+        "US"
       ],
-      "score": 0.7667,
-      "mentions": 27,
+      "score": 0.6215,
+      "mentions": 14,
       "diversity": 8
     },
     {
-      "rank": 3,
-      "headline": "UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William",
-      "summary": "The UK commits to supplying Ukraine with additional Storm Shadow long-range missiles during President Zelensky's visit to London, where he meets with the Prime Minister and Prince William. The move reinforces British military support for Ukraine as the country continues to defend against Russian attacks across multiple regions.",
+      "rank": 6,
+      "headline": "Hezbollah urges nationwide strike in Lebanon over explosives case",
+      "summary": "Hezbollah has called for a nationwide strike and protests in Lebanon, responding to a legal case involving explosives that the organization views as politically motivated. Supporters have already clashed with security forces near government buildings in Beirut, with demonstrations involving fireworks and confrontations with police.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss"
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss"
         },
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/ukraine-zelenskyy-meets-with-uk-s-andy-burnham-in-london/live-80155178?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/europe/article/3377190/uk-supply-ukraine-more-long-range-missiles-burnham-says-during-zelensky-visit"
+          "name": "The Express Tribune",
+          "link": "https://tribune.com.pk/story/2644528/hezbollah-supporters-clash-with-security-forces-near-government-headquarters-in-beirut"
         }
       ],
-      "source_count": 12,
+      "source_count": 7,
       "regions": [
-        "Australia",
-        "Canada",
+        "Africa",
         "Europe",
         "Germany",
-        "Hong Kong",
-        "India",
-        "Russia",
-        "South America",
-        "Southeast Asia",
-        "UK",
-        "Ukraine"
-      ],
-      "score": 0.7107,
-      "mentions": 26,
-      "diversity": 7
-    },
-    {
-      "rank": 4,
-      "headline": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
-      "summary": "Nvidia's top legal officer acknowledged that discovering CEO Jensen Huang's affair created difficulties for the company, amid ongoing scrutiny surrounding his personal conduct and business dealings. The situation has sparked investor litigation over the board's decision to retain Huang and raised questions about tax practices and regulatory oversight of the semiconductor executive.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang?traffic_source=rss"
-        },
-        {
-          "name": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/07/us/politics/jd-vance-jensen-huang.html"
-        }
-      ],
-      "source_count": 9,
-      "regions": [
-        "Global",
-        "Hong Kong",
-        "India",
         "Middle East",
         "Pakistan",
-        "Southeast Asia",
-        "UK",
-        "US"
+        "Southeast Asia"
       ],
-      "score": 0.6619,
-      "mentions": 15,
-      "diversity": 7
-    },
-    {
-      "rank": 5,
-      "headline": "Belgian murderer swaps clothes with daughter to escape prison",
-      "summary": "A woman imprisoned for murder left a Belgian prison by exchanging clothes with her daughter during a visit, allowing her to walk out undetected. Authorities discovered the escape when staff realized the inmate was missing, prompting an investigation that revealed the deception.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/7/murderer-swaps-places-with-daughter-to-escape-belgian-prison?traffic_source=rss"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/belgian-murderer-escapes-prison-by-swapping-clothes-with-teen-daughter/a-80163475?maca=en-rss-en-all-1573-xml-mrss"
-        }
-      ],
-      "source_count": 7,
-      "regions": [
-        "Australia",
-        "Germany",
-        "Hong Kong",
-        "Middle East",
-        "Southeast Asia",
-        "UK"
-      ],
-      "score": 0.5729,
-      "mentions": 8,
-      "diversity": 5
-    },
-    {
-      "rank": 6,
-      "headline": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
-      "summary": "Malaysia has deported 1,450 Myanmar nationals, including children, using naval vessels to transport them back to their home country. Human rights organizations have raised concerns about the safety of returnees given the ongoing instability and military conflict in Myanmar.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/malaysia-begins-deporting-1-450-myanmar-nationals/a-80155639?maca=en-rss-en-all-1573-xml-mrss"
-        },
-        {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/week-asia/politics/article/3377145/malaysias-latest-deportation-myanmar-nationals-spurs-rights-concerns"
-        }
-      ],
-      "source_count": 7,
-      "regions": [
-        "Europe",
-        "Germany",
-        "Hong Kong",
-        "India",
-        "Southeast Asia",
-        "Thailand",
-        "US"
-      ],
-      "score": 0.5229,
-      "mentions": 8,
+      "score": 0.5253,
+      "mentions": 7,
       "diversity": 5
     },
     {
       "rank": 7,
-      "headline": "What we know about New York subway killing of chef Liang Jie Cai",
-      "summary": "A teenager has been indicted for the murder of chef Liang Jie Cai, who was killed in a New York City subway in an incident that has drawn attention from both local authorities and the Chinese government. The case has generated significant concern in New York and diplomatic attention from Beijing, which has called for severe punishment in the case.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/china-condemns-killing-of-immigrant-chef-liang-jie-cai-in-new-york/a-80161349?maca=en-rss-en-all-1573-xml-mrss"
-        },
-        {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/us/article/3377198/teen-indicted-murder-new-york-subway-killing-chinese-chef-jacky-liang"
-        }
-      ],
-      "source_count": 8,
-      "regions": [
-        "Europe",
-        "Germany",
-        "Hong Kong",
-        "India",
-        "Southeast Asia",
-        "Thailand",
-        "UK"
-      ],
-      "score": 0.4959,
-      "mentions": 10,
-      "diversity": 4
-    },
-    {
-      "rank": 8,
-      "headline": "Is Pakistan able to stem rising security threats in Balochistan?",
-      "summary": "Pakistan faces mounting militant attacks in Balochistan, most recently at the Reko Diq mining complex where foreign workers were killed, raising questions about the state's capacity to protect critical infrastructure and foreign personnel. The violence threatens Pakistan's efforts to attract international investment and develop major projects in the resource-rich but volatile province.",
+      "headline": "Syrians celebrate two years since ouster of Assad dynasty",
+      "summary": "Syrians mark the second anniversary of Bashar al-Assad's departure from power, with public celebrations reflecting relief at the end of a regime that ruled for decades. The milestone comes as the country faces significant challenges in reconstruction and establishing new governance structures following the rapid collapse of Assad's government.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/inside-story/2026/12/7/is-pakistan-struggling-to-contain-the-worsening-security?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss"
         },
         {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/will-balochistan-militancy-harm-pakistan-s-foreign-investment-push/a-80161468?maca=en-rss-en-all-1573-xml-mrss"
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/08/nx-s1-6054883/syria-celebrates-two-years-after-assads-fall"
         },
         {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/asia/south-asia/article/3377184/bodies-foreigners-killed-pakistan-mining-camp-attack-flown-karachi"
+          "name": "Euronews",
+          "link": "https://www.euronews.com/2026/12/08/the-hidden-and-deadly-obstacle-to-syrias-recovery"
         }
       ],
       "source_count": 5,
       "regions": [
-        "Asia-Pacific",
-        "Canada",
-        "Germany",
-        "Hong Kong",
-        "Middle East"
+        "Africa",
+        "Europe",
+        "Middle East",
+        "Southeast Asia",
+        "US"
       ],
-      "score": 0.4916,
-      "mentions": 7,
-      "diversity": 4
+      "score": 0.5055,
+      "mentions": 5,
+      "diversity": 5
     },
     {
-      "rank": 9,
-      "headline": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
-      "summary": "Trump has threatened to halt Ukraine military aid and redirect U.S. troop deployments if the federal government shuts down over budget disagreements with Democrats. The threat ties international security commitments to domestic fiscal negotiations, potentially affecting both weapons supplies to Ukraine and American military positioning abroad.",
+      "rank": 8,
+      "headline": "Pakistan attacks Afghan site after terror attack on mine project",
+      "summary": "Pakistan conducted an airstrike on a site in Afghanistan in retaliation for a terror attack that targeted a mining project, with Pakistani officials claiming more than three dozen militants were killed. The strike reflects escalating tensions between the two countries over cross-border militant activity.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss"
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
-          "name": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html"
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/asia/south-asia/article/3377270/pakistani-air-strike-afghanistan-kills-3-security-personnel-officials-say"
         },
         {
-          "name": "Euronews",
-          "link": "https://www.euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down"
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/over-three-dozen-terrorists-killed-in-strike-on-terror-camp-in-afghanistan-pakistan/article71792675.ece"
         }
       ],
-      "source_count": 6,
+      "source_count": 5,
       "regions": [
-        "Brazil",
-        "Europe",
-        "Middle East",
-        "Southeast Asia",
-        "US",
-        "Ukraine"
+        "Canada",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Thailand"
       ],
-      "score": 0.4016,
-      "mentions": 7,
+      "score": 0.48,
+      "mentions": 6,
       "diversity": 5
     },
     {
-      "rank": 10,
-      "headline": "Two Major League Baseball pitchers convicted in six-figure gambling scheme",
-      "summary": "Two Cleveland Guardians pitchers, Emmanuel Clase and Luis Ortiz, face conviction for operating a gambling scheme involving hundreds of thousands of dollars. The case represents a rare criminal prosecution of active MLB players for sports betting violations.",
+      "rank": 9,
+      "headline": "Social media ban will be 'emergency brake' for online harm to children, government says",
+      "summary": "The UK government is implementing a ban on social media access for children under 16, which takes effect in May as a measure to reduce online harms young people face. The legislation establishes legal accountability for platforms rather than penalizing children, shifting responsibility to companies to verify age and restrict minors' access.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cwjd78p4v98zo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/sports/2026/12/7/star-pitcher-found-guilty-in-mlb-spot-fixing-trial?traffic_source=rss"
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
-          "name": "The Globe and Mail",
-          "link": "https://www.theglobeandmail.com/sports/baseball/article-cleveland-guardians-pitchers-emmanuel-clase-luis-ortiz-convicted/"
+          "name": "Bangkok Post",
+          "link": "https://www.bangkokpost.com/world/3368656/uk-to-ban-social-media-for-under16s-from-may"
         }
       ],
       "source_count": 3,
       "regions": [
-        "Canada",
-        "Middle East",
+        "Germany",
+        "Thailand",
         "UK"
       ],
-      "score": 0.4,
-      "mentions": 3,
+      "score": 0.43,
+      "mentions": 4,
+      "diversity": 2
+    },
+    {
+      "rank": 10,
+      "headline": "Ethiopian athlete Gesese killed and body hidden under bed",
+      "summary": "Ethiopian runner Frehiwot Gesese, 20, was found dead in her home with her husband identified as a suspect in her death. The discovery of her body hidden under a bed marks a tragic loss for the athletics community in a country known for distance-running talent.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/ethiopian-athlete-20-dies-with-husband-named-as-suspect/a-80166772?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "ABC News Australia",
+          "link": "https://www.abc.net.au/news/2026-12-09/ethiopian-runner-frehiwot-gesese-dead-husband-main-suspect/107477954"
+        }
+      ],
+      "source_count": 4,
+      "regions": [
+        "Africa",
+        "Australia",
+        "Germany",
+        "UK"
+      ],
+      "score": 0.4238,
+      "mentions": 4,
       "diversity": 3
     }
   ]

@@ -1,0 +1,376 @@
+{
+  "published_at": "2026-12-08T21:54:19.879977+00:00",
+  "story_count": 10,
+  "stories": [
+    {
+      "rank": 1,
+      "headline": "Illegal chip diversions and espionage expose China's tech acquisition networks",
+      "summary": "A U.S. executive faces charges for allegedly redirecting advanced Nvidia processors intended for domestic use to Chinese buyers, circumventing export controls on sensitive technology. The case implicates Megaspeed, a company with documented connections to Chinese intelligence agencies, in what authorities describe as a systematic effort to acquire restricted artificial intelligence chips.",
+      "is_grouped": true,
+      "angle_count": 3,
+      "angles": [
+        {
+          "headline": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "summary": "A U.S. executive faces charges for allegedly redirecting advanced Nvidia processors intended for domestic use to Chinese buyers, circumventing export controls on sensitive technology. The case implicates Megaspeed, a company with documented connections to Chinese intelligence agencies, in what authorities describe as a systematic effort to acquire restricted artificial intelligence chips."
+        },
+        {
+          "headline": "Australian police charge accountant with spying for China",
+          "summary": "Australian police have charged an accountant with foreign interference after alleging he conducted surveillance on Hong Kong activists at the direction of Chinese intelligence. The case reflects ongoing concerns about espionage activities within Australia and efforts by foreign governments to gather intelligence on political dissidents abroad."
+        },
+        {
+          "headline": "Zhuhai air show: Flying Blade highlights China’s push for modular naval drones",
+          "summary": "China displays the Flying Blade, a modular naval drone designed for flexible mission configurations, as part of a broader defense technology portfolio revealed at the Zhuhai air show. The showcase reflects China's strategic focus on autonomous systems and anti-submarine capabilities to protect its expanding naval assets, including newly commissioned light carriers."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html"
+        }
+      ],
+      "source_count": 14,
+      "regions": [
+        "Canada",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Indonesia",
+        "Japan",
+        "Middle East",
+        "Pakistan",
+        "South Africa",
+        "Southeast Asia",
+        "UK",
+        "US"
+      ],
+      "score": 0.545,
+      "mentions": 19,
+      "diversity": 12
+    },
+    {
+      "rank": 2,
+      "headline": "Far right takes power in a German state for first time since World War Two",
+      "summary": "The far-right Alternative for Germany (AfD) has secured a governing role in Saxony-Anhalt, marking the first time a far-right party leads a German state since the Nazi era ended in 1945. The party's ascent reflects growing support in eastern Germany and raises questions about policy shifts on immigration, EU relations, and social issues under its leadership.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
+        }
+      ],
+      "source_count": 20,
+      "regions": [
+        "Africa",
+        "Australia",
+        "Brazil",
+        "Canada",
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "North Africa",
+        "Pakistan",
+        "South Africa",
+        "South America",
+        "Southeast Asia",
+        "Thailand",
+        "UK",
+        "US"
+      ],
+      "score": 0.825,
+      "mentions": 32,
+      "diversity": 9
+    },
+    {
+      "rank": 3,
+      "headline": "Ukraine: Zelenskyy says US 'pressure' on Russia can stop the war",
+      "summary": "Zelenskyy argues that American diplomatic and economic pressure on Russia represents the most viable path to ending the war, shifting focus toward negotiation rather than military escalation. The statement comes as Trump administration officials propose conditioning Ukraine aid on domestic political outcomes, creating tension between Kyiv's reliance on US support and Washington's shifting priorities.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/ukraine-zelenskyy-says-us-pressure-on-russia-can-stop-the-war/live-80164143?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a?syn-25a6b1a6=1"
+        },
+        {
+          "name": "The Express Tribune",
+          "link": "https://tribune.com.pk/story/2644530/hegseth-drafts-order-to-halt-us-aid-to-ukraine-pull-troops-from-europe-if-govt-shuts-down-report"
+        }
+      ],
+      "source_count": 7,
+      "regions": [
+        "Australia",
+        "Canada",
+        "Germany",
+        "Pakistan",
+        "South America",
+        "UK",
+        "Ukraine"
+      ],
+      "score": 0.6571,
+      "mentions": 22,
+      "diversity": 5
+    },
+    {
+      "rank": 4,
+      "headline": "Beijing residents react to NYC Subway killing of Chinese immigrant",
+      "summary": "A Chinese chef was killed on the New York City subway, prompting reactions in Beijing and raising questions about whether the death was motivated by anti-Asian sentiment. The incident has sparked concern among both Chinese residents and Asian communities in New York about safety and discrimination.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/china/diplomacy/article/3377330/was-it-because-he-was-chinese-new-york-subway-murder-heightens-concerns-about-hate-crime"
+        }
+      ],
+      "source_count": 7,
+      "regions": [
+        "Africa",
+        "Europe",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "Southeast Asia",
+        "US"
+      ],
+      "score": 0.6374,
+      "mentions": 9,
+      "diversity": 7
+    },
+    {
+      "rank": 5,
+      "headline": "AOC announces Senate bid, forgoing campaign for president",
+      "summary": "Alexandria Ocasio-Cortez has announced she will run for the U.S. Senate in 2028 to represent New York, choosing to pursue a statewide office rather than the presidency. Her decision to skip the presidential race reshapes the Democratic field and positions her as a potential successor to Chuck Schumer's seat.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/aoc-announces-senate-bid-forgoing-campaign-for-president?traffic_source=rss"
+        },
+        {
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/3360bdb0-c8b5-430a-9c7e-aea6decdcaae?syn-25a6b1a6=1"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3377337/ocasio-cortez-announces-2028-senate-run-replace-schumer-skips-white-house"
+        }
+      ],
+      "source_count": 12,
+      "regions": [
+        "Australia",
+        "Canada",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "North Africa",
+        "Pakistan",
+        "South Africa",
+        "Southeast Asia",
+        "UK",
+        "US"
+      ],
+      "score": 0.6215,
+      "mentions": 14,
+      "diversity": 8
+    },
+    {
+      "rank": 6,
+      "headline": "Hezbollah urges nationwide strike in Lebanon over explosives case",
+      "summary": "Hezbollah has called for a nationwide strike and protests in Lebanon, responding to a legal case involving explosives that the organization views as politically motivated. Supporters have already clashed with security forces near government buildings in Beirut, with demonstrations involving fireworks and confrontations with police.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The Express Tribune",
+          "link": "https://tribune.com.pk/story/2644528/hezbollah-supporters-clash-with-security-forces-near-government-headquarters-in-beirut"
+        }
+      ],
+      "source_count": 7,
+      "regions": [
+        "Africa",
+        "Europe",
+        "Germany",
+        "Middle East",
+        "Pakistan",
+        "Southeast Asia"
+      ],
+      "score": 0.5253,
+      "mentions": 7,
+      "diversity": 5
+    },
+    {
+      "rank": 7,
+      "headline": "Syrians celebrate two years since ouster of Assad dynasty",
+      "summary": "Syrians mark the second anniversary of Bashar al-Assad's departure from power, with public celebrations reflecting relief at the end of a regime that ruled for decades. The milestone comes as the country faces significant challenges in reconstruction and establishing new governance structures following the rapid collapse of Assad's government.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/08/nx-s1-6054883/syria-celebrates-two-years-after-assads-fall"
+        },
+        {
+          "name": "Euronews",
+          "link": "https://www.euronews.com/2026/12/08/the-hidden-and-deadly-obstacle-to-syrias-recovery"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Africa",
+        "Europe",
+        "Middle East",
+        "Southeast Asia",
+        "US"
+      ],
+      "score": 0.5055,
+      "mentions": 5,
+      "diversity": 5
+    },
+    {
+      "rank": 8,
+      "headline": "Pakistan attacks Afghan site after terror attack on mine project",
+      "summary": "Pakistan conducted an airstrike on a site in Afghanistan in retaliation for a terror attack that targeted a mining project, with Pakistani officials claiming more than three dozen militants were killed. The strike reflects escalating tensions between the two countries over cross-border militant activity.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/asia/south-asia/article/3377270/pakistani-air-strike-afghanistan-kills-3-security-personnel-officials-say"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/over-three-dozen-terrorists-killed-in-strike-on-terror-camp-in-afghanistan-pakistan/article71792675.ece"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Canada",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Thailand"
+      ],
+      "score": 0.48,
+      "mentions": 6,
+      "diversity": 5
+    },
+    {
+      "rank": 9,
+      "headline": "Social media ban will be 'emergency brake' for online harm to children, government says",
+      "summary": "The UK government is implementing a ban on social media access for children under 16, which takes effect in May as a measure to reduce online harms young people face. The legislation establishes legal accountability for platforms rather than penalizing children, shifting responsibility to companies to verify age and restrict minors' access.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "Bangkok Post",
+          "link": "https://www.bangkokpost.com/world/3368656/uk-to-ban-social-media-for-under16s-from-may"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Germany",
+        "Thailand",
+        "UK"
+      ],
+      "score": 0.43,
+      "mentions": 4,
+      "diversity": 2
+    },
+    {
+      "rank": 10,
+      "headline": "Ethiopian athlete Gesese killed and body hidden under bed",
+      "summary": "Ethiopian runner Frehiwot Gesese, 20, was found dead in her home with her husband identified as a suspect in her death. The discovery of her body hidden under a bed marks a tragic loss for the athletics community in a country known for distance-running talent.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/ethiopian-athlete-20-dies-with-husband-named-as-suspect/a-80166772?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "ABC News Australia",
+          "link": "https://www.abc.net.au/news/2026-12-09/ethiopian-runner-frehiwot-gesese-dead-husband-main-suspect/107477954"
+        }
+      ],
+      "source_count": 4,
+      "regions": [
+        "Africa",
+        "Australia",
+        "Germany",
+        "UK"
+      ],
+      "score": 0.4238,
+      "mentions": 4,
+      "diversity": 3
+    }
+  ]
+}
