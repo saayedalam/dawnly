@@ -1,376 +1,378 @@
 {
-  "published_at": "2026-12-08T21:54:19.879977+00:00",
+  "published_at": "2026-12-10T00:44:46.748584+00:00",
   "story_count": 10,
   "stories": [
     {
       "rank": 1,
-      "headline": "Illegal chip diversions and espionage expose China's tech acquisition networks",
-      "summary": "A U.S. executive faces charges for allegedly redirecting advanced Nvidia processors intended for domestic use to Chinese buyers, circumventing export controls on sensitive technology. The case implicates Megaspeed, a company with documented connections to Chinese intelligence agencies, in what authorities describe as a systematic effort to acquire restricted artificial intelligence chips.",
+      "headline": "Geopolitical tensions reshape tech and defense strategies globally",
+      "summary": "Nvidia's board has reduced CEO Jensen Huang's salary to $1 and flagged potential regulatory fines related to allegations involving a Chinese businessman's involvement with the company. The move reflects heightened scrutiny of AI firms' connections to China at a moment when U.S. officials warn that China is advancing in robotics and physical AI capabilities.",
       "is_grouped": true,
-      "angle_count": 3,
+      "angle_count": 4,
       "angles": [
         {
-          "headline": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-          "summary": "A U.S. executive faces charges for allegedly redirecting advanced Nvidia processors intended for domestic use to Chinese buyers, circumventing export controls on sensitive technology. The case implicates Megaspeed, a company with documented connections to Chinese intelligence agencies, in what authorities describe as a systematic effort to acquire restricted artificial intelligence chips."
+          "headline": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+          "summary": "Nvidia's board has reduced CEO Jensen Huang's salary to $1 and flagged potential regulatory fines related to allegations involving a Chinese businessman's involvement with the company. The move reflects heightened scrutiny of AI firms' connections to China at a moment when U.S. officials warn that China is advancing in robotics and physical AI capabilities."
         },
         {
-          "headline": "Australian police charge accountant with spying for China",
-          "summary": "Australian police have charged an accountant with foreign interference after alleging he conducted surveillance on Hong Kong activists at the direction of Chinese intelligence. The case reflects ongoing concerns about espionage activities within Australia and efforts by foreign governments to gather intelligence on political dissidents abroad."
+          "headline": "EU announces economic protection measures",
+          "summary": "The European Union introduces measures designed to reduce economic vulnerability and strengthen its strategic independence in global trade. The initiatives address supply-chain dependencies and prepare the bloc to respond to potential trade tensions without immediately escalating into conflict."
         },
         {
-          "headline": "Zhuhai air show: Flying Blade highlights China’s push for modular naval drones",
-          "summary": "China displays the Flying Blade, a modular naval drone designed for flexible mission configurations, as part of a broader defense technology portfolio revealed at the Zhuhai air show. The showcase reflects China's strategic focus on autonomous systems and anti-submarine capabilities to protect its expanding naval assets, including newly commissioned light carriers."
+          "headline": "US plans space weapon test in 2027, Air Force chief says",
+          "summary": "The US Air Force plans to test a space-based weapon system by 2027, marking an expansion of military capabilities beyond Earth's atmosphere. This development reflects growing competition with China and Russia over space dominance, as multiple nations pursue weapons designed to operate in orbital environments."
         }
       ],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss"
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez"
         },
         {
-          "name": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html"
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/china/diplomacy/article/3377499/us-lawmakers-experts-warn-china-holds-lead-physical-ai-robotics-arms-race"
         }
       ],
-      "source_count": 14,
+      "source_count": 15,
       "regions": [
+        "Asia-Pacific",
         "Canada",
+        "Europe",
         "Germany",
+        "Global",
         "Hong Kong",
         "India",
-        "Indonesia",
         "Japan",
-        "Middle East",
         "Pakistan",
-        "South Africa",
         "Southeast Asia",
         "UK",
         "US"
       ],
-      "score": 0.545,
-      "mentions": 19,
+      "score": 0.74,
+      "mentions": 27,
       "diversity": 12
     },
     {
       "rank": 2,
-      "headline": "Far right takes power in a German state for first time since World War Two",
-      "summary": "The far-right Alternative for Germany (AfD) has secured a governing role in Saxony-Anhalt, marking the first time a far-right party leads a German state since the Nazi era ended in 1945. The party's ascent reflects growing support in eastern Germany and raises questions about policy shifts on immigration, EU relations, and social issues under its leadership.",
+      "headline": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "summary": "The Federal Reserve raised its benchmark interest rate and indicated more increases may come in 2027, responding to persistent inflation concerns that have shaped monetary policy throughout the year. Higher borrowing costs affect everything from mortgage rates to credit card debt, making this decision significant for households and businesses planning spending and investment.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss"
+          "link": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss"
         },
         {
-          "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/trump-lashes-out-at-fed-after-us-interest-rate-hike/a-80185881?maca=en-rss-en-all-1573-xml-mrss"
         }
       ],
-      "source_count": 20,
+      "source_count": 10,
       "regions": [
-        "Africa",
-        "Australia",
-        "Brazil",
-        "Canada",
-        "Europe",
         "Germany",
+        "Global",
         "Hong Kong",
         "India",
+        "Indonesia",
         "Middle East",
-        "North Africa",
-        "Pakistan",
-        "South Africa",
-        "South America",
-        "Southeast Asia",
-        "Thailand",
         "UK",
         "US"
       ],
-      "score": 0.825,
-      "mentions": 32,
-      "diversity": 9
+      "score": 0.7297,
+      "mentions": 12,
+      "diversity": 7
     },
     {
       "rank": 3,
-      "headline": "Ukraine: Zelenskyy says US 'pressure' on Russia can stop the war",
-      "summary": "Zelenskyy argues that American diplomatic and economic pressure on Russia represents the most viable path to ending the war, shifting focus toward negotiation rather than military escalation. The statement comes as Trump administration officials propose conditioning Ukraine aid on domestic political outcomes, creating tension between Kyiv's reliance on US support and Washington's shifting priorities.",
+      "headline": "Diana's 'revenge dress' sells for $5.8m at New York auction",
+      "summary": "Princess Diana's black silk gown, famously worn to a 1994 charity event shortly after her separation from Prince Charles, sold at a New York auction for $7.2 million, setting a record for royal fashion. The dress's cultural significance as a symbol of Diana's independence and reinvention continues to captivate collectors and the public nearly three decades later.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/ukraine-zelenskyy-says-us-pressure-on-russia-can-stop-the-war/live-80164143?maca=en-rss-en-all-1573-xml-mrss"
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Financial Times",
-          "link": "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a?syn-25a6b1a6=1"
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/princess-dianas-revenge-dress-sells-for-7-2m-setting-a-world-record?traffic_source=rss"
         },
         {
-          "name": "The Express Tribune",
-          "link": "https://tribune.com.pk/story/2644530/hegseth-drafts-order-to-halt-us-aid-to-ukraine-pull-troops-from-europe-if-govt-shuts-down-report"
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/09/style/princess-diana-revenge-dress-auction.html"
         }
       ],
-      "source_count": 7,
+      "source_count": 9,
       "regions": [
         "Australia",
         "Canada",
-        "Germany",
-        "Pakistan",
-        "South America",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "New Zealand",
+        "Southeast Asia",
         "UK",
-        "Ukraine"
+        "US"
       ],
-      "score": 0.6571,
-      "mentions": 22,
-      "diversity": 5
+      "score": 0.7263,
+      "mentions": 10,
+      "diversity": 7
     },
     {
       "rank": 4,
-      "headline": "Beijing residents react to NYC Subway killing of Chinese immigrant",
-      "summary": "A Chinese chef was killed on the New York City subway, prompting reactions in Beijing and raising questions about whether the death was motivated by anti-Asian sentiment. The incident has sparked concern among both Chinese residents and Asian communities in New York about safety and discrimination.",
+      "headline": "Andrew Tate charged in UK with sexual activity with a child",
+      "summary": "Andrew Tate, a prominent online influencer, faces four new charges in the UK related to sexual activity with a 15-year-old girl. The charges represent an expansion of previous allegations against him and move the case forward in the British legal system.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss"
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute"
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/9/manosphere-influencer-andrew-tate-faces-4-new-counts-of-sex-offence-charges?traffic_source=rss"
         },
         {
           "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/china/diplomacy/article/3377330/was-it-because-he-was-chinese-new-york-subway-murder-heightens-concerns-about-hate-crime"
+          "link": "https://www.scmp.com/news/world/europe/article/3377485/andrew-tate-charged-uk-4-new-counts-sexual-activity-girl-15"
         }
       ],
-      "source_count": 7,
+      "source_count": 8,
       "regions": [
-        "Africa",
+        "Australia",
+        "Canada",
         "Europe",
         "Hong Kong",
-        "India",
         "Middle East",
+        "Pakistan",
         "Southeast Asia",
-        "US"
+        "UK"
       ],
-      "score": 0.6374,
-      "mentions": 9,
+      "score": 0.7229,
+      "mentions": 8,
       "diversity": 7
     },
     {
       "rank": 5,
-      "headline": "AOC announces Senate bid, forgoing campaign for president",
-      "summary": "Alexandria Ocasio-Cortez has announced she will run for the U.S. Senate in 2028 to represent New York, choosing to pursue a statewide office rather than the presidency. Her decision to skip the presidential race reshapes the Democratic field and positions her as a potential successor to Chuck Schumer's seat.",
+      "headline": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+      "summary": "Houthi rebels from Yemen struck the Kingdom Tower in Riyadh with a projectile, injuring 13 people in the attack. The group, which receives backing from Iran, has claimed responsibility for targeting both the skyscraper and port facilities in separate strikes across Saudi Arabia.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/aoc-announces-senate-bid-forgoing-campaign-for-president?traffic_source=rss"
-        },
-        {
-          "name": "Financial Times",
-          "link": "https://www.ft.com/content/3360bdb0-c8b5-430a-9c7e-aea6decdcaae?syn-25a6b1a6=1"
-        },
-        {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/united-states-canada/article/3377337/ocasio-cortez-announces-2028-senate-run-replace-schumer-skips-white-house"
-        }
-      ],
-      "source_count": 12,
-      "regions": [
-        "Australia",
-        "Canada",
-        "Hong Kong",
-        "India",
-        "Middle East",
-        "North Africa",
-        "Pakistan",
-        "South Africa",
-        "Southeast Asia",
-        "UK",
-        "US"
-      ],
-      "score": 0.6215,
-      "mentions": 14,
-      "diversity": 8
-    },
-    {
-      "rank": 6,
-      "headline": "Hezbollah urges nationwide strike in Lebanon over explosives case",
-      "summary": "Hezbollah has called for a nationwide strike and protests in Lebanon, responding to a legal case involving explosives that the organization views as politically motivated. Supporters have already clashed with security forces near government buildings in Beirut, with demonstrations involving fireworks and confrontations with police.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss"
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital"
         },
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
-          "name": "The Express Tribune",
-          "link": "https://tribune.com.pk/story/2644528/hezbollah-supporters-clash-with-security-forces-near-government-headquarters-in-beirut"
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc?syn-25a6b1a6=1"
         }
       ],
-      "source_count": 7,
+      "source_count": 9,
       "regions": [
         "Africa",
+        "Canada",
         "Europe",
         "Germany",
+        "India",
+        "Middle East",
+        "South Africa",
+        "UK",
+        "US"
+      ],
+      "score": 0.6881,
+      "mentions": 15,
+      "diversity": 5
+    },
+    {
+      "rank": 6,
+      "headline": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "summary": "Gadi Eisenkot secures a coalition agreement with an ultra-Orthodox party, strengthening his pathway to form a government that could replace Netanyahu. The Israeli Parliament is set to vote on his candidacy on December 10, with this deal expanding his coalition's parliamentary support ahead of that crucial ballot.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/israel-eisenkot-strikes-deal-with-ultra-orthodox-party/a-80184874?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/middle-east/article/3377471/israels-eisenkot-strikes-deal-ultra-orthodox-party-boosting-pm-bid"
+        }
+      ],
+      "source_count": 8,
+      "regions": [
+        "Canada",
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
         "Middle East",
         "Pakistan",
-        "Southeast Asia"
+        "UK"
       ],
-      "score": 0.5253,
-      "mentions": 7,
+      "score": 0.6479,
+      "mentions": 10,
       "diversity": 5
     },
     {
       "rank": 7,
-      "headline": "Syrians celebrate two years since ouster of Assad dynasty",
-      "summary": "Syrians mark the second anniversary of Bashar al-Assad's departure from power, with public celebrations reflecting relief at the end of a regime that ruled for decades. The milestone comes as the country faces significant challenges in reconstruction and establishing new governance structures following the rapid collapse of Assad's government.",
+      "headline": "Why has the far-right won power in Germany?",
+      "summary": "The AfD, Germany's far-right party, has gained sufficient support to lead a state government in Saxony-Anhalt, breaking a long-standing political consensus that excluded such parties from executive power. Rising public concern over migration, economic pressures, and dissatisfaction with established parties has enabled the AfD to overcome the traditional \"firewall\" that other German parties maintained against cooperation with far-right movements.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss"
+          "link": "https://www.aljazeera.com/video/inside-story/2026/12/9/why-has-the-far-right-won-power-in?traffic_source=rss"
         },
         {
-          "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/08/nx-s1-6054883/syria-celebrates-two-years-after-assads-fall"
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/afd-government-in-saxony-anhalt-how-far-right-is-it/a-80183494?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
-          "name": "Euronews",
-          "link": "https://www.euronews.com/2026/12/08/the-hidden-and-deadly-obstacle-to-syrias-recovery"
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/how-did-a-far-right-party-breach-the-german-firewall-explained/article71794104.ece"
         }
       ],
-      "source_count": 5,
+      "source_count": 8,
       "regions": [
-        "Africa",
         "Europe",
+        "Germany",
+        "Global",
+        "India",
         "Middle East",
+        "Pakistan",
         "Southeast Asia",
-        "US"
+        "Ukraine"
       ],
-      "score": 0.5055,
-      "mentions": 5,
+      "score": 0.5517,
+      "mentions": 9,
       "diversity": 5
     },
     {
       "rank": 8,
-      "headline": "Pakistan attacks Afghan site after terror attack on mine project",
-      "summary": "Pakistan conducted an airstrike on a site in Afghanistan in retaliation for a terror attack that targeted a mining project, with Pakistani officials claiming more than three dozen militants were killed. The strike reflects escalating tensions between the two countries over cross-border militant activity.",
+      "headline": "US House passes stopgap funding bill as government shutdown looms",
+      "summary": "The House has passed a temporary funding measure to keep the government operating past the approaching deadline, purchasing time for negotiations. The Senate remains divided on whether to accept this stopgap or pursue a broader spending agreement, leaving the shutdown risk unresolved.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-all-1573-xml-mrss"
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss"
         },
         {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/asia/south-asia/article/3377270/pakistani-air-strike-afghanistan-kills-3-security-personnel-officials-say"
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html"
         },
         {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/over-three-dozen-terrorists-killed-in-strike-on-terror-camp-in-afghanistan-pakistan/article71792675.ece"
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/f16b0234-29bb-4843-ba09-9f56c5de5822?syn-25a6b1a6=1"
         }
       ],
-      "source_count": 5,
+      "source_count": 6,
       "regions": [
         "Canada",
-        "Germany",
         "Hong Kong",
-        "India",
-        "Thailand"
+        "Middle East",
+        "Southeast Asia",
+        "UK",
+        "US"
       ],
-      "score": 0.48,
+      "score": 0.5199,
       "mentions": 6,
       "diversity": 5
     },
     {
       "rank": 9,
-      "headline": "Social media ban will be 'emergency brake' for online harm to children, government says",
-      "summary": "The UK government is implementing a ban on social media access for children under 16, which takes effect in May as a measure to reduce online harms young people face. The legislation establishes legal accountability for platforms rather than penalizing children, shifting responsibility to companies to verify age and restrict minors' access.",
+      "headline": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "summary": "Secretary of State Marco Rubio criticized Ukrainian President Volodymyr Zelensky for questioning American commitment to Ukraine's defense, characterizing the response as ungrateful. Rubio's remarks reflect tensions between the Trump administration and Kyiv over how the U.S. should approach the ongoing conflict and peace negotiations.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-all-1573-xml-mrss"
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/rubio-urges-zelenskyy-to-show-us-gratitude-after-trump-remarks?traffic_source=rss"
         },
         {
-          "name": "Bangkok Post",
-          "link": "https://www.bangkokpost.com/world/3368656/uk-to-ban-social-media-for-under16s-from-may"
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb?syn-25a6b1a6=1"
         }
       ],
-      "source_count": 3,
+      "source_count": 6,
       "regions": [
-        "Germany",
-        "Thailand",
+        "Middle East",
+        "Pakistan",
+        "Southeast Asia",
         "UK"
       ],
-      "score": 0.43,
-      "mentions": 4,
-      "diversity": 2
+      "score": 0.5099,
+      "mentions": 6,
+      "diversity": 4
     },
     {
       "rank": 10,
-      "headline": "Ethiopian athlete Gesese killed and body hidden under bed",
-      "summary": "Ethiopian runner Frehiwot Gesese, 20, was found dead in her home with her husband identified as a suspect in her death. The discovery of her body hidden under a bed marks a tragic loss for the athletics community in a country known for distance-running talent.",
+      "headline": "Watch: What's behind the public shutdown in Iran?",
+      "summary": "Iran has closed schools, banks, and government offices to conserve fuel amid simultaneous energy shortages and a respiratory illness outbreak. The closures reflect mounting pressure on the country's resources from both regional conflict and domestic health challenges.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/videos/ckr5gp07r2r8o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/ethiopian-athlete-20-dies-with-husband-named-as-suspect/a-80166772?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/iran-shuts-down-public-facilities-over-fuel-shortages-flu-outbreak/a-80176996?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
-          "name": "ABC News Australia",
-          "link": "https://www.abc.net.au/news/2026-12-09/ethiopian-runner-frehiwot-gesese-dead-husband-main-suspect/107477954"
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html"
         }
       ],
-      "source_count": 4,
+      "source_count": 7,
       "regions": [
-        "Africa",
-        "Australia",
+        "Europe",
         "Germany",
-        "UK"
+        "Global",
+        "Hong Kong",
+        "Indonesia",
+        "UK",
+        "US"
       ],
-      "score": 0.4238,
-      "mentions": 4,
-      "diversity": 3
+      "score": 0.501,
+      "mentions": 7,
+      "diversity": 5
     }
   ]
 }

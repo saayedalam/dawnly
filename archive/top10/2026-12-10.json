@@ -1,0 +1,378 @@
+{
+  "published_at": "2026-12-10T00:44:46.748584+00:00",
+  "story_count": 10,
+  "stories": [
+    {
+      "rank": 1,
+      "headline": "Geopolitical tensions reshape tech and defense strategies globally",
+      "summary": "Nvidia's board has reduced CEO Jensen Huang's salary to $1 and flagged potential regulatory fines related to allegations involving a Chinese businessman's involvement with the company. The move reflects heightened scrutiny of AI firms' connections to China at a moment when U.S. officials warn that China is advancing in robotics and physical AI capabilities.",
+      "is_grouped": true,
+      "angle_count": 4,
+      "angles": [
+        {
+          "headline": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+          "summary": "Nvidia's board has reduced CEO Jensen Huang's salary to $1 and flagged potential regulatory fines related to allegations involving a Chinese businessman's involvement with the company. The move reflects heightened scrutiny of AI firms' connections to China at a moment when U.S. officials warn that China is advancing in robotics and physical AI capabilities."
+        },
+        {
+          "headline": "EU announces economic protection measures",
+          "summary": "The European Union introduces measures designed to reduce economic vulnerability and strengthen its strategic independence in global trade. The initiatives address supply-chain dependencies and prepare the bloc to respond to potential trade tensions without immediately escalating into conflict."
+        },
+        {
+          "headline": "US plans space weapon test in 2027, Air Force chief says",
+          "summary": "The US Air Force plans to test a space-based weapon system by 2027, marking an expansion of military capabilities beyond Earth's atmosphere. This development reflects growing competition with China and Russia over space dominance, as multiple nations pursue weapons designed to operate in orbital environments."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/china/diplomacy/article/3377499/us-lawmakers-experts-warn-china-holds-lead-physical-ai-robotics-arms-race"
+        }
+      ],
+      "source_count": 15,
+      "regions": [
+        "Asia-Pacific",
+        "Canada",
+        "Europe",
+        "Germany",
+        "Global",
+        "Hong Kong",
+        "India",
+        "Japan",
+        "Pakistan",
+        "Southeast Asia",
+        "UK",
+        "US"
+      ],
+      "score": 0.74,
+      "mentions": 27,
+      "diversity": 12
+    },
+    {
+      "rank": 2,
+      "headline": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "summary": "The Federal Reserve raised its benchmark interest rate and indicated more increases may come in 2027, responding to persistent inflation concerns that have shaped monetary policy throughout the year. Higher borrowing costs affect everything from mortgage rates to credit card debt, making this decision significant for households and businesses planning spending and investment.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/trump-lashes-out-at-fed-after-us-interest-rate-hike/a-80185881?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 10,
+      "regions": [
+        "Germany",
+        "Global",
+        "Hong Kong",
+        "India",
+        "Indonesia",
+        "Middle East",
+        "UK",
+        "US"
+      ],
+      "score": 0.7297,
+      "mentions": 12,
+      "diversity": 7
+    },
+    {
+      "rank": 3,
+      "headline": "Diana's 'revenge dress' sells for $5.8m at New York auction",
+      "summary": "Princess Diana's black silk gown, famously worn to a 1994 charity event shortly after her separation from Prince Charles, sold at a New York auction for $7.2 million, setting a record for royal fashion. The dress's cultural significance as a symbol of Diana's independence and reinvention continues to captivate collectors and the public nearly three decades later.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/princess-dianas-revenge-dress-sells-for-7-2m-setting-a-world-record?traffic_source=rss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/09/style/princess-diana-revenge-dress-auction.html"
+        }
+      ],
+      "source_count": 9,
+      "regions": [
+        "Australia",
+        "Canada",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "New Zealand",
+        "Southeast Asia",
+        "UK",
+        "US"
+      ],
+      "score": 0.7263,
+      "mentions": 10,
+      "diversity": 7
+    },
+    {
+      "rank": 4,
+      "headline": "Andrew Tate charged in UK with sexual activity with a child",
+      "summary": "Andrew Tate, a prominent online influencer, faces four new charges in the UK related to sexual activity with a 15-year-old girl. The charges represent an expansion of previous allegations against him and move the case forward in the British legal system.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/9/manosphere-influencer-andrew-tate-faces-4-new-counts-of-sex-offence-charges?traffic_source=rss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/europe/article/3377485/andrew-tate-charged-uk-4-new-counts-sexual-activity-girl-15"
+        }
+      ],
+      "source_count": 8,
+      "regions": [
+        "Australia",
+        "Canada",
+        "Europe",
+        "Hong Kong",
+        "Middle East",
+        "Pakistan",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.7229,
+      "mentions": 8,
+      "diversity": 7
+    },
+    {
+      "rank": 5,
+      "headline": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+      "summary": "Houthi rebels from Yemen struck the Kingdom Tower in Riyadh with a projectile, injuring 13 people in the attack. The group, which receives backing from Iran, has claimed responsibility for targeting both the skyscraper and port facilities in separate strikes across Saudi Arabia.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc?syn-25a6b1a6=1"
+        }
+      ],
+      "source_count": 9,
+      "regions": [
+        "Africa",
+        "Canada",
+        "Europe",
+        "Germany",
+        "India",
+        "Middle East",
+        "South Africa",
+        "UK",
+        "US"
+      ],
+      "score": 0.6881,
+      "mentions": 15,
+      "diversity": 5
+    },
+    {
+      "rank": 6,
+      "headline": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "summary": "Gadi Eisenkot secures a coalition agreement with an ultra-Orthodox party, strengthening his pathway to form a government that could replace Netanyahu. The Israeli Parliament is set to vote on his candidacy on December 10, with this deal expanding his coalition's parliamentary support ahead of that crucial ballot.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/israel-eisenkot-strikes-deal-with-ultra-orthodox-party/a-80184874?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/middle-east/article/3377471/israels-eisenkot-strikes-deal-ultra-orthodox-party-boosting-pm-bid"
+        }
+      ],
+      "source_count": 8,
+      "regions": [
+        "Canada",
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "Pakistan",
+        "UK"
+      ],
+      "score": 0.6479,
+      "mentions": 10,
+      "diversity": 5
+    },
+    {
+      "rank": 7,
+      "headline": "Why has the far-right won power in Germany?",
+      "summary": "The AfD, Germany's far-right party, has gained sufficient support to lead a state government in Saxony-Anhalt, breaking a long-standing political consensus that excluded such parties from executive power. Rising public concern over migration, economic pressures, and dissatisfaction with established parties has enabled the AfD to overcome the traditional \"firewall\" that other German parties maintained against cooperation with far-right movements.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/inside-story/2026/12/9/why-has-the-far-right-won-power-in?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/afd-government-in-saxony-anhalt-how-far-right-is-it/a-80183494?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/how-did-a-far-right-party-breach-the-german-firewall-explained/article71794104.ece"
+        }
+      ],
+      "source_count": 8,
+      "regions": [
+        "Europe",
+        "Germany",
+        "Global",
+        "India",
+        "Middle East",
+        "Pakistan",
+        "Southeast Asia",
+        "Ukraine"
+      ],
+      "score": 0.5517,
+      "mentions": 9,
+      "diversity": 5
+    },
+    {
+      "rank": 8,
+      "headline": "US House passes stopgap funding bill as government shutdown looms",
+      "summary": "The House has passed a temporary funding measure to keep the government operating past the approaching deadline, purchasing time for negotiations. The Senate remains divided on whether to accept this stopgap or pursue a broader spending agreement, leaving the shutdown risk unresolved.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html"
+        },
+        {
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/f16b0234-29bb-4843-ba09-9f56c5de5822?syn-25a6b1a6=1"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Canada",
+        "Hong Kong",
+        "Middle East",
+        "Southeast Asia",
+        "UK",
+        "US"
+      ],
+      "score": 0.5199,
+      "mentions": 6,
+      "diversity": 5
+    },
+    {
+      "rank": 9,
+      "headline": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "summary": "Secretary of State Marco Rubio criticized Ukrainian President Volodymyr Zelensky for questioning American commitment to Ukraine's defense, characterizing the response as ungrateful. Rubio's remarks reflect tensions between the Trump administration and Kyiv over how the U.S. should approach the ongoing conflict and peace negotiations.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/rubio-urges-zelenskyy-to-show-us-gratitude-after-trump-remarks?traffic_source=rss"
+        },
+        {
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb?syn-25a6b1a6=1"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Middle East",
+        "Pakistan",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.5099,
+      "mentions": 6,
+      "diversity": 4
+    },
+    {
+      "rank": 10,
+      "headline": "Watch: What's behind the public shutdown in Iran?",
+      "summary": "Iran has closed schools, banks, and government offices to conserve fuel amid simultaneous energy shortages and a respiratory illness outbreak. The closures reflect mounting pressure on the country's resources from both regional conflict and domestic health challenges.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/videos/ckr5gp07r2r8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/iran-shuts-down-public-facilities-over-fuel-shortages-flu-outbreak/a-80176996?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html"
+        }
+      ],
+      "source_count": 7,
+      "regions": [
+        "Europe",
+        "Germany",
+        "Global",
+        "Hong Kong",
+        "Indonesia",
+        "UK",
+        "US"
+      ],
+      "score": 0.501,
+      "mentions": 7,
+      "diversity": 5
+    }
+  ]
+}
