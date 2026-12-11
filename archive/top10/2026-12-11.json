@@ -1,0 +1,355 @@
+{
+  "published_at": "2026-12-11T03:11:45.671605+00:00",
+  "story_count": 10,
+  "stories": [
+    {
+      "rank": 1,
+      "headline": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+      "summary": "Gadi Eisenkot replaces Benjamin Netanyahu as Israel's prime minister following a confidence vote, ending Netanyahu's lengthy tenure leading the government. Eisenkot, a former military chief of staff, now faces the task of forming his cabinet and addressing ongoing regional tensions and domestic challenges.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government"
+        }
+      ],
+      "source_count": 24,
+      "regions": [
+        "Africa",
+        "Australia",
+        "Canada",
+        "Europe",
+        "Germany",
+        "Global",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "North Africa",
+        "Pakistan",
+        "South Africa",
+        "South America",
+        "Southeast Asia",
+        "Thailand",
+        "UK",
+        "US",
+        "West Africa"
+      ],
+      "score": 0.775,
+      "mentions": 66,
+      "diversity": 10
+    },
+    {
+      "rank": 2,
+      "headline": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+      "summary": "Nvidia CEO Jensen Huang announces the company will restructure how it sells advanced chips in response to concerns that its products are being illegally diverted to China despite export restrictions. The overhaul aims to implement safeguards that prevent unauthorized transfers while addressing criticism from US lawmakers who have scrutinized the company's compliance during classified briefings.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/us-lawmakers-blast-nvidia-ceo-after-classified-hearing?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 12,
+      "regions": [
+        "Australia",
+        "Canada",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Japan",
+        "Middle East",
+        "South America",
+        "Southeast Asia",
+        "UK",
+        "US"
+      ],
+      "score": 0.6731,
+      "mentions": 20,
+      "diversity": 8
+    },
+    {
+      "rank": 3,
+      "headline": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+      "summary": "Putin stated at his year-end press conference that Russia holds a strong military position in Ukraine and highlighted the country's nuclear capabilities as a deterrent. He reaffirmed plans to expand Russia's control in southern Ukraine and strengthen defenses in the Kaliningrad region while addressing domestic questions about the conflict's duration.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/russia-s-putin-responds-to-questions-in-annual-press-conference/a-80187081?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/2aa21dbb-b39a-4cd3-bfa7-e2057910fa5c?syn-25a6b1a6=1"
+        }
+      ],
+      "source_count": 14,
+      "regions": [
+        "Africa",
+        "Canada",
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "North Africa",
+        "Pakistan",
+        "Russia",
+        "Southeast Asia",
+        "UK",
+        "US",
+        "Ukraine"
+      ],
+      "score": 0.5855,
+      "mentions": 29,
+      "diversity": 7
+    },
+    {
+      "rank": 4,
+      "headline": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
+      "summary": "Former UN human rights chief Navi Pillay stood by her report concluding that Israel's actions in Gaza constitute genocide, delivering the message as she accepted the 2026 Nobel Peace Prize. She called on European nations to provide concrete support to the International Criminal Court, which faces pressure and potential sanctions from the United States over its investigations.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/europe/article/3377630/nobel-peace-prize-winner-pillay-urges-europe-support-icc-facing-us-sanctions"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/nobel-peace-prize-laureate-pillay-urges-europe-to-give-practical-support-to-international-criminal-court/article71799657.ece"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Africa",
+        "Europe",
+        "Hong Kong",
+        "India",
+        "Middle East"
+      ],
+      "score": 0.5003,
+      "mentions": 12,
+      "diversity": 5
+    },
+    {
+      "rank": 5,
+      "headline": "Don McLean, singer of American Pie, dies at 81",
+      "summary": "Don McLean, the singer-songwriter best known for his 1971 hit \"American Pie,\" has died at age 81. The eight-minute song became one of the most iconic works in American music history, earning McLean induction into the Songwriters Hall of Fame and establishing a career spanning more than five decades.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html"
+        }
+      ],
+      "source_count": 7,
+      "regions": [
+        "Canada",
+        "Germany",
+        "Hong Kong",
+        "New Zealand",
+        "Southeast Asia",
+        "UK",
+        "US"
+      ],
+      "score": 0.4506,
+      "mentions": 9,
+      "diversity": 5
+    },
+    {
+      "rank": 6,
+      "headline": "Buyer of Princess Diana's 'revenge dress' revealed",
+      "summary": "Princess Diana's iconic black dress, worn during a pivotal 1994 appearance after her separation from Prince Charles, sold at auction for a record price that reflects its cultural significance. The garment's enduring appeal stems from its association with a moment when Diana reclaimed her public image and asserted her independence.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys"
+        },
+        {
+          "name": "Sydney Morning Herald",
+          "link": "https://www.smh.com.au/world/north-america/princess-diana-s-revenge-dress-sells-for-record-after-8-8-million-winning-bid-20261210-p61l91.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Australia",
+        "UK",
+        "US"
+      ],
+      "score": 0.4167,
+      "mentions": 3,
+      "diversity": 3
+    },
+    {
+      "rank": 7,
+      "headline": "Why is the UK blocking visitor visas for Eritreans?",
+      "summary": "The UK has suspended visitor visas for Eritrean nationals in response to Eritrea's refusal to cooperate with the return of Eritrean migrants who lack legal status in Britain. This visa restriction is designed to pressure the Eritrean government into accepting deportations and complying with standard repatriation agreements.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/uk-bans-visas-for-eritrean-nationals-over-refused-migrant-returns/a-80190653?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/uk-bars-eritrean-nationals-citing-refusal-to-accept-deportations/article71799501.ece"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Germany",
+        "India",
+        "Middle East"
+      ],
+      "score": 0.4167,
+      "mentions": 3,
+      "diversity": 3
+    },
+    {
+      "rank": 8,
+      "headline": "India news: Modi kicks off 4-nation tour with trip to Czech Republic",
+      "summary": "Prime Minister Modi begins a four-nation tour in the Czech Republic, where India and the country have elevated their relationship to a strategic partnership with plans to triple bilateral trade over five years. The visit signals India's engagement with European nations and comes amid ongoing diplomatic tensions with Canada over recent bilateral disputes.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/india-news-modi-kicks-off-4-nation-tour-with-trip-to-czech-republic/live-80186470?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/national/india-czech-republic-elevate-ties-to-strategic-partnership-set-five-year-goal-to-triple-bilateral-trade/article71802506.ece"
+        },
+        {
+          "name": "The Globe and Mail",
+          "link": "https://www.theglobeandmail.com/world/article-india-narendra-modi-patch-up-relations-canada-trapped-us-china/"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Canada",
+        "Germany",
+        "India"
+      ],
+      "score": 0.4126,
+      "mentions": 7,
+      "diversity": 3
+    },
+    {
+      "rank": 9,
+      "headline": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+      "summary": "Thomas Markle, the father of Meghan Markle, pleads not guilty in Los Angeles to charges related to child sexual abuse material. The BBC was present in court to document the proceedings as the case moves forward through the legal system.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3377657/thomas-markle-pleads-not-guilty-los-angeles-child-sexual-abuse-material-charges"
+        },
+        {
+          "name": "The Straits Times",
+          "link": "https://www.straitstimes.com/world/united-states/thomas-markle-pleads-not-guilty-in-los-angeles-to-child-sex-abuse-material-charges"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Hong Kong",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.3167,
+      "mentions": 3,
+      "diversity": 3
+    },
+    {
+      "rank": 10,
+      "headline": "Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
+      "summary": "Hadi Matar, who stabbed author Salman Rushdie in 2022, received an additional 10-year federal sentence for providing material support to Hezbollah. The conviction reveals connections between the attack on Rushdie and designated terrorist organizations, extending Matar's total prison time significantly.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3377651/salman-rushdies-attacker-sentenced-10-years-federal-prison-over-authors-stabbing"
+        },
+        {
+          "name": "The Globe and Mail",
+          "link": "https://www.theglobeandmail.com/world/article-salman-rushdie-attacker-prison-stabbing/"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Canada",
+        "Hong Kong",
+        "Middle East"
+      ],
+      "score": 0.3167,
+      "mentions": 3,
+      "diversity": 3
+    }
+  ]
+}
