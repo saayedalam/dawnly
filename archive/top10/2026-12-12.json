@@ -1,0 +1,367 @@
+{
+  "published_at": "2026-12-12T03:10:20.088136+00:00",
+  "story_count": 10,
+  "stories": [
+    {
+      "rank": 1,
+      "headline": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "summary": "Both Ukrainian President Zelensky and Russian President Putin have expressed openness to temporary ceasefire proposals during the Christmas and New Year holidays, a framework suggested by the Trump transition team. The signals of support emerge amid continued intense fighting, with Russian strikes on civilian areas in recent days killing dozens in Ukrainian territory.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 18,
+      "regions": [
+        "Africa",
+        "Australia",
+        "Canada",
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "Pakistan",
+        "Russia",
+        "South Africa",
+        "South America",
+        "Southeast Asia",
+        "Thailand",
+        "UK",
+        "Ukraine"
+      ],
+      "score": 0.7053,
+      "mentions": 45,
+      "diversity": 9
+    },
+    {
+      "rank": 2,
+      "headline": "Can Gadi Eisenkot deliver political change in Israel?",
+      "summary": "Gadi Eisenkot, a former military chief, has become Israel's new prime minister and signals a potential shift from Benjamin Netanyahu's governance approach. His appointment has drawn cautious optimism from US officials and international observers watching whether he can address issues like settler violence and reshape Israel's political direction.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html"
+        },
+        {
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/eb7bea37-42cb-4fb6-8fc5-2e4dd6c1112c?syn-25a6b1a6=1"
+        }
+      ],
+      "source_count": 16,
+      "regions": [
+        "Africa",
+        "Australia",
+        "Canada",
+        "Europe",
+        "Hong Kong",
+        "India",
+        "Indonesia",
+        "Middle East",
+        "Russia",
+        "South Africa",
+        "South America",
+        "Southeast Asia",
+        "Thailand",
+        "UK",
+        "US"
+      ],
+      "score": 0.5932,
+      "mentions": 29,
+      "diversity": 9
+    },
+    {
+      "rank": 3,
+      "headline": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "summary": "A person has been killed in a shooting at a Milwaukee mosque that authorities describe as a targeted attack on the Muslim community. The incident marks a significant security concern for the city's Islamic institutions and raises questions about community safety.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_eyewitness-milwaukee-mosque-shooting-111226?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/milwaukee-shooting-gunman-kills-1-injures-1-outside-mosque/a-80205992?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 12,
+      "regions": [
+        "Australia",
+        "Canada",
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "Southeast Asia",
+        "UK",
+        "US"
+      ],
+      "score": 0.5925,
+      "mentions": 19,
+      "diversity": 7
+    },
+    {
+      "rank": 4,
+      "headline": "Who is 'ethical hacker' behind apparent passport details leak?",
+      "summary": "A significant breach of immigration databases has exposed passport details belonging to high-profile figures including members of royal families, technology executives, and world leaders across multiple countries. Authorities in the UK and Nigeria are investigating how the data was accessed, with someone claiming responsibility as an \"ethical hacker\" raising questions about the security of global travel document systems.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/videos/cr15eyep7l25o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/immigration-systems-breach-exposes-high-profile-travel-documents/a-80198354?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 9,
+      "regions": [
+        "Canada",
+        "Germany",
+        "Global",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "Thailand",
+        "UK",
+        "West Africa"
+      ],
+      "score": 0.4925,
+      "mentions": 9,
+      "diversity": 8
+    },
+    {
+      "rank": 5,
+      "headline": "Why some Sikhs say Modi isn’t welcome in Canada",
+      "summary": "Indian Prime Minister Narendra Modi's visit to Canada has prompted protests from some Sikhs who say he bears responsibility for communal violence, particularly the 1984 anti-Sikh riots and more recent incidents. The visit reveals fractures within Canada's Sikh diaspora, with supporters attending rallies while others demand accountability for alleged state failures to protect their community.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/why-some-sikhs-say-modi-isnt-welcome-in-canada?traffic_source=rss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/national/pm-modi-canada-toronto-rally-speech-indian-diaspora-carney-india-ties/article71806775.ece"
+        }
+      ],
+      "source_count": 7,
+      "regions": [
+        "Canada",
+        "India",
+        "Middle East",
+        "Pakistan",
+        "Southeast Asia",
+        "Thailand",
+        "US"
+      ],
+      "score": 0.4179,
+      "mentions": 15,
+      "diversity": 4
+    },
+    {
+      "rank": 6,
+      "headline": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
+      "summary": "England's group stage opponents for the 2027 Women's World Cup are Colombia and Denmark, positioning the Lionesses in a competitive but navigable path toward the final. The United States faces Sweden in their group, setting up a potential rematch between teams with significant recent tournament history.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/fifa-women-s-world-cup-draw-usa-face-sweden-rematch/a-80205098?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Germany",
+        "UK",
+        "US"
+      ],
+      "score": 0.3875,
+      "mentions": 3,
+      "diversity": 2
+    },
+    {
+      "rank": 7,
+      "headline": "Joshua outpoints Fury as anticlimactic showdown ends in jeers",
+      "summary": "Anthony Joshua defeats Tyson Fury by majority decision in their heavyweight championship bout, though the fight fails to deliver the dramatic confrontation many anticipated. The crowd responds with jeers to what proves a cautious, technical matchup between two of boxing's heavyweight contenders.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/sports/liveblog/2026/12/11/tyson-fury-vs-anthony-joshua-live-heavyweight-boxing-bout?traffic_source=rss"
+        },
+        {
+          "name": "ABC News Australia",
+          "link": "https://www.abc.net.au/news/2026-12-12/anthony-joshua-tyson-fury-boxing-fight-live-blog/107491448"
+        }
+      ],
+      "source_count": 4,
+      "regions": [
+        "Australia",
+        "Middle East",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.3812,
+      "mentions": 5,
+      "diversity": 4
+    },
+    {
+      "rank": 8,
+      "headline": "US Dems make last-minute push to stop Iran war funding in shutdown standoff",
+      "summary": "Democratic senators attempted to block funding provisions they viewed as enabling military action against Iran during last-minute negotiations over a government shutdown bill. The Senate ultimately passed a short-term spending measure that kept the government open, leaving the disputed provisions unresolved.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff?traffic_source=rss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html"
+        },
+        {
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1"
+        }
+      ],
+      "source_count": 7,
+      "regions": [
+        "Canada",
+        "Hong Kong",
+        "Middle East",
+        "Southeast Asia",
+        "UK",
+        "US",
+        "Ukraine"
+      ],
+      "score": 0.3741,
+      "mentions": 8,
+      "diversity": 5
+    },
+    {
+      "rank": 9,
+      "headline": "Japan’s viral baby monkey Punch dies",
+      "summary": "Punch, a Japanese macaque who became an international social media sensation for his attachment to an orangutan plushie, has died at age one at a Japanese zoo. The young monkey's videos of playing with and carrying his toy garnered millions of views across platforms, making him a recognizable figure to online audiences worldwide.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/asia/east-asia/article/3377754/japans-viral-baby-monkey-punch-dies"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece"
+        },
+        {
+          "name": "The Express Tribune",
+          "link": "https://tribune.com.pk/story/2645081/what-happened-to-punch-the-monkey-japanese-macaque-famous-for-his-orangutan-plushie-dies-aged-1"
+        }
+      ],
+      "source_count": 7,
+      "regions": [
+        "Australia",
+        "Canada",
+        "Global",
+        "Hong Kong",
+        "India",
+        "Pakistan",
+        "Thailand"
+      ],
+      "score": 0.3274,
+      "mentions": 8,
+      "diversity": 6
+    },
+    {
+      "rank": 10,
+      "headline": "Ryanair reports data breach, affecting half a million passengers",
+      "summary": "Ryanair has disclosed a data breach compromising personal information from approximately 500,000 passengers, joining other European carriers in recent security incidents. The breach exposes the ongoing vulnerability of airline booking systems to unauthorized access and raises questions about industry-wide data protection practices.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss"
+        },
+        {
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1"
+        }
+      ],
+      "source_count": 4,
+      "regions": [
+        "Middle East",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.3148,
+      "mentions": 4,
+      "diversity": 3
+    }
+  ]
+}
