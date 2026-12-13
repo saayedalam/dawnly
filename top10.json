@@ -1,341 +1,260 @@
 {
-  "published_at": "2026-12-12T03:10:20.088136+00:00",
+  "published_at": "2026-12-13T01:58:08.278913+00:00",
   "story_count": 10,
   "stories": [
     {
       "rank": 1,
-      "headline": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-      "summary": "Both Ukrainian President Zelensky and Russian President Putin have expressed openness to temporary ceasefire proposals during the Christmas and New Year holidays, a framework suggested by the Trump transition team. The signals of support emerge amid continued intense fighting, with Russian strikes on civilian areas in recent days killing dozens in Ukrainian territory.",
+      "headline": "Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700",
+      "summary": "A massive explosion at an explosives factory in Serbia killed at least 11 people and injured over 1,700 others, with the blast causing severe damage across the surrounding town. The incident occurred early Saturday morning and left survivors describing widespread destruction and chaos in the affected residential area.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss"
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning"
         },
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-xml-mrss"
-        }
-      ],
-      "source_count": 18,
-      "regions": [
-        "Africa",
-        "Australia",
-        "Canada",
-        "Europe",
-        "Germany",
-        "Hong Kong",
-        "India",
-        "Middle East",
-        "Pakistan",
-        "Russia",
-        "South Africa",
-        "South America",
-        "Southeast Asia",
-        "Thailand",
-        "UK",
-        "Ukraine"
-      ],
-      "score": 0.7053,
-      "mentions": 45,
-      "diversity": 9
-    },
-    {
-      "rank": 2,
-      "headline": "Can Gadi Eisenkot deliver political change in Israel?",
-      "summary": "Gadi Eisenkot, a former military chief, has become Israel's new prime minister and signals a potential shift from Benjamin Netanyahu's governance approach. His appointment has drawn cautious optimism from US officials and international observers watching whether he can address issues like settler violence and reshape Israel's political direction.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss"
-        },
-        {
-          "name": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html"
-        },
-        {
-          "name": "Financial Times",
-          "link": "https://www.ft.com/content/eb7bea37-42cb-4fb6-8fc5-2e4dd6c1112c?syn-25a6b1a6=1"
+          "link": "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-over-1-700/a-80206839?maca=en-rss-en-all-1573-xml-mrss"
         }
       ],
       "source_count": 16,
       "regions": [
         "Africa",
         "Australia",
+        "Brazil",
         "Canada",
-        "Europe",
-        "Hong Kong",
-        "India",
-        "Indonesia",
-        "Middle East",
-        "Russia",
-        "South Africa",
-        "South America",
-        "Southeast Asia",
-        "Thailand",
-        "UK",
-        "US"
-      ],
-      "score": 0.5932,
-      "mentions": 29,
-      "diversity": 9
-    },
-    {
-      "rank": 3,
-      "headline": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-      "summary": "A person has been killed in a shooting at a Milwaukee mosque that authorities describe as a targeted attack on the Muslim community. The incident marks a significant security concern for the city's Islamic institutions and raises questions about community safety.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_eyewitness-milwaukee-mosque-shooting-111226?traffic_source=rss"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/milwaukee-shooting-gunman-kills-1-injures-1-outside-mosque/a-80205992?maca=en-rss-en-all-1573-xml-mrss"
-        }
-      ],
-      "source_count": 12,
-      "regions": [
-        "Australia",
-        "Canada",
+        "Eastern Europe",
         "Europe",
         "Germany",
         "Hong Kong",
         "India",
-        "Middle East",
-        "Southeast Asia",
-        "UK",
-        "US"
-      ],
-      "score": 0.5925,
-      "mentions": 19,
-      "diversity": 7
-    },
-    {
-      "rank": 4,
-      "headline": "Who is 'ethical hacker' behind apparent passport details leak?",
-      "summary": "A significant breach of immigration databases has exposed passport details belonging to high-profile figures including members of royal families, technology executives, and world leaders across multiple countries. Authorities in the UK and Nigeria are investigating how the data was accessed, with someone claiming responsibility as an \"ethical hacker\" raising questions about the security of global travel document systems.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/videos/cr15eyep7l25o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure?traffic_source=rss"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/immigration-systems-breach-exposes-high-profile-travel-documents/a-80198354?maca=en-rss-en-all-1573-xml-mrss"
-        }
-      ],
-      "source_count": 9,
-      "regions": [
-        "Canada",
-        "Germany",
-        "Global",
-        "Hong Kong",
-        "India",
-        "Middle East",
-        "Thailand",
-        "UK",
-        "West Africa"
-      ],
-      "score": 0.4925,
-      "mentions": 9,
-      "diversity": 8
-    },
-    {
-      "rank": 5,
-      "headline": "Why some Sikhs say Modi isn’t welcome in Canada",
-      "summary": "Indian Prime Minister Narendra Modi's visit to Canada has prompted protests from some Sikhs who say he bears responsibility for communal violence, particularly the 1984 anti-Sikh riots and more recent incidents. The visit reveals fractures within Canada's Sikh diaspora, with supporters attending rallies while others demand accountability for alleged state failures to protect their community.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/why-some-sikhs-say-modi-isnt-welcome-in-canada?traffic_source=rss"
-        },
-        {
-          "name": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html"
-        },
-        {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/national/pm-modi-canada-toronto-rally-speech-indian-diaspora-carney-india-ties/article71806775.ece"
-        }
-      ],
-      "source_count": 7,
-      "regions": [
-        "Canada",
-        "India",
-        "Middle East",
         "Pakistan",
         "Southeast Asia",
         "Thailand",
-        "US"
-      ],
-      "score": 0.4179,
-      "mentions": 15,
-      "diversity": 4
-    },
-    {
-      "rank": 6,
-      "headline": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
-      "summary": "England's group stage opponents for the 2027 Women's World Cup are Colombia and Denmark, positioning the Lionesses in a competitive but navigable path toward the final. The United States faces Sweden in their group, setting up a potential rematch between teams with significant recent tournament history.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/fifa-women-s-world-cup-draw-usa-face-sweden-rematch/a-80205098?maca=en-rss-en-all-1573-xml-mrss"
-        }
-      ],
-      "source_count": 3,
-      "regions": [
-        "Germany",
-        "UK",
-        "US"
-      ],
-      "score": 0.3875,
-      "mentions": 3,
-      "diversity": 2
-    },
-    {
-      "rank": 7,
-      "headline": "Joshua outpoints Fury as anticlimactic showdown ends in jeers",
-      "summary": "Anthony Joshua defeats Tyson Fury by majority decision in their heavyweight championship bout, though the fight fails to deliver the dramatic confrontation many anticipated. The crowd responds with jeers to what proves a cautious, technical matchup between two of boxing's heavyweight contenders.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/sports/liveblog/2026/12/11/tyson-fury-vs-anthony-joshua-live-heavyweight-boxing-bout?traffic_source=rss"
-        },
-        {
-          "name": "ABC News Australia",
-          "link": "https://www.abc.net.au/news/2026-12-12/anthony-joshua-tyson-fury-boxing-fight-live-blog/107491448"
-        }
-      ],
-      "source_count": 4,
-      "regions": [
-        "Australia",
-        "Middle East",
-        "Southeast Asia",
-        "UK"
-      ],
-      "score": 0.3812,
-      "mentions": 5,
-      "diversity": 4
-    },
-    {
-      "rank": 8,
-      "headline": "US Dems make last-minute push to stop Iran war funding in shutdown standoff",
-      "summary": "Democratic senators attempted to block funding provisions they viewed as enabling military action against Iran during last-minute negotiations over a government shutdown bill. The Senate ultimately passed a short-term spending measure that kept the government open, leaving the disputed provisions unresolved.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff?traffic_source=rss"
-        },
-        {
-          "name": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html"
-        },
-        {
-          "name": "Financial Times",
-          "link": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1"
-        }
-      ],
-      "source_count": 7,
-      "regions": [
-        "Canada",
-        "Hong Kong",
-        "Middle East",
-        "Southeast Asia",
         "UK",
         "US",
         "Ukraine"
       ],
-      "score": 0.3741,
-      "mentions": 8,
-      "diversity": 5
+      "score": 0.8162,
+      "mentions": 29,
+      "diversity": 8
     },
     {
-      "rank": 9,
-      "headline": "Japan’s viral baby monkey Punch dies",
-      "summary": "Punch, a Japanese macaque who became an international social media sensation for his attachment to an orangutan plushie, has died at age one at a Japanese zoo. The young monkey's videos of playing with and carrying his toy garnered millions of views across platforms, making him a recognizable figure to online audiences worldwide.",
+      "rank": 2,
+      "headline": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "summary": "Chef Liang Jie Cai's family has released a statement calling for unity following his fatal stabbing in New York, as memorial gatherings and vigils organized by community members have taken place across the United States. The case has prompted conversations among Asian Americans about accountability and justice, while drawing attention to recent violence affecting Asian communities in the country.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/rallies-and-recrimination-in-wake-of-brutal-ny-killing-of-asian-cook/a-80210725?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 10,
+      "regions": [
+        "Canada",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "Southeast Asia",
+        "Thailand",
+        "UK",
+        "US"
+      ],
+      "score": 0.7143,
+      "mentions": 15,
+      "diversity": 6
+    },
+    {
+      "rank": 3,
+      "headline": "‘Our victory and their defeat,’ Catalan separatist leader upon return",
+      "summary": "Carles Puigdemont, the Catalan separatist leader who fled Spain nine years ago following the failed 2017 independence referendum, has returned to Barcelona and appeared in the regional parliament to a standing ovation. His return comes as Spain's political landscape has shifted, with new Madrid leadership creating conditions that allowed him to avoid immediate arrest, though the Catalan independence movement faces a more complex political environment than when he departed.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Europe",
+        "Germany",
+        "Middle East",
+        "Southeast Asia",
+        "US"
+      ],
+      "score": 0.5807,
+      "mentions": 7,
+      "diversity": 4
+    },
+    {
+      "rank": 4,
+      "headline": "Belgium's prime minister resigns after failed budget negotiations",
+      "summary": "Belgium's Prime Minister Bart de Wever steps down after weeks of negotiations fail to produce agreement on the country's budget priorities among coalition partners. The resignation leaves Belgium without a functioning government at a moment when fiscal decisions require parliamentary approval.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
           "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/asia/east-asia/article/3377754/japans-viral-baby-monkey-punch-dies"
-        },
-        {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece"
-        },
-        {
-          "name": "The Express Tribune",
-          "link": "https://tribune.com.pk/story/2645081/what-happened-to-punch-the-monkey-japanese-macaque-famous-for-his-orangutan-plushie-dies-aged-1"
+          "link": "https://www.scmp.com/news/world/europe/article/3377850/belgiums-pm-quits-after-failing-break-budget-deadlock"
         }
       ],
       "source_count": 7,
       "regions": [
-        "Australia",
         "Canada",
-        "Global",
+        "Germany",
         "Hong Kong",
         "India",
         "Pakistan",
-        "Thailand"
+        "Southeast Asia",
+        "UK"
       ],
-      "score": 0.3274,
-      "mentions": 8,
-      "diversity": 6
+      "score": 0.5407,
+      "mentions": 7,
+      "diversity": 5
     },
     {
-      "rank": 10,
-      "headline": "Ryanair reports data breach, affecting half a million passengers",
-      "summary": "Ryanair has disclosed a data breach compromising personal information from approximately 500,000 passengers, joining other European carriers in recent security incidents. The breach exposes the ongoing vulnerability of airline booking systems to unauthorized access and raises questions about industry-wide data protection practices.",
+      "rank": 5,
+      "headline": "Trump urges Zelenskyy to make deal to end Ukraine war",
+      "summary": "Trump has urged Zelenskyy to pursue negotiations with Russia, suggesting the Ukrainian leader travel to Moscow to work toward a settlement. The proposal reflects Trump's stated priority to end the conflict quickly, though the feasibility of such direct talks remains uncertain given the ongoing military situation and previous breakdown in peace negotiations.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss"
+        },
+        {
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722?syn-25a6b1a6=1"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3377857/trump-tells-zelensky-go-russia-and-get-deal-done-putin"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Hong Kong",
+        "Middle East",
+        "Southeast Asia",
+        "UK",
+        "Ukraine"
+      ],
+      "score": 0.5362,
+      "mentions": 13,
+      "diversity": 4
+    },
+    {
+      "rank": 6,
+      "headline": "India, Canada end trade talks to cut tariffs, Carney says",
+      "summary": "India and Canada have concluded trade negotiations that will reduce or eliminate tariffs on 95% of goods exchanged between the two countries. The agreement marks a significant step toward rebuilding their economic relationship after diplomatic tensions that followed the 2023 killing of a Sikh activist in Canada.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html"
+        },
+        {
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/70e1687d-5dcb-4671-a2ed-1d74edb8ee49?syn-25a6b1a6=1"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Pakistan",
+        "UK",
+        "US"
+      ],
+      "score": 0.5362,
+      "mentions": 13,
+      "diversity": 4
+    },
+    {
+      "rank": 7,
+      "headline": "Ethel Caterham, world's oldest person, dies at 117",
+      "summary": "Ethel Caterham, who held the title of world's oldest living person, has died at 117 years old. She was the last surviving person born during the reign of King Edward VII, making her a living link to the early 20th century.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/ethel-caterham-world-s-oldest-person-dies-at-117/a-80207786?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/europe/article/3377810/worlds-oldest-person-ethel-caterham-dies-117-last-surviving-subject-edward-vii"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/worlds-oldest-person-ethel-caterham-dies-at-117-researchers/article71806760.ece"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Canada",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Pakistan",
+        "Southeast Asia"
+      ],
+      "score": 0.4907,
+      "mentions": 7,
+      "diversity": 5
+    },
+    {
+      "rank": 8,
+      "headline": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "summary": "A data breach has exposed personal information from approximately 575,000 passengers across the budget airlines Ryanair and Jet2. The compromised data includes customer details typically used for booking and account management, affecting travelers across Europe.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
@@ -345,23 +264,91 @@
           "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss"
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
-          "name": "Financial Times",
-          "link": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1"
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/europe/article/3377840/data-breach-hits-european-airlines-including-ryanair-wizz-air"
         }
       ],
-      "source_count": 4,
+      "source_count": 5,
       "regions": [
-        "Middle East",
-        "Southeast Asia",
+        "Canada",
+        "Germany",
+        "Hong Kong",
+        "Thailand",
         "UK"
       ],
-      "score": 0.3148,
-      "mentions": 4,
-      "diversity": 3
+      "score": 0.4868,
+      "mentions": 5,
+      "diversity": 4
+    },
+    {
+      "rank": 9,
+      "headline": "Tens of thousands rally against far-right AfD across Germany",
+      "summary": "Large crowds gather across German cities to demonstrate opposition to the far-right Alternative for Germany party, following the party's electoral success in recent state elections. The protests reflect growing public concern about the AfD's rising political influence and represent one of the largest coordinated mobilizations against the party in recent years.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "Euronews",
+          "link": "https://www.euronews.com/video/2026/12/12/mass-protests-in-rome-and-berlin-over-italys-government-and-germanys-far-right"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Africa",
+        "Canada",
+        "Europe",
+        "Germany",
+        "Middle East"
+      ],
+      "score": 0.4868,
+      "mentions": 5,
+      "diversity": 4
+    },
+    {
+      "rank": 10,
+      "headline": "Japan: Fans of Punch gather at zoo to mourn his death",
+      "summary": "Punch, a monkey who lived at a Japanese zoo and attracted devoted visitors over many years, has died, prompting fans to gather and leave flowers in his memory. The outpouring of grief reflects the emotional connection people formed with the animal during their visits.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/japan-fans-of-punch-gather-at-zoo-to-mourn-his-death/a-80208832?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The Express Tribune",
+          "link": "https://tribune.com.pk/story/2645238/japan-fans-mourn-death-of-punch-the-lonely-monkey-with-flowers"
+        },
+        {
+          "name": "Sydney Morning Herald",
+          "link": "https://www.smh.com.au/world/asia/fans-of-punch-the-monkey-pay-tribute-20261212-p61lz7.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Australia",
+        "Canada",
+        "Germany",
+        "Pakistan",
+        "Thailand"
+      ],
+      "score": 0.4809,
+      "mentions": 6,
+      "diversity": 5
     }
   ]
 }
