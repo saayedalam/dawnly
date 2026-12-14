@@ -1,0 +1,359 @@
+{
+  "published_at": "2026-12-14T01:43:10.813903+00:00",
+  "story_count": 10,
+  "stories": [
+    {
+      "rank": 1,
+      "headline": "Burnham will call out Putin if he joins G20 via video",
+      "summary": "UK Prime Minister Keir Burnham plans to publicly challenge Vladimir Putin if the Russian president participates remotely in the upcoming G20 summit rather than attending in person. The statement reflects tension within the G20 as the host administration balances engagement with Russia against pressure from allies opposed to Putin's presence.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/as-trump-welcomes-russia-to-g20-zelenskyy-appeals-to-ukraine-s-allies/a-80212564?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 21,
+      "regions": [
+        "Africa",
+        "Australia",
+        "Canada",
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Japan",
+        "Middle East",
+        "North Africa",
+        "Russia",
+        "South America",
+        "Southeast Asia",
+        "Thailand",
+        "UK",
+        "US",
+        "Ukraine"
+      ],
+      "score": 0.7455,
+      "mentions": 63,
+      "diversity": 9
+    },
+    {
+      "rank": 2,
+      "headline": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "summary": "An explosion at Serbia's Prva Iskra explosives factory has killed 14 people and left thousands without shelter, with ongoing rescue and recovery efforts across the affected region. Serbian prosecutors are investigating the blast as authorities examine safety practices at a facility central to the country's arms manufacturing sector.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/satellite-images-show-devastation-of-serbia-blast?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 15,
+      "regions": [
+        "Africa",
+        "Australia",
+        "Canada",
+        "Eastern Europe",
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "South Africa",
+        "Southeast Asia",
+        "UK",
+        "US",
+        "Ukraine"
+      ],
+      "score": 0.584,
+      "mentions": 18,
+      "diversity": 8
+    },
+    {
+      "rank": 3,
+      "headline": "Canada's former Prime Minister Paul Martin dies aged 88",
+      "summary": "Paul Martin, who served as Canada's Prime Minister from 2003 to 2006, dies at age 88. His tenure included leadership during the establishment of the G20 as a major forum for international economic coordination among world's largest economies.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3377921/former-canadian-prime-minister-paul-martin-dies-88"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.4355,
+      "mentions": 5,
+      "diversity": 5
+    },
+    {
+      "rank": 4,
+      "headline": "Protest against Israel's new government leads to arrests",
+      "summary": "Thousands of Israelis gathered in Tel Aviv to demonstrate both for and against the new government, with some protests resulting in arrests and violence. The competing rallies reflect deep divisions within Israeli society over the direction of the new administration.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government"
+        },
+        {
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/0dc1bd13-0a91-4e5e-9cf3-2a60b8d0ceff?syn-25a6b1a6=1"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/thousands-join-tel-aviv-rallies-for-and-against-new-israeli-government/article71810500.ece"
+        }
+      ],
+      "source_count": 9,
+      "regions": [
+        "Australia",
+        "Canada",
+        "Europe",
+        "India",
+        "Pakistan",
+        "South Africa",
+        "Southeast Asia",
+        "UK",
+        "US"
+      ],
+      "score": 0.4053,
+      "mentions": 10,
+      "diversity": 6
+    },
+    {
+      "rank": 5,
+      "headline": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
+      "summary": "Manchester United loses 2-1 to Crystal Palace, a team sitting at the bottom of the Premier League table, extending a poor run of results this season. The defeat compounds concerns about the club's defensive vulnerabilities and inability to convert scoring opportunities into wins.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/sports/2026/12/13/crystal-palace-beat-manchester-united-2-1-in-premier-league-relegation-spar?traffic_source=rss"
+        },
+        {
+          "name": "ABC News Australia",
+          "link": "https://www.abc.net.au/news/2026-12-14/manchester-united-lose-crystal-palace-in-english-premier-league/107495318"
+        }
+      ],
+      "source_count": 4,
+      "regions": [
+        "Australia",
+        "Middle East",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.4052,
+      "mentions": 4,
+      "diversity": 4
+    },
+    {
+      "rank": 6,
+      "headline": "A year on from Bondi shooting, a divided Australia looks for hope",
+      "summary": "A year after a mass shooting at Bondi Beach claimed six lives, Australians mark the anniversary while grappling with unresolved questions about security, gun policy, and community resilience. The nation's reflection reveals continuing divisions over how to prevent similar incidents and support those affected by the tragedy.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy?traffic_source=rss"
+        },
+        {
+          "name": "Channel NewsAsia",
+          "link": "https://www.channelnewsasia.com/world/austrailia-bondi-beach-shooting-flies-flags-6713651"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Middle East",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.3929,
+      "mentions": 3,
+      "diversity": 3
+    },
+    {
+      "rank": 7,
+      "headline": "US judge blocks Trump’s plans to redevelop East Potomac golf course",
+      "summary": "A U.S. judge has blocked Trump's proposal to redevelop East Potomac Park in Washington, D.C., into an upscale golf course facility. The ruling prevents the closure of the public park land, marking another legal obstacle to Trump's plans for reshaping properties in the nation's capital.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/13/us-judge-blocks-trumps-plans-to-redevelop-east-potomac-golf-course?traffic_source=rss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3377875/us-court-nixes-trumps-plan-turn-washington-park-elite-golf-course"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/judge-blocks-us-president-trumps-dc-golf-course-redo-in-latest-setback-for-his-washington-revamp/article71810150.ece"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Canada",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "Pakistan",
+        "Southeast Asia"
+      ],
+      "score": 0.3673,
+      "mentions": 6,
+      "diversity": 5
+    },
+    {
+      "rank": 8,
+      "headline": "Rebranding Israel: The myth of ‘moderate’ Eisenkot",
+      "summary": "Gadi Eisenkot, who recently became Israeli Prime Minister after replacing Benjamin Netanyahu, has announced an independent inquiry into the security failures surrounding the October 7 attacks. Critics question whether Eisenkot's moderate public image obscures continuities in Israeli policy, raising questions about how substantially his leadership differs from his predecessor.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/the-listening-post/2026/12/13/rebranding-israel-the-myth-of-moderate-eisenkot?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/israeli-pm-eisenkot-to-launch-independent-probe-into-october-7-attacks/a-80213057?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/middle-east/article/3377914/israeli-pm-gadi-eisenkot-announces-inquiry-october-7-security-failures"
+        }
+      ],
+      "source_count": 8,
+      "regions": [
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "North Africa",
+        "Southeast Asia"
+      ],
+      "score": 0.3624,
+      "mentions": 10,
+      "diversity": 5
+    },
+    {
+      "rank": 9,
+      "headline": "Pope Leo XIV appoints 7 new cardinals in first papal picks",
+      "summary": "Pope Leo XIV has selected seven new cardinals in his initial appointments since taking office, including the archbishop of New York. These choices signal the new pontiff's direction for the Church's leadership and influence which selections may have on future papal conclaves.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/pope-leo-xiv-appoints-7-new-cardinals-in-first-papal-picks/a-80212320?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/europe/article/3377904/pope-leo-appoint-first-7-cardinals-his-papacy-including-new-york-archbishop"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/pope-leo-xiv-announces-his-first-new-cardinals-adding-7-new-princes-of-the-church/article71810970.ece"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Canada",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Southeast Asia"
+      ],
+      "score": 0.3591,
+      "mentions": 5,
+      "diversity": 5
+    },
+    {
+      "rank": 10,
+      "headline": "France's hard left hails Greens' backing of Melenchon for president",
+      "summary": "France's Green party has endorsed hard-left politician Jean-Luc Mélenchon as a presidential candidate, consolidating support on the left side of the political spectrum. The backing represents a strategic move to unite left-wing voters behind a single candidate rather than fragment their support across multiple campaigns.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/france-s-hard-left-hails-greens-backing-of-melenchon-for-president/a-80212184?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/french-greens-back-hard-left-melenchon-for-president/article71811635.ece"
+        },
+        {
+          "name": "The Straits Times",
+          "link": "https://www.straitstimes.com/world/europe/french-green-party-backs-hard-left-melenchons-presidential-candidacy"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Germany",
+        "India",
+        "Southeast Asia"
+      ],
+      "score": 0.2987,
+      "mentions": 4,
+      "diversity": 3
+    }
+  ]
+}

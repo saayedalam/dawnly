@@ -1,275 +1,315 @@
 {
-  "published_at": "2026-12-13T01:58:08.278913+00:00",
+  "published_at": "2026-12-14T01:43:10.813903+00:00",
   "story_count": 10,
   "stories": [
     {
       "rank": 1,
-      "headline": "Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700",
-      "summary": "A massive explosion at an explosives factory in Serbia killed at least 11 people and injured over 1,700 others, with the blast causing severe damage across the surrounding town. The incident occurred early Saturday morning and left survivors describing widespread destruction and chaos in the affected residential area.",
+      "headline": "Burnham will call out Putin if he joins G20 via video",
+      "summary": "UK Prime Minister Keir Burnham plans to publicly challenge Vladimir Putin if the Russian president participates remotely in the upcoming G20 summit rather than attending in person. The statement reflects tension within the G20 as the host administration balances engagement with Russia against pressure from allies opposed to Putin's presence.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning"
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss"
         },
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-over-1-700/a-80206839?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/as-trump-welcomes-russia-to-g20-zelenskyy-appeals-to-ukraine-s-allies/a-80212564?maca=en-rss-en-all-1573-xml-mrss"
         }
       ],
-      "source_count": 16,
+      "source_count": 21,
       "regions": [
         "Africa",
         "Australia",
-        "Brazil",
         "Canada",
-        "Eastern Europe",
         "Europe",
         "Germany",
         "Hong Kong",
         "India",
-        "Pakistan",
+        "Japan",
+        "Middle East",
+        "North Africa",
+        "Russia",
+        "South America",
         "Southeast Asia",
         "Thailand",
         "UK",
         "US",
         "Ukraine"
       ],
-      "score": 0.8162,
-      "mentions": 29,
-      "diversity": 8
+      "score": 0.7455,
+      "mentions": 63,
+      "diversity": 9
     },
     {
       "rank": 2,
-      "headline": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-      "summary": "Chef Liang Jie Cai's family has released a statement calling for unity following his fatal stabbing in New York, as memorial gatherings and vigils organized by community members have taken place across the United States. The case has prompted conversations among Asian Americans about accountability and justice, while drawing attention to recent violence affecting Asian communities in the country.",
+      "headline": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "summary": "An explosion at Serbia's Prva Iskra explosives factory has killed 14 people and left thousands without shelter, with ongoing rescue and recovery efforts across the affected region. Serbian prosecutors are investigating the blast as authorities examine safety practices at a facility central to the country's arms manufacturing sector.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means?traffic_source=rss"
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/satellite-images-show-devastation-of-serbia-blast?traffic_source=rss"
         },
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/rallies-and-recrimination-in-wake-of-brutal-ny-killing-of-asian-cook/a-80210725?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-xml-mrss"
         }
       ],
-      "source_count": 10,
+      "source_count": 15,
       "regions": [
+        "Africa",
+        "Australia",
         "Canada",
+        "Eastern Europe",
+        "Europe",
         "Germany",
         "Hong Kong",
         "India",
         "Middle East",
+        "South Africa",
         "Southeast Asia",
-        "Thailand",
         "UK",
-        "US"
+        "US",
+        "Ukraine"
       ],
-      "score": 0.7143,
-      "mentions": 15,
-      "diversity": 6
+      "score": 0.584,
+      "mentions": 18,
+      "diversity": 8
     },
     {
       "rank": 3,
-      "headline": "‘Our victory and their defeat,’ Catalan separatist leader upon return",
-      "summary": "Carles Puigdemont, the Catalan separatist leader who fled Spain nine years ago following the failed 2017 independence referendum, has returned to Barcelona and appeared in the regional parliament to a standing ovation. His return comes as Spain's political landscape has shifted, with new Madrid leadership creating conditions that allowed him to avoid immediate arrest, though the Catalan independence movement faces a more complex political environment than when he departed.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss"
-        },
-        {
-          "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-all-1573-xml-mrss"
-        }
-      ],
-      "source_count": 6,
-      "regions": [
-        "Europe",
-        "Germany",
-        "Middle East",
-        "Southeast Asia",
-        "US"
-      ],
-      "score": 0.5807,
-      "mentions": 7,
-      "diversity": 4
-    },
-    {
-      "rank": 4,
-      "headline": "Belgium's prime minister resigns after failed budget negotiations",
-      "summary": "Belgium's Prime Minister Bart de Wever steps down after weeks of negotiations fail to produce agreement on the country's budget priorities among coalition partners. The resignation leaves Belgium without a functioning government at a moment when fiscal decisions require parliamentary approval.",
+      "headline": "Canada's former Prime Minister Paul Martin dies aged 88",
+      "summary": "Paul Martin, who served as Canada's Prime Minister from 2003 to 2006, dies at age 88. His tenure included leadership during the establishment of the G20 as a major forum for international economic coordination among world's largest economies.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-xml-mrss"
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss"
         },
         {
           "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/europe/article/3377850/belgiums-pm-quits-after-failing-break-budget-deadlock"
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3377921/former-canadian-prime-minister-paul-martin-dies-88"
         }
       ],
-      "source_count": 7,
+      "source_count": 5,
       "regions": [
-        "Canada",
-        "Germany",
         "Hong Kong",
         "India",
-        "Pakistan",
+        "Middle East",
         "Southeast Asia",
         "UK"
       ],
-      "score": 0.5407,
-      "mentions": 7,
+      "score": 0.4355,
+      "mentions": 5,
       "diversity": 5
     },
     {
-      "rank": 5,
-      "headline": "Trump urges Zelenskyy to make deal to end Ukraine war",
-      "summary": "Trump has urged Zelenskyy to pursue negotiations with Russia, suggesting the Ukrainian leader travel to Moscow to work toward a settlement. The proposal reflects Trump's stated priority to end the conflict quickly, though the feasibility of such direct talks remains uncertain given the ongoing military situation and previous breakdown in peace negotiations.",
+      "rank": 4,
+      "headline": "Protest against Israel's new government leads to arrests",
+      "summary": "Thousands of Israelis gathered in Tel Aviv to demonstrate both for and against the new government, with some protests resulting in arrests and violence. The competing rallies reflect deep divisions within Israeli society over the direction of the new administration.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss"
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government"
         },
         {
           "name": "Financial Times",
-          "link": "https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722?syn-25a6b1a6=1"
+          "link": "https://www.ft.com/content/0dc1bd13-0a91-4e5e-9cf3-2a60b8d0ceff?syn-25a6b1a6=1"
         },
         {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/united-states-canada/article/3377857/trump-tells-zelensky-go-russia-and-get-deal-done-putin"
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/thousands-join-tel-aviv-rallies-for-and-against-new-israeli-government/article71810500.ece"
         }
       ],
-      "source_count": 6,
+      "source_count": 9,
       "regions": [
-        "Hong Kong",
-        "Middle East",
+        "Australia",
+        "Canada",
+        "Europe",
+        "India",
+        "Pakistan",
+        "South Africa",
         "Southeast Asia",
         "UK",
-        "Ukraine"
+        "US"
       ],
-      "score": 0.5362,
-      "mentions": 13,
+      "score": 0.4053,
+      "mentions": 10,
+      "diversity": 6
+    },
+    {
+      "rank": 5,
+      "headline": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
+      "summary": "Manchester United loses 2-1 to Crystal Palace, a team sitting at the bottom of the Premier League table, extending a poor run of results this season. The defeat compounds concerns about the club's defensive vulnerabilities and inability to convert scoring opportunities into wins.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/sports/2026/12/13/crystal-palace-beat-manchester-united-2-1-in-premier-league-relegation-spar?traffic_source=rss"
+        },
+        {
+          "name": "ABC News Australia",
+          "link": "https://www.abc.net.au/news/2026-12-14/manchester-united-lose-crystal-palace-in-english-premier-league/107495318"
+        }
+      ],
+      "source_count": 4,
+      "regions": [
+        "Australia",
+        "Middle East",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.4052,
+      "mentions": 4,
       "diversity": 4
     },
     {
       "rank": 6,
-      "headline": "India, Canada end trade talks to cut tariffs, Carney says",
-      "summary": "India and Canada have concluded trade negotiations that will reduce or eliminate tariffs on 95% of goods exchanged between the two countries. The agreement marks a significant step toward rebuilding their economic relationship after diplomatic tensions that followed the 2023 killing of a Sikh activist in Canada.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-all-1573-xml-mrss"
-        },
-        {
-          "name": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html"
-        },
-        {
-          "name": "Financial Times",
-          "link": "https://www.ft.com/content/70e1687d-5dcb-4671-a2ed-1d74edb8ee49?syn-25a6b1a6=1"
-        }
-      ],
-      "source_count": 6,
-      "regions": [
-        "Germany",
-        "Hong Kong",
-        "India",
-        "Pakistan",
-        "UK",
-        "US"
-      ],
-      "score": 0.5362,
-      "mentions": 13,
-      "diversity": 4
-    },
-    {
-      "rank": 7,
-      "headline": "Ethel Caterham, world's oldest person, dies at 117",
-      "summary": "Ethel Caterham, who held the title of world's oldest living person, has died at 117 years old. She was the last surviving person born during the reign of King Edward VII, making her a living link to the early 20th century.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/ethel-caterham-world-s-oldest-person-dies-at-117/a-80207786?maca=en-rss-en-all-1573-xml-mrss"
-        },
-        {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/europe/article/3377810/worlds-oldest-person-ethel-caterham-dies-117-last-surviving-subject-edward-vii"
-        },
-        {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/worlds-oldest-person-ethel-caterham-dies-at-117-researchers/article71806760.ece"
-        }
-      ],
-      "source_count": 6,
-      "regions": [
-        "Canada",
-        "Germany",
-        "Hong Kong",
-        "India",
-        "Pakistan",
-        "Southeast Asia"
-      ],
-      "score": 0.4907,
-      "mentions": 7,
-      "diversity": 5
-    },
-    {
-      "rank": 8,
-      "headline": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "summary": "A data breach has exposed personal information from approximately 575,000 passengers across the budget airlines Ryanair and Jet2. The compromised data includes customer details typically used for booking and account management, affecting travelers across Europe.",
+      "headline": "A year on from Bondi shooting, a divided Australia looks for hope",
+      "summary": "A year after a mass shooting at Bondi Beach claimed six lives, Australians mark the anniversary while grappling with unresolved questions about security, gun policy, and community resilience. The nation's reflection reveals continuing divisions over how to prevent similar incidents and support those affected by the tragedy.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-xml-mrss"
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy?traffic_source=rss"
+        },
+        {
+          "name": "Channel NewsAsia",
+          "link": "https://www.channelnewsasia.com/world/austrailia-bondi-beach-shooting-flies-flags-6713651"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Middle East",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.3929,
+      "mentions": 3,
+      "diversity": 3
+    },
+    {
+      "rank": 7,
+      "headline": "US judge blocks Trump’s plans to redevelop East Potomac golf course",
+      "summary": "A U.S. judge has blocked Trump's proposal to redevelop East Potomac Park in Washington, D.C., into an upscale golf course facility. The ruling prevents the closure of the public park land, marking another legal obstacle to Trump's plans for reshaping properties in the nation's capital.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/13/us-judge-blocks-trumps-plans-to-redevelop-east-potomac-golf-course?traffic_source=rss"
         },
         {
           "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/europe/article/3377840/data-breach-hits-european-airlines-including-ryanair-wizz-air"
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3377875/us-court-nixes-trumps-plan-turn-washington-park-elite-golf-course"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/judge-blocks-us-president-trumps-dc-golf-course-redo-in-latest-setback-for-his-washington-revamp/article71810150.ece"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Canada",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "Pakistan",
+        "Southeast Asia"
+      ],
+      "score": 0.3673,
+      "mentions": 6,
+      "diversity": 5
+    },
+    {
+      "rank": 8,
+      "headline": "Rebranding Israel: The myth of ‘moderate’ Eisenkot",
+      "summary": "Gadi Eisenkot, who recently became Israeli Prime Minister after replacing Benjamin Netanyahu, has announced an independent inquiry into the security failures surrounding the October 7 attacks. Critics question whether Eisenkot's moderate public image obscures continuities in Israeli policy, raising questions about how substantially his leadership differs from his predecessor.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/the-listening-post/2026/12/13/rebranding-israel-the-myth-of-moderate-eisenkot?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/israeli-pm-eisenkot-to-launch-independent-probe-into-october-7-attacks/a-80213057?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/middle-east/article/3377914/israeli-pm-gadi-eisenkot-announces-inquiry-october-7-security-failures"
+        }
+      ],
+      "source_count": 8,
+      "regions": [
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "North Africa",
+        "Southeast Asia"
+      ],
+      "score": 0.3624,
+      "mentions": 10,
+      "diversity": 5
+    },
+    {
+      "rank": 9,
+      "headline": "Pope Leo XIV appoints 7 new cardinals in first papal picks",
+      "summary": "Pope Leo XIV has selected seven new cardinals in his initial appointments since taking office, including the archbishop of New York. These choices signal the new pontiff's direction for the Church's leadership and influence which selections may have on future papal conclaves.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/pope-leo-xiv-appoints-7-new-cardinals-in-first-papal-picks/a-80212320?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/europe/article/3377904/pope-leo-appoint-first-7-cardinals-his-papacy-including-new-york-archbishop"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/pope-leo-xiv-announces-his-first-new-cardinals-adding-7-new-princes-of-the-church/article71810970.ece"
         }
       ],
       "source_count": 5,
@@ -277,78 +317,43 @@
         "Canada",
         "Germany",
         "Hong Kong",
-        "Thailand",
-        "UK"
+        "India",
+        "Southeast Asia"
       ],
-      "score": 0.4868,
+      "score": 0.3591,
       "mentions": 5,
-      "diversity": 4
-    },
-    {
-      "rank": 9,
-      "headline": "Tens of thousands rally against far-right AfD across Germany",
-      "summary": "Large crowds gather across German cities to demonstrate opposition to the far-right Alternative for Germany party, following the party's electoral success in recent state elections. The protests reflect growing public concern about the AfD's rising political influence and represent one of the largest coordinated mobilizations against the party in recent years.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830?maca=en-rss-en-all-1573-xml-mrss"
-        },
-        {
-          "name": "Euronews",
-          "link": "https://www.euronews.com/video/2026/12/12/mass-protests-in-rome-and-berlin-over-italys-government-and-germanys-far-right"
-        }
-      ],
-      "source_count": 5,
-      "regions": [
-        "Africa",
-        "Canada",
-        "Europe",
-        "Germany",
-        "Middle East"
-      ],
-      "score": 0.4868,
-      "mentions": 5,
-      "diversity": 4
+      "diversity": 5
     },
     {
       "rank": 10,
-      "headline": "Japan: Fans of Punch gather at zoo to mourn his death",
-      "summary": "Punch, a monkey who lived at a Japanese zoo and attracted devoted visitors over many years, has died, prompting fans to gather and leave flowers in his memory. The outpouring of grief reflects the emotional connection people formed with the animal during their visits.",
+      "headline": "France's hard left hails Greens' backing of Melenchon for president",
+      "summary": "France's Green party has endorsed hard-left politician Jean-Luc Mélenchon as a presidential candidate, consolidating support on the left side of the political spectrum. The backing represents a strategic move to unite left-wing voters behind a single candidate rather than fragment their support across multiple campaigns.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/japan-fans-of-punch-gather-at-zoo-to-mourn-his-death/a-80208832?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/france-s-hard-left-hails-greens-backing-of-melenchon-for-president/a-80212184?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
-          "name": "The Express Tribune",
-          "link": "https://tribune.com.pk/story/2645238/japan-fans-mourn-death-of-punch-the-lonely-monkey-with-flowers"
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/french-greens-back-hard-left-melenchon-for-president/article71811635.ece"
         },
         {
-          "name": "Sydney Morning Herald",
-          "link": "https://www.smh.com.au/world/asia/fans-of-punch-the-monkey-pay-tribute-20261212-p61lz7.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+          "name": "The Straits Times",
+          "link": "https://www.straitstimes.com/world/europe/french-green-party-backs-hard-left-melenchons-presidential-candidacy"
         }
       ],
-      "source_count": 5,
+      "source_count": 3,
       "regions": [
-        "Australia",
-        "Canada",
         "Germany",
-        "Pakistan",
-        "Thailand"
+        "India",
+        "Southeast Asia"
       ],
-      "score": 0.4809,
-      "mentions": 6,
-      "diversity": 5
+      "score": 0.2987,
+      "mentions": 4,
+      "diversity": 3
     }
   ]
 }
