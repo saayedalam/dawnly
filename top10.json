@@ -1,86 +1,31 @@
 {
-  "published_at": "2026-12-16T04:45:51.183997+00:00",
+  "published_at": "2026-12-16T19:54:39.544563+00:00",
   "story_count": 10,
   "stories": [
     {
       "rank": 1,
-      "headline": "Ukraine and Russia exchange prisoners, pause fighting for holidays",
-      "summary": "Russia and Ukraine have exchanged 500 prisoners of war each in a major swap facilitated in Belarus, marking a significant moment in their ongoing conflict. The release brings back Ukrainian soldiers from Russian captivity while returning Russian personnel captured by Ukrainian forces.",
-      "is_grouped": true,
-      "angle_count": 3,
-      "angles": [
-        {
-          "headline": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-          "summary": "Russia and Ukraine have exchanged 500 prisoners of war each in a major swap facilitated in Belarus, marking a significant moment in their ongoing conflict. The release brings back Ukrainian soldiers from Russian captivity while returning Russian personnel captured by Ukrainian forces."
-        },
-        {
-          "headline": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
-          "summary": "Technology companies identified and removed a coordinated recruitment operation that used artificial intelligence to impersonate job opportunities and lure foreign nationals into military service for Russia's war in Ukraine. The campaign exploited AI tools to personalize deceptive messages at scale, targeting individuals across multiple platforms before the companies shut it down."
-        },
-        {
-          "headline": "Russia and Ukraine confirm ceasefire over end-of-year holidays",
-          "summary": "Russia and Ukraine have agreed to a ceasefire that will pause active combat operations during the end-of-year holiday period. The agreement marks a temporary break in fighting that has involved intensive missile and drone attacks, though both sides maintain their military positions."
-        }
-      ],
-      "sources": [
-        {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/russia-central-asia/article/3378217/russia-and-ukraine-undertake-major-prisoner-swap-belarus"
-        },
-        {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/trump-envoys-to-travel-to-belarus-on-december-16-for-russia-ukraine-prisoner-swap/article71819905.ece"
-        }
-      ],
-      "source_count": 14,
-      "regions": [
-        "Africa",
-        "Canada",
-        "Europe",
-        "Hong Kong",
-        "India",
-        "Middle East",
-        "North Africa",
-        "Russia",
-        "Southeast Asia",
-        "Thailand",
-        "UK",
-        "US",
-        "Ukraine"
-      ],
-      "score": 0.5082,
-      "mentions": 20,
-      "diversity": 13
-    },
-    {
-      "rank": 2,
-      "headline": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "summary": "Trump claimed at the G20's close that Putin has signaled willingness to negotiate on Ukraine while Zelensky remains opposed to talks, introducing his own assessment into ongoing diplomatic divisions over the conflict. The summit's agenda—which included AI governance, energy security, and trade initiatives like the expanded TRIPP corridor—was complicated by fundamental disagreements among members on how to address the war.",
+      "headline": "New York AG probes Nvidia board on CEO’s affair",
+      "summary": "New York's Attorney General is investigating whether Nvidia's board adequately disclosed CEO Jensen Huang's personal relationships and potential conflicts of interest to shareholders. The probe examines whether board governance and disclosure practices met legal standards as the company faces questions about executive accountability.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss"
+          "link": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss"
         },
         {
-          "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways"
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/ukraine-trump-questions-zelenskyy-s-interest-in-russia-peace-deal/live-80226795?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html"
         }
       ],
-      "source_count": 26,
+      "source_count": 23,
       "regions": [
         "Africa",
-        "Asia-Pacific",
         "Australia",
         "Canada",
         "Europe",
@@ -90,7 +35,6 @@
         "India",
         "Indonesia",
         "Japan",
-        "Mexico",
         "Middle East",
         "North Africa",
         "Pakistan",
@@ -102,271 +46,314 @@
         "US",
         "Ukraine"
       ],
-      "score": 0.8429,
-      "mentions": 94,
+      "score": 0.8031,
+      "mentions": 80,
       "diversity": 10
     },
     {
-      "rank": 3,
-      "headline": "US immigration agent charged with murder over Alex Pretti shooting",
-      "summary": "A US Border Patrol agent faces second-degree murder charges in connection with the fatal shooting of Alex Pretti in Minneapolis. The case marks a rare instance of a federal immigration enforcement officer being prosecuted for a civilian death.",
+      "rank": 2,
+      "headline": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
+      "summary": "Israeli artillery fire struck a UN peacekeeping position in southern Syria, killing three to four peacekeepers from Nepal and other nations serving in the buffer zone between Syria and Israeli-occupied Golan Heights. The Israeli military characterized the incident as inadvertent, though the strike raises questions about coordination and safety protocols in an increasingly volatile region.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss"
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/un-chief-guterres-mourns-two-peacekeepers-killed-by-israeli-fire?traffic_source=rss"
         },
         {
-          "name": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/15/us/pretti-shooting-minnesota-jesus-ochoa-charges.html"
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-xml-mrss"
         }
       ],
-      "source_count": 9,
+      "source_count": 8,
       "regions": [
-        "Australia",
         "Canada",
-        "Europe",
+        "Germany",
         "Hong Kong",
         "Middle East",
+        "Pakistan",
         "Southeast Asia",
-        "UK",
-        "US"
+        "UK"
       ],
-      "score": 0.5834,
-      "mentions": 10,
+      "score": 0.585,
+      "mentions": 16,
       "diversity": 6
     },
     {
-      "rank": 4,
-      "headline": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
-      "summary": "Russian missile strikes on Kyiv have killed at least seven people and damaged residential areas and infrastructure during an active prisoner exchange between the two countries. The timing of the attack suggests Moscow is pursuing military objectives even as both sides conduct negotiations over detained personnel.",
+      "rank": 3,
+      "headline": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "summary": "The United States, represented by envoys Jared Kushner and Steve Witkoff, oversaw the largest prisoner exchange between Russia and Ukraine to date, with both sides releasing 500 prisoners each. Russian military operations continued simultaneously with the swap, underscoring the ongoing conflict despite this diplomatic development.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss"
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 11,
+      "regions": [
+        "Africa",
+        "Canada",
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Pakistan",
+        "Russia",
+        "UK",
+        "US",
+        "Ukraine"
+      ],
+      "score": 0.554,
+      "mentions": 28,
+      "diversity": 5
+    },
+    {
+      "rank": 4,
+      "headline": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+      "summary": "Israeli Prime Minister Gadi Eisenkot has condemned violent attacks by anti-government protesters against Arab citizens and motorists, calling the incidents racist. Officials have announced plans to increase enforcement and security measures in response to the incidents.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/israel-s-eisenkot-vows-crackdown-after-attacks-on-arab-motorists/a-80236407?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
           "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/russian-missile-attack-on-kyiv-kills-seven-mayor/article71820031.ece"
-        },
-        {
-          "name": "Euronews",
-          "link": "https://www.euronews.com/video/2026/12/15/ukraine-russian-airstrikes-damage-homes-and-school-in-zaporizhzhia"
+          "link": "https://www.thehindu.com/news/international/israel-pm-vows-crackdown-after-racist-anti-arab-riot/article71824219.ece"
         }
       ],
-      "source_count": 6,
+      "source_count": 7,
       "regions": [
-        "Africa",
+        "Canada",
         "Europe",
+        "Germany",
         "India",
         "Middle East",
-        "Southeast Asia",
-        "Ukraine"
+        "Thailand",
+        "UK"
       ],
-      "score": 0.5265,
-      "mentions": 10,
+      "score": 0.4319,
+      "mentions": 7,
       "diversity": 5
     },
     {
       "rank": 5,
-      "headline": "Cuba to grant presidential pardon to more than 700 prisoners",
-      "summary": "Cuba's government will grant presidential pardons to 709 prisoners before Christmas, reducing its prison population ahead of the holiday period. The move occurs as international pressure mounts on the island nation regarding its detention practices and treatment of political prisoners.",
+      "headline": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+      "summary": "Cuba's government is releasing 709 prisoners through presidential pardons timed before Christmas, a move that comes as international attention focuses on the island's detention practices. The mass pardon affects individuals across various categories and represents one of the larger prisoner releases announced in recent years.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss"
+        },
+        {
           "name": "Deutsche Welle",
           "link": "https://www.dw.com/en/cuba-to-grant-presidential-pardon-to-more-than-700-prisoners/a-80235558?maca=en-rss-en-all-1573-xml-mrss"
-        },
-        {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/venezuela-releases-some-prisoners-after-rodriguez-announces-pardons-for-more-than-1000-people/article71816633.ece"
-        },
-        {
-          "name": "Euronews",
-          "link": "https://www.euronews.com/2026/12/15/venezuela-pardons-1200-as-kallas-pushes-for-sanctions-relief"
         }
       ],
       "source_count": 5,
       "regions": [
-        "Europe",
         "Germany",
-        "India",
+        "Middle East",
         "South America",
-        "Southeast Asia"
+        "Southeast Asia",
+        "UK"
       ],
-      "score": 0.4302,
+      "score": 0.4308,
       "mentions": 5,
       "diversity": 4
     },
     {
       "rank": 6,
-      "headline": "India-EU trade deal: The real test begins for Indian firms",
-      "summary": "India faces implementation challenges as it navigates simultaneous trade negotiations with the EU and US, each demanding different commitments from Indian exporters and industries. The coming months will reveal whether Indian firms can meet the compliance standards and tariff adjustments required by these major trading partners without sacrificing domestic competitiveness.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748?maca=en-rss-en-all-1573-xml-mrss"
-        },
-        {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/week-asia/politics/article/3378182/why-indias-new-us-trade-deal-sparking-warnings-one-sided-bargain"
-        },
-        {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/india-agrees-to-spend-500-billion-to-buy-american-products-says-trump/article71820808.ece"
-        }
-      ],
-      "source_count": 6,
-      "regions": [
-        "Germany",
-        "Hong Kong",
-        "India",
-        "Indonesia",
-        "Japan",
-        "South Africa"
-      ],
-      "score": 0.4195,
-      "mentions": 11,
-      "diversity": 5
-    },
-    {
-      "rank": 7,
-      "headline": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
-      "summary": "Turkey has agreed to remove its Russian S-400 air defense system, resolving the technical and geopolitical concerns that blocked its access to U.S. F-35 fighter jets for years. Trump announced at the G20 summit that Turkey will now receive the aircraft, which the U.S. had withheld due to incompatibility fears between NATO systems and Russian equipment.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20?traffic_source=rss"
-        },
-        {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/trump-says-turkey-will-receive-f-35-warplanes-quickly/article71819899.ece"
-        },
-        {
-          "name": "Middle East Eye",
-          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/turkey-will-quickly-receive-f-35-warplanes-trump-says"
-        }
-      ],
-      "source_count": 6,
-      "regions": [
-        "India",
-        "Indonesia",
-        "Middle East",
-        "Thailand",
-        "Ukraine"
-      ],
-      "score": 0.3944,
-      "mentions": 7,
-      "diversity": 4
-    },
-    {
-      "rank": 8,
-      "headline": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-      "summary": "Donald Trump has agreed to give sworn testimony in a defamation lawsuit he filed against the BBC, with his deposition scheduled for January as part of the case. The lawsuit seeks approximately $10 billion in damages over statements the broadcaster made regarding Trump's business practices and personal conduct.",
+      "headline": "New BBC licence fee plan for every household set out by Nandy",
+      "summary": "The UK government proposes a new household licence fee structure for BBC funding, with details of the revised payment model now publicly available. The plan faces political and public scrutiny over its cost and practical implementation, with debate continuing over how to sustainably fund the broadcaster.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/united-states-canada/article/3378223/trump-sit-deposition-his-us10-billion-defamation-suit-against-bbc"
+          "link": "https://www.scmp.com/news/world/europe/article/3378306/burnham-floats-us191-fee-all-uk-households-fund-cash-strapped-bbc"
         },
         {
-          "name": "The Globe and Mail",
-          "link": "https://www.theglobeandmail.com/world/article-trump-deposition-defamation-lawsuit-bbc/"
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/uk-plans-to-charge-every-household-to-fund-bbc/article71822005.ece"
         }
       ],
-      "source_count": 3,
+      "source_count": 5,
       "regions": [
-        "Canada",
         "Hong Kong",
+        "India",
+        "Southeast Asia",
+        "Thailand",
         "UK"
       ],
-      "score": 0.3875,
-      "mentions": 3,
-      "diversity": 3
+      "score": 0.4059,
+      "mentions": 10,
+      "diversity": 4
     },
     {
-      "rank": 9,
-      "headline": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
-      "summary": "Iran's security leadership has announced a deliberate effort to circumvent U.S. economic sanctions and military restrictions in the region. The move reflects Tehran's escalating response to American pressure and signals a shift toward more direct confrontation in contested waters.",
+      "rank": 7,
+      "headline": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+      "summary": "Minnesota authorities have issued an arrest warrant for a U.S. Immigration and Customs Enforcement agent charged with murder in the death of Alex Pretti, a nurse who was shot multiple times during an encounter. The case centers on the circumstances surrounding the fatal shooting and raises questions about the use of force by federal immigration officers.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss"
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Euronews",
-          "link": "https://www.euronews.com/2026/12/15/iran-threatens-us-warships-as-it-says-blockade-breaking-has-begun"
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick"
         },
         {
-          "name": "Middle East Eye",
-          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-taking-concrete-steps-break-us-blockade-top-security-official-says"
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/us-ice-agent-who-killed-alex-pretti-charged-with-murder/a-80235612?maca=en-rss-en-all-1573-xml-mrss"
         }
       ],
-      "source_count": 3,
+      "source_count": 5,
       "regions": [
+        "Australia",
         "Europe",
-        "Middle East"
+        "Germany",
+        "UK",
+        "US"
       ],
-      "score": 0.35,
-      "mentions": 3,
-      "diversity": 2
+      "score": 0.388,
+      "mentions": 5,
+      "diversity": 3
     },
     {
-      "rank": 10,
-      "headline": "EU sanctions bar Russia's flag and anthem at sports events",
-      "summary": "The European Union has imposed sanctions that prohibit Russian flags and anthems from appearing at sports events, a measure reflecting broader tensions between the bloc and Russia. International Olympic Committee leadership has requested that the EU reconsider this restriction on Russian athletic participation.",
+      "rank": 8,
+      "headline": "European Union and India sign 'landmark' trade deal",
+      "summary": "The European Union and India have concluded a free trade agreement that removes tariffs on numerous Indian goods, particularly in labor-intensive sectors like textiles and agriculture. The deal aims to deepen economic ties between the two regions and represents a strategic partnership as both seek to diversify their trade relationships.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
-          "name": "Kyiv Post",
-          "link": "https://www.kyivpost.com/post/93045"
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece"
         },
         {
-          "name": "Bangkok Post",
-          "link": "https://www.bangkokpost.com/world/3373435/ioc-president-says-she-has-asked-eu-to-lift-russian-ban"
+          "name": "The Express Tribune",
+          "link": "https://tribune.com.pk/story/2645892/eu-and-india-sign-free-trade-agreement"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Asia-Pacific",
+        "Europe",
+        "Germany",
+        "India",
+        "Pakistan",
+        "Southeast Asia"
+      ],
+      "score": 0.3759,
+      "mentions": 12,
+      "diversity": 4
+    },
+    {
+      "rank": 9,
+      "headline": "Tommy Robinson given suspended jail sentence for harassing journalists",
+      "summary": "Tommy Robinson, a UK far-right activist, receives a suspended 12-month prison sentence for harassing two journalists, meaning he avoids immediate incarceration unless he violates the terms of his release. The suspended sentence allows him to remain free while facing consequences for his conduct, though the specific details of the harassment and the conditions attached to his release remain central to understanding the judgment.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cj62pyx5w6qgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss"
+        },
+        {
+          "name": "The Straits Times",
+          "link": "https://www.straitstimes.com/world/europe/uk-activist-tommy-robinson-spared-jail-for-harassing-two-journalists"
         }
       ],
       "source_count": 3,
       "regions": [
-        "Germany",
-        "Thailand",
-        "Ukraine"
+        "Middle East",
+        "Southeast Asia",
+        "UK"
       ],
       "score": 0.35,
       "mentions": 3,
-      "diversity": 2
+      "diversity": 3
+    },
+    {
+      "rank": 10,
+      "headline": "Man who plotted terror attacks jailed for 20 years",
+      "summary": "A British man convicted of plotting terror attacks, including plans targeting the King, receives a 20-year prison sentence. The case reflects ongoing security concerns around individuals planning violence independently rather than as part of organized groups.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/europe/article/3378382/uk-lone-wolf-who-plotted-behead-king-charles-sentenced-20-years"
+        },
+        {
+          "name": "Sydney Morning Herald",
+          "link": "https://www.smh.com.au/world/british-man-jailed-for-terror-plot-20261217-p61n4t.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+        }
+      ],
+      "source_count": 4,
+      "regions": [
+        "Australia",
+        "Hong Kong",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.3206,
+      "mentions": 4,
+      "diversity": 4
     }
   ]
 }
