@@ -1,83 +1,86 @@
 {
-  "published_at": "2026-12-15T07:30:43.672823+00:00",
+  "published_at": "2026-12-16T04:45:51.183997+00:00",
   "story_count": 10,
   "stories": [
     {
       "rank": 1,
-      "headline": "China navigates multiple challenges across quake recovery, diplomacy, technology",
-      "summary": "A 6.2-magnitude earthquake in Gansu province has killed at least 62 people and displaced thousands, with rescue operations continuing in freezing conditions that complicate relief efforts. The disaster has exposed vulnerabilities in rural housing construction, prompting authorities to relocate over 7,500 people to safer shelters.",
+      "headline": "Ukraine and Russia exchange prisoners, pause fighting for holidays",
+      "summary": "Russia and Ukraine have exchanged 500 prisoners of war each in a major swap facilitated in Belarus, marking a significant moment in their ongoing conflict. The release brings back Ukrainian soldiers from Russian captivity while returning Russian personnel captured by Ukrainian forces.",
       "is_grouped": true,
       "angle_count": 3,
       "angles": [
         {
-          "headline": "Chinese rescuers relocate 7,500 after Gansu quake as fragile rural housing draws attention",
-          "summary": "A 6.2-magnitude earthquake in Gansu province has killed at least 62 people and displaced thousands, with rescue operations continuing in freezing conditions that complicate relief efforts. The disaster has exposed vulnerabilities in rural housing construction, prompting authorities to relocate over 7,500 people to safer shelters."
+          "headline": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+          "summary": "Russia and Ukraine have exchanged 500 prisoners of war each in a major swap facilitated in Belarus, marking a significant moment in their ongoing conflict. The release brings back Ukrainian soldiers from Russian captivity while returning Russian personnel captured by Ukrainian forces."
         },
         {
-          "headline": "Beijing to Balmoral: Is UK entering a new era with China?",
-          "summary": "China's Premier Li Qiang visits the UK in his highest-level trip since 2015, signaling potential diplomatic warming between the countries after years of strained relations. UK officials are seeking to reset engagement with Beijing on trade and cooperation while managing longstanding concerns about security and human rights."
+          "headline": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
+          "summary": "Technology companies identified and removed a coordinated recruitment operation that used artificial intelligence to impersonate job opportunities and lure foreign nationals into military service for Russia's war in Ukraine. The campaign exploited AI tools to personalize deceptive messages at scale, targeting individuals across multiple platforms before the companies shut it down."
         },
         {
-          "headline": "How Cold War guardrails can help the US and China contain AI risks",
-          "summary": "Experts propose adapting Cold War-era communication protocols and risk-reduction frameworks to establish guardrails between the US and China as both nations develop advanced artificial intelligence systems. The suggestion emerges as cyberattacks targeting US government agencies demonstrate how AI vulnerabilities could escalate tensions between the two powers without formal mechanisms to prevent miscalculation."
+          "headline": "Russia and Ukraine confirm ceasefire over end-of-year holidays",
+          "summary": "Russia and Ukraine have agreed to a ceasefire that will pause active combat operations during the end-of-year holiday period. The agreement marks a temporary break in fighting that has involved intensive missile and drone attacks, though both sides maintain their military positions."
         }
       ],
       "sources": [
         {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/china/politics/article/3378136/chinese-rescuers-relocate-7500-after-gansu-quake-fragile-rural-housing-draws-attention"
+          "link": "https://www.scmp.com/news/world/russia-central-asia/article/3378217/russia-and-ukraine-undertake-major-prisoner-swap-belarus"
         },
         {
           "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/many-people-dead-in-china-earthquake-death-toll/article71812676.ece"
-        },
-        {
-          "name": "Euronews",
-          "link": "https://www.euronews.com/2026/12/15/people-displaced-by-earthquake-in-northwestern-china-face-freezing-temperatures-as-relief-"
+          "link": "https://www.thehindu.com/news/international/trump-envoys-to-travel-to-belarus-on-december-16-for-russia-ukraine-prisoner-swap/article71819905.ece"
         }
       ],
-      "source_count": 11,
+      "source_count": 14,
       "regions": [
         "Africa",
         "Canada",
         "Europe",
-        "Global",
         "Hong Kong",
         "India",
-        "Japan",
-        "South Africa",
+        "Middle East",
+        "North Africa",
+        "Russia",
         "Southeast Asia",
+        "Thailand",
         "UK",
+        "US",
         "Ukraine"
       ],
-      "score": 0.4368,
-      "mentions": 18,
-      "diversity": 11
+      "score": 0.5082,
+      "mentions": 20,
+      "diversity": 13
     },
     {
       "rank": 2,
-      "headline": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-      "summary": "Russia declares temporary ceasefires around Orthodox Christmas on January 7 and New Year's Day, though Ukraine has not confirmed accepting these pauses in fighting. The announcement comes as global leaders gather at the G20 summit in Florida, where divisions over the Ukraine conflict continue to shape international discussions.",
+      "headline": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "summary": "Trump claimed at the G20's close that Putin has signaled willingness to negotiate on Ukraine while Zelensky remains opposed to talks, introducing his own assessment into ongoing diplomatic divisions over the conflict. The summit's agenda—which included AI governance, energy security, and trade initiatives like the expanded TRIPP corridor—was complicated by fundamental disagreements among members on how to address the war.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss"
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss"
         },
         {
           "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing"
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways"
         }
       ],
-      "source_count": 24,
+      "source_count": 26,
       "regions": [
         "Africa",
+        "Asia-Pacific",
         "Australia",
         "Canada",
         "Europe",
@@ -85,291 +88,285 @@
         "Global",
         "Hong Kong",
         "India",
+        "Indonesia",
+        "Japan",
         "Mexico",
         "Middle East",
-        "New Zealand",
         "North Africa",
         "Pakistan",
-        "Russia",
         "South Africa",
         "South America",
         "Southeast Asia",
+        "Thailand",
         "UK",
         "US",
         "Ukraine"
       ],
-      "score": 0.8011,
-      "mentions": 81,
+      "score": 0.8429,
+      "mentions": 94,
       "diversity": 10
     },
     {
       "rank": 3,
-      "headline": "India and US sign $500bn trade deal",
-      "summary": "India and the United States have reached an interim trade agreement during the G20 summit, with both nations setting a target of $500 billion in bilateral trade by 2030. The deal aims to expand economic ties across goods and services, though the full scope of tariffs and sectoral priorities will be negotiated over the coming years.",
+      "headline": "US immigration agent charged with murder over Alex Pretti shooting",
+      "summary": "A US Border Patrol agent faces second-degree murder charges in connection with the fatal shooting of Alex Pretti in Minneapolis. The case marks a rare instance of a federal immigration enforcement officer being prosecuted for a civilian death.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/15/us/pretti-shooting-minnesota-jesus-ochoa-charges.html"
+        }
+      ],
+      "source_count": 9,
+      "regions": [
+        "Australia",
+        "Canada",
+        "Europe",
+        "Hong Kong",
+        "Middle East",
+        "Southeast Asia",
+        "UK",
+        "US"
+      ],
+      "score": 0.5834,
+      "mentions": 10,
+      "diversity": 6
+    },
+    {
+      "rank": 4,
+      "headline": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
+      "summary": "Russian missile strikes on Kyiv have killed at least seven people and damaged residential areas and infrastructure during an active prisoner exchange between the two countries. The timing of the attack suggests Moscow is pursuing military objectives even as both sides conduct negotiations over detained personnel.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss"
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss"
         },
         {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792?maca=en-rss-en-all-1573-xml-mrss"
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/russian-missile-attack-on-kyiv-kills-seven-mayor/article71820031.ece"
         },
         {
-          "name": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html"
+          "name": "Euronews",
+          "link": "https://www.euronews.com/video/2026/12/15/ukraine-russian-airstrikes-damage-homes-and-school-in-zaporizhzhia"
         }
       ],
-      "source_count": 9,
+      "source_count": 6,
       "regions": [
-        "Canada",
+        "Africa",
+        "Europe",
+        "India",
+        "Middle East",
+        "Southeast Asia",
+        "Ukraine"
+      ],
+      "score": 0.5265,
+      "mentions": 10,
+      "diversity": 5
+    },
+    {
+      "rank": 5,
+      "headline": "Cuba to grant presidential pardon to more than 700 prisoners",
+      "summary": "Cuba's government will grant presidential pardons to 709 prisoners before Christmas, reducing its prison population ahead of the holiday period. The move occurs as international pressure mounts on the island nation regarding its detention practices and treatment of political prisoners.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/cuba-to-grant-presidential-pardon-to-more-than-700-prisoners/a-80235558?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/venezuela-releases-some-prisoners-after-rodriguez-announces-pardons-for-more-than-1000-people/article71816633.ece"
+        },
+        {
+          "name": "Euronews",
+          "link": "https://www.euronews.com/2026/12/15/venezuela-pardons-1200-as-kallas-pushes-for-sanctions-relief"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Europe",
+        "Germany",
+        "India",
+        "South America",
+        "Southeast Asia"
+      ],
+      "score": 0.4302,
+      "mentions": 5,
+      "diversity": 4
+    },
+    {
+      "rank": 6,
+      "headline": "India-EU trade deal: The real test begins for Indian firms",
+      "summary": "India faces implementation challenges as it navigates simultaneous trade negotiations with the EU and US, each demanding different commitments from Indian exporters and industries. The coming months will reveal whether Indian firms can meet the compliance standards and tariff adjustments required by these major trading partners without sacrificing domestic competitiveness.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/week-asia/politics/article/3378182/why-indias-new-us-trade-deal-sparking-warnings-one-sided-bargain"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/india-agrees-to-spend-500-billion-to-buy-american-products-says-trump/article71820808.ece"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
         "Germany",
         "Hong Kong",
         "India",
         "Indonesia",
         "Japan",
-        "Middle East",
-        "Southeast Asia",
-        "US"
+        "South Africa"
       ],
-      "score": 0.554,
-      "mentions": 16,
-      "diversity": 6
-    },
-    {
-      "rank": 4,
-      "headline": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-      "summary": "Chief Raoni Metuktire, leader of the Kayapó people in Brazil, has died at 94 after decades of advocating for Indigenous rights and Amazon rainforest protection on the global stage. Brazil has declared three days of national mourning for a figure who brought international attention to threats facing the Amazon and its Indigenous communities.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-all-1573-xml-mrss"
-        }
-      ],
-      "source_count": 6,
-      "regions": [
-        "Europe",
-        "Germany",
-        "Hong Kong",
-        "Southeast Asia",
-        "UK",
-        "US"
-      ],
-      "score": 0.515,
-      "mentions": 7,
-      "diversity": 4
-    },
-    {
-      "rank": 5,
-      "headline": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
-      "summary": "Israel's new government has authorized an official state inquiry into the security failures that preceded the October 7, 2023 Hamas attacks, marking a departure from the previous administration's resistance to such investigations. The inquiry will examine how the country's defenses failed to prevent the attack that killed over 1,200 people and triggered the current Gaza conflict.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/israel-s-new-government-approves-inquiry-into-october-7-hamas-attacks/a-80225193?maca=en-rss-en-all-1573-xml-mrss"
-        },
-        {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/israel-cabinet-unanimously-approves-state-inquiry-into-october-7-failures/article71813632.ece"
-        }
-      ],
-      "source_count": 8,
-      "regions": [
-        "Africa",
-        "Australia",
-        "Canada",
-        "Europe",
-        "Germany",
-        "India",
-        "Pakistan",
-        "US"
-      ],
-      "score": 0.4996,
-      "mentions": 9,
-      "diversity": 5
-    },
-    {
-      "rank": 6,
-      "headline": "Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon",
-      "summary": "Venezuelan Vice President Delcy Rodríguez has announced pardons for more than 1,000 people detained in connection with political conflicts in the country. The move marks a significant reduction in the number of prisoners held on politically sensitive charges, though it remains unclear whether the pardons address the government's broader detention practices.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/venezuela-grants-amnesty-to-more-than-1-000-detainees/a-80225744?maca=en-rss-en-all-1573-xml-mrss"
-        },
-        {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/venezuela-releases-some-prisoners-after-rodriguez-announces-pardons-for-more-than-1000-people/article71816633.ece"
-        }
-      ],
-      "source_count": 5,
-      "regions": [
-        "Germany",
-        "India",
-        "Middle East",
-        "South America",
-        "Southeast Asia"
-      ],
-      "score": 0.4849,
-      "mentions": 5,
+      "score": 0.4195,
+      "mentions": 11,
       "diversity": 5
     },
     {
       "rank": 7,
-      "headline": "Town's entire police force resigns after 70-year-old woman tasered in traffic stop",
-      "summary": "A police department in the United States resigned en masse following public backlash over officers using a Taser on a 70-year-old woman during a traffic stop, an incident captured on body camera footage. The incident raised questions about officer training and decision-making, leading to the dismissal of the citation against the woman and the collective departure of the department's officers.",
+      "headline": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
+      "summary": "Turkey has agreed to remove its Russian S-400 air defense system, resolving the technical and geopolitical concerns that blocked its access to U.S. F-35 fighter jets for years. Trump announced at the G20 summit that Turkey will now receive the aircraft, which the U.S. had withheld due to incompatibility fears between NATO systems and Russian equipment.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/entire-police-department-resigns-after-70-year-old-woman-is-tasered?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20?traffic_source=rss"
         },
         {
-          "name": "Sydney Morning Herald",
-          "link": "https://www.smh.com.au/world/bodycam-video-shows-moment-70-year-old-is-struck-with-taser-20261215-p61mlt.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/trump-says-turkey-will-receive-f-35-warplanes-quickly/article71819899.ece"
+        },
+        {
+          "name": "Middle East Eye",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/turkey-will-quickly-receive-f-35-warplanes-trump-says"
         }
       ],
-      "source_count": 4,
+      "source_count": 6,
       "regions": [
-        "Australia",
+        "India",
+        "Indonesia",
         "Middle East",
-        "Southeast Asia",
-        "UK"
+        "Thailand",
+        "Ukraine"
       ],
-      "score": 0.4556,
-      "mentions": 4,
+      "score": 0.3944,
+      "mentions": 7,
       "diversity": 4
     },
     {
       "rank": 8,
-      "headline": "Billionaire Warren Buffett leaves millions for longtime employees",
-      "summary": "Warren Buffett's will directs millions to longtime employees at his Omaha headquarters, recognizing their years of service to Berkshire Hathaway. The provision ensures that workers who built their careers with the company receive direct financial recognition outside of his primary estate distributions.",
+      "headline": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "summary": "Donald Trump has agreed to give sworn testimony in a defamation lawsuit he filed against the BBC, with his deposition scheduled for January as part of the case. The lawsuit seeks approximately $10 billion in damages over statements the broadcaster made regarding Trump's business practices and personal conduct.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed?traffic_source=rss"
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3378223/trump-sit-deposition-his-us10-billion-defamation-suit-against-bbc"
         },
         {
-          "name": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html"
+          "name": "The Globe and Mail",
+          "link": "https://www.theglobeandmail.com/world/article-trump-deposition-defamation-lawsuit-bbc/"
         }
       ],
-      "source_count": 4,
+      "source_count": 3,
       "regions": [
         "Canada",
-        "Middle East",
-        "UK",
-        "US"
+        "Hong Kong",
+        "UK"
       ],
-      "score": 0.4181,
-      "mentions": 4,
+      "score": 0.3875,
+      "mentions": 3,
       "diversity": 3
     },
     {
       "rank": 9,
-      "headline": "First major redesign of euro banknotes revealed",
-      "summary": "The European Central Bank has unveiled the first significant redesign of euro banknotes since their introduction in 2002, featuring new imagery of birds and rivers alongside updated security features. The new notes aim to modernize Europe's currency while making it more difficult to counterfeit.",
+      "headline": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
+      "summary": "Iran's security leadership has announced a deliberate effort to circumvent U.S. economic sanctions and military restrictions in the region. The move reflects Tehran's escalating response to American pressure and signals a shift toward more direct confrontation in contested waters.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss"
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss"
         },
         {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/ecb-presents-new-euro-banknotes/a-80224077?maca=en-rss-en-all-1573-xml-mrss"
+          "name": "Euronews",
+          "link": "https://www.euronews.com/2026/12/15/iran-threatens-us-warships-as-it-says-blockade-breaking-has-begun"
         },
         {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/europe/article/3378082/new-banknotes-revealed-bold-fresh-look-europes-currency"
+          "name": "Middle East Eye",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-taking-concrete-steps-break-us-blockade-top-security-official-says"
         }
       ],
-      "source_count": 4,
+      "source_count": 3,
       "regions": [
-        "Germany",
-        "Hong Kong",
-        "Southeast Asia",
-        "UK"
+        "Europe",
+        "Middle East"
       ],
-      "score": 0.4181,
-      "mentions": 4,
-      "diversity": 3
+      "score": 0.35,
+      "mentions": 3,
+      "diversity": 2
     },
     {
       "rank": 10,
-      "headline": "Teenager pleads not guilty to murder of Liang Jie Cai in New York subway attack",
-      "summary": "A 17-year-old has entered a not guilty plea in connection with the death of Liang Jie Cai, a Chinese chef killed in a New York City subway attack. A judge has determined the teenager will be tried in adult court rather than juvenile court, allowing prosecutors to pursue the more serious charges available in that venue.",
+      "headline": "EU sanctions bar Russia's flag and anthem at sports events",
+      "summary": "The European Union has imposed sanctions that prohibit Russian flags and anthems from appearing at sports events, a measure reflecting broader tensions between the bloc and Russia. International Olympic Committee leadership has requested that the EU reconsider this restriction on Russian athletic participation.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss"
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
-          "name": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/14/nyregion/not-guilty-murder-plea-subway-attack-liang-jiecai.html"
+          "name": "Kyiv Post",
+          "link": "https://www.kyivpost.com/post/93045"
         },
         {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/china/diplomacy/article/3378060/teen-pleads-not-guilty-murder-new-york-subway-beating-chinese-chef-jacky-liang"
+          "name": "Bangkok Post",
+          "link": "https://www.bangkokpost.com/world/3373435/ioc-president-says-she-has-asked-eu-to-lift-russian-ban"
         }
       ],
-      "source_count": 5,
+      "source_count": 3,
       "regions": [
-        "Canada",
-        "Hong Kong",
-        "Southeast Asia",
-        "UK",
-        "US"
+        "Germany",
+        "Thailand",
+        "Ukraine"
       ],
-      "score": 0.4032,
-      "mentions": 6,
-      "diversity": 4
+      "score": 0.35,
+      "mentions": 3,
+      "diversity": 2
     }
   ]
 }

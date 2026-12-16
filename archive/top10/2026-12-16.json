@@ -1,0 +1,372 @@
+{
+  "published_at": "2026-12-16T04:45:51.183997+00:00",
+  "story_count": 10,
+  "stories": [
+    {
+      "rank": 1,
+      "headline": "Ukraine and Russia exchange prisoners, pause fighting for holidays",
+      "summary": "Russia and Ukraine have exchanged 500 prisoners of war each in a major swap facilitated in Belarus, marking a significant moment in their ongoing conflict. The release brings back Ukrainian soldiers from Russian captivity while returning Russian personnel captured by Ukrainian forces.",
+      "is_grouped": true,
+      "angle_count": 3,
+      "angles": [
+        {
+          "headline": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+          "summary": "Russia and Ukraine have exchanged 500 prisoners of war each in a major swap facilitated in Belarus, marking a significant moment in their ongoing conflict. The release brings back Ukrainian soldiers from Russian captivity while returning Russian personnel captured by Ukrainian forces."
+        },
+        {
+          "headline": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
+          "summary": "Technology companies identified and removed a coordinated recruitment operation that used artificial intelligence to impersonate job opportunities and lure foreign nationals into military service for Russia's war in Ukraine. The campaign exploited AI tools to personalize deceptive messages at scale, targeting individuals across multiple platforms before the companies shut it down."
+        },
+        {
+          "headline": "Russia and Ukraine confirm ceasefire over end-of-year holidays",
+          "summary": "Russia and Ukraine have agreed to a ceasefire that will pause active combat operations during the end-of-year holiday period. The agreement marks a temporary break in fighting that has involved intensive missile and drone attacks, though both sides maintain their military positions."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/russia-central-asia/article/3378217/russia-and-ukraine-undertake-major-prisoner-swap-belarus"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/trump-envoys-to-travel-to-belarus-on-december-16-for-russia-ukraine-prisoner-swap/article71819905.ece"
+        }
+      ],
+      "source_count": 14,
+      "regions": [
+        "Africa",
+        "Canada",
+        "Europe",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "North Africa",
+        "Russia",
+        "Southeast Asia",
+        "Thailand",
+        "UK",
+        "US",
+        "Ukraine"
+      ],
+      "score": 0.5082,
+      "mentions": 20,
+      "diversity": 13
+    },
+    {
+      "rank": 2,
+      "headline": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "summary": "Trump claimed at the G20's close that Putin has signaled willingness to negotiate on Ukraine while Zelensky remains opposed to talks, introducing his own assessment into ongoing diplomatic divisions over the conflict. The summit's agenda—which included AI governance, energy security, and trade initiatives like the expanded TRIPP corridor—was complicated by fundamental disagreements among members on how to address the war.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways"
+        }
+      ],
+      "source_count": 26,
+      "regions": [
+        "Africa",
+        "Asia-Pacific",
+        "Australia",
+        "Canada",
+        "Europe",
+        "Germany",
+        "Global",
+        "Hong Kong",
+        "India",
+        "Indonesia",
+        "Japan",
+        "Mexico",
+        "Middle East",
+        "North Africa",
+        "Pakistan",
+        "South Africa",
+        "South America",
+        "Southeast Asia",
+        "Thailand",
+        "UK",
+        "US",
+        "Ukraine"
+      ],
+      "score": 0.8429,
+      "mentions": 94,
+      "diversity": 10
+    },
+    {
+      "rank": 3,
+      "headline": "US immigration agent charged with murder over Alex Pretti shooting",
+      "summary": "A US Border Patrol agent faces second-degree murder charges in connection with the fatal shooting of Alex Pretti in Minneapolis. The case marks a rare instance of a federal immigration enforcement officer being prosecuted for a civilian death.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/15/us/pretti-shooting-minnesota-jesus-ochoa-charges.html"
+        }
+      ],
+      "source_count": 9,
+      "regions": [
+        "Australia",
+        "Canada",
+        "Europe",
+        "Hong Kong",
+        "Middle East",
+        "Southeast Asia",
+        "UK",
+        "US"
+      ],
+      "score": 0.5834,
+      "mentions": 10,
+      "diversity": 6
+    },
+    {
+      "rank": 4,
+      "headline": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
+      "summary": "Russian missile strikes on Kyiv have killed at least seven people and damaged residential areas and infrastructure during an active prisoner exchange between the two countries. The timing of the attack suggests Moscow is pursuing military objectives even as both sides conduct negotiations over detained personnel.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/russian-missile-attack-on-kyiv-kills-seven-mayor/article71820031.ece"
+        },
+        {
+          "name": "Euronews",
+          "link": "https://www.euronews.com/video/2026/12/15/ukraine-russian-airstrikes-damage-homes-and-school-in-zaporizhzhia"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Africa",
+        "Europe",
+        "India",
+        "Middle East",
+        "Southeast Asia",
+        "Ukraine"
+      ],
+      "score": 0.5265,
+      "mentions": 10,
+      "diversity": 5
+    },
+    {
+      "rank": 5,
+      "headline": "Cuba to grant presidential pardon to more than 700 prisoners",
+      "summary": "Cuba's government will grant presidential pardons to 709 prisoners before Christmas, reducing its prison population ahead of the holiday period. The move occurs as international pressure mounts on the island nation regarding its detention practices and treatment of political prisoners.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/cuba-to-grant-presidential-pardon-to-more-than-700-prisoners/a-80235558?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/venezuela-releases-some-prisoners-after-rodriguez-announces-pardons-for-more-than-1000-people/article71816633.ece"
+        },
+        {
+          "name": "Euronews",
+          "link": "https://www.euronews.com/2026/12/15/venezuela-pardons-1200-as-kallas-pushes-for-sanctions-relief"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Europe",
+        "Germany",
+        "India",
+        "South America",
+        "Southeast Asia"
+      ],
+      "score": 0.4302,
+      "mentions": 5,
+      "diversity": 4
+    },
+    {
+      "rank": 6,
+      "headline": "India-EU trade deal: The real test begins for Indian firms",
+      "summary": "India faces implementation challenges as it navigates simultaneous trade negotiations with the EU and US, each demanding different commitments from Indian exporters and industries. The coming months will reveal whether Indian firms can meet the compliance standards and tariff adjustments required by these major trading partners without sacrificing domestic competitiveness.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/week-asia/politics/article/3378182/why-indias-new-us-trade-deal-sparking-warnings-one-sided-bargain"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/india-agrees-to-spend-500-billion-to-buy-american-products-says-trump/article71820808.ece"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Indonesia",
+        "Japan",
+        "South Africa"
+      ],
+      "score": 0.4195,
+      "mentions": 11,
+      "diversity": 5
+    },
+    {
+      "rank": 7,
+      "headline": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
+      "summary": "Turkey has agreed to remove its Russian S-400 air defense system, resolving the technical and geopolitical concerns that blocked its access to U.S. F-35 fighter jets for years. Trump announced at the G20 summit that Turkey will now receive the aircraft, which the U.S. had withheld due to incompatibility fears between NATO systems and Russian equipment.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20?traffic_source=rss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/trump-says-turkey-will-receive-f-35-warplanes-quickly/article71819899.ece"
+        },
+        {
+          "name": "Middle East Eye",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/turkey-will-quickly-receive-f-35-warplanes-trump-says"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "India",
+        "Indonesia",
+        "Middle East",
+        "Thailand",
+        "Ukraine"
+      ],
+      "score": 0.3944,
+      "mentions": 7,
+      "diversity": 4
+    },
+    {
+      "rank": 8,
+      "headline": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "summary": "Donald Trump has agreed to give sworn testimony in a defamation lawsuit he filed against the BBC, with his deposition scheduled for January as part of the case. The lawsuit seeks approximately $10 billion in damages over statements the broadcaster made regarding Trump's business practices and personal conduct.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3378223/trump-sit-deposition-his-us10-billion-defamation-suit-against-bbc"
+        },
+        {
+          "name": "The Globe and Mail",
+          "link": "https://www.theglobeandmail.com/world/article-trump-deposition-defamation-lawsuit-bbc/"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Canada",
+        "Hong Kong",
+        "UK"
+      ],
+      "score": 0.3875,
+      "mentions": 3,
+      "diversity": 3
+    },
+    {
+      "rank": 9,
+      "headline": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
+      "summary": "Iran's security leadership has announced a deliberate effort to circumvent U.S. economic sanctions and military restrictions in the region. The move reflects Tehran's escalating response to American pressure and signals a shift toward more direct confrontation in contested waters.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss"
+        },
+        {
+          "name": "Euronews",
+          "link": "https://www.euronews.com/2026/12/15/iran-threatens-us-warships-as-it-says-blockade-breaking-has-begun"
+        },
+        {
+          "name": "Middle East Eye",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-taking-concrete-steps-break-us-blockade-top-security-official-says"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "score": 0.35,
+      "mentions": 3,
+      "diversity": 2
+    },
+    {
+      "rank": 10,
+      "headline": "EU sanctions bar Russia's flag and anthem at sports events",
+      "summary": "The European Union has imposed sanctions that prohibit Russian flags and anthems from appearing at sports events, a measure reflecting broader tensions between the bloc and Russia. International Olympic Committee leadership has requested that the EU reconsider this restriction on Russian athletic participation.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "Kyiv Post",
+          "link": "https://www.kyivpost.com/post/93045"
+        },
+        {
+          "name": "Bangkok Post",
+          "link": "https://www.bangkokpost.com/world/3373435/ioc-president-says-she-has-asked-eu-to-lift-russian-ban"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Germany",
+        "Thailand",
+        "Ukraine"
+      ],
+      "score": 0.35,
+      "mentions": 3,
+      "diversity": 2
+    }
+  ]
+}

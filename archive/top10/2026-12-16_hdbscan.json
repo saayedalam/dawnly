@@ -1,0 +1,387 @@
+{
+  "published_at": "2026-12-16T04:46:24.978561+00:00",
+  "algorithm": "hdbscan",
+  "story_count": 10,
+  "stories": [
+    {
+      "rank": 1,
+      "headline": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "is_grouped": true,
+      "angle_count": 4,
+      "angles": [
+        {
+          "headline": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not"
+        },
+        {
+          "headline": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap"
+        },
+        {
+          "headline": "How Russian Operators Used AI to Lure Foreigners Into War in Ukraine"
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
+        }
+      ],
+      "source_count": 15,
+      "regions": [
+        "Africa",
+        "Australia",
+        "Canada",
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "North Africa",
+        "Russia",
+        "UK",
+        "US",
+        "Ukraine"
+      ],
+      "score": 0.8486,
+      "mentions": 21,
+      "diversity": 13
+    },
+    {
+      "rank": 2,
+      "headline": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
+      "is_grouped": true,
+      "angle_count": 5,
+      "angles": [
+        {
+          "headline": "Deadly Russian air strikes hit Kyiv amid prisoner exchange"
+        },
+        {
+          "headline": "Ukraine: Russian airstrikes damage homes and school in Zaporizhzhia"
+        },
+        {
+          "headline": "Ukraine: Emotional scenes as 500 soldiers return from Russian captivity"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/russian-missile-attack-on-kyiv-kills-seven-mayor/article71820031.ece"
+        },
+        {
+          "name": "The Straits Times",
+          "link": "https://www.straitstimes.com/world/europe/kyiv-mayor-says-four-killed-three-injured-in-russian-attack-on-capital"
+        }
+      ],
+      "source_count": 9,
+      "regions": [
+        "Africa",
+        "Canada",
+        "Europe",
+        "India",
+        "Middle East",
+        "Russia",
+        "Southeast Asia",
+        "Thailand",
+        "Ukraine"
+      ],
+      "score": 0.5548,
+      "mentions": 18,
+      "diversity": 9
+    },
+    {
+      "rank": 3,
+      "headline": "'A few of them I don't respect even in the slightest,' Trump says of G20 leaders",
+      "is_grouped": true,
+      "angle_count": 4,
+      "angles": [
+        {
+          "headline": "'A few of them I don't respect even in the slightest,' Trump says of G20 leaders"
+        },
+        {
+          "headline": "Trump hosts G20 leaders, tech moguls for Mar-a-Lago dinner"
+        },
+        {
+          "headline": "Trump Brings the G20 Into His World, on His Terms, and With His Brand"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Euronews",
+          "link": "https://www.euronews.com/2026/12/15/a-few-of-them-i-dont-respect-even-in-the-slightest-trump-says-of-g20-leaders"
+        },
+        {
+          "name": "The Globe and Mail",
+          "link": "https://www.theglobeandmail.com/world/video-speaking-of-world-leaders-trump-says-there-are-a-few-he-doesnt-like-at/"
+        },
+        {
+          "name": "Kyiv Post",
+          "link": "https://www.kyivpost.com/post/92984"
+        }
+      ],
+      "source_count": 12,
+      "regions": [
+        "Africa",
+        "Australia",
+        "Canada",
+        "Europe",
+        "Hong Kong",
+        "Indonesia",
+        "North Africa",
+        "Pakistan",
+        "Southeast Asia",
+        "Thailand",
+        "US",
+        "Ukraine"
+      ],
+      "score": 0.3504,
+      "mentions": 13,
+      "diversity": 12
+    },
+    {
+      "rank": 4,
+      "headline": "Xi Jinping offers to work with other G20 countries to improve global AI safeguards",
+      "is_grouped": true,
+      "angle_count": 3,
+      "angles": [
+        {
+          "headline": "Xi Jinping offers to work with other G20 countries to improve global AI safeguards"
+        },
+        {
+          "headline": "China: Earthquake survivors struggle to stay warm in emergency shelters"
+        },
+        {
+          "headline": "US ‘willing’ to export more chips to China, Trump tells Xi at Miami dinner: Xinhua"
+        }
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/china/diplomacy/article/3378231/xi-jinping-offers-work-other-g20-countries-improve-global-ai-safeguards"
+        },
+        {
+          "name": "The Straits Times",
+          "link": "https://www.straitstimes.com/world/united-states/trump-says-he-will-talk-to-chinas-xi-about-potential-guardrails-for-ai"
+        },
+        {
+          "name": "Bangkok Post",
+          "link": "https://www.bangkokpost.com/world/3373420/trump-open-to-ai-guardrails-but-only-with-china-as-other-leaders-voice-concerns"
+        }
+      ],
+      "source_count": 9,
+      "regions": [
+        "Africa",
+        "Europe",
+        "Hong Kong",
+        "North Africa",
+        "South Africa",
+        "Southeast Asia",
+        "Thailand"
+      ],
+      "score": 0.3223,
+      "mentions": 13,
+      "diversity": 7
+    },
+    {
+      "rank": 5,
+      "headline": "US immigration agent charged with murder over Alex Pretti shooting",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/15/us/minnesota-ice-pretti-case-legal-challenges.html"
+        }
+      ],
+      "source_count": 10,
+      "regions": [
+        "Australia",
+        "Canada",
+        "Europe",
+        "Hong Kong",
+        "Middle East",
+        "North Africa",
+        "Southeast Asia",
+        "UK",
+        "US"
+      ],
+      "score": 0.8915,
+      "mentions": 14,
+      "diversity": 6
+    },
+    {
+      "rank": 6,
+      "headline": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-acknowledged-more-affairs-with-foreigners-report/article71820750.ece"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Australia",
+        "Hong Kong",
+        "India",
+        "Southeast Asia",
+        "US"
+      ],
+      "score": 0.6275,
+      "mentions": 7,
+      "diversity": 5
+    },
+    {
+      "rank": 7,
+      "headline": "EU greenlights assisted driving software for Musk's Tesla",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/eu-greenlights-assisted-driving-software-for-musk-s-tesla/a-80229749?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/sci-tech/energy-and-environment/eu-lawmakers-push-for-broader-weakening-of-emission-targets-for-cars/article71818479.ece"
+        },
+        {
+          "name": "Nikkei Asia",
+          "link": "https://asia.nikkei.com/spotlight/comment/europe-helped-create-the-chinese-ev-monster-that-threatens-to-eat-its-car-market"
+        }
+      ],
+      "source_count": 4,
+      "regions": [
+        "Australia",
+        "Germany",
+        "India",
+        "Japan"
+      ],
+      "score": 0.5041,
+      "mentions": 4,
+      "diversity": 4
+    },
+    {
+      "rank": 8,
+      "headline": "Israel looks to reset EU relations, vows crackdown on settler violence",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/israel-looks-to-reset-eu-relations-vows-crackdown-on-settler-violence/a-80228493?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/israel-seeks-reset-with-eu-top-diplomat-vows-action-on-settlers/article71819585.ece"
+        },
+        {
+          "name": "Middle East Eye",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/eus-kallas-says-israeli-settlement-expansion-eroding-foundations-future"
+        }
+      ],
+      "source_count": 4,
+      "regions": [
+        "Germany",
+        "India",
+        "Middle East",
+        "US"
+      ],
+      "score": 0.4761,
+      "mentions": 5,
+      "diversity": 4
+    },
+    {
+      "rank": 9,
+      "headline": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss"
+        },
+        {
+          "name": "Euronews",
+          "link": "https://www.euronews.com/2026/12/15/iran-threatens-us-warships-as-it-says-blockade-breaking-has-begun"
+        },
+        {
+          "name": "Middle East Eye",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-us-sanctions-blocking-food-and-medicine"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "score": 0.4725,
+      "mentions": 6,
+      "diversity": 2
+    },
+    {
+      "rank": 10,
+      "headline": "Why India’s new US trade deal is sparking warnings of a ‘one-sided’ bargain",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/week-asia/politics/article/3378182/why-indias-new-us-trade-deal-sparking-warnings-one-sided-bargain"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/india-agrees-to-spend-500-billion-to-buy-american-products-says-trump/article71820808.ece"
+        },
+        {
+          "name": "Nikkei Asia",
+          "link": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/500bn-us-trade-deal-to-meet-india-s-needs-not-burden-it-minister"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Hong Kong",
+        "India",
+        "Indonesia",
+        "Japan",
+        "South Africa"
+      ],
+      "score": 0.4569,
+      "mentions": 8,
+      "diversity": 4
+    }
+  ]
+}
