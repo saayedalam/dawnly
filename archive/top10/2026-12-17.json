@@ -1,0 +1,374 @@
+{
+  "published_at": "2026-12-17T16:25:52.763042+00:00",
+  "story_count": 10,
+  "stories": [
+    {
+      "rank": 1,
+      "headline": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
+      "summary": "Commerce Secretary Marco Rubio signals that federal prosecutors will soon indict Alice Huang, an Nvidia executive, in connection with the company's unauthorized sales of advanced chips to China. The case centers on Nvidia's efforts to circumvent export controls designed to limit Beijing's access to cutting-edge semiconductor technology.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/ukraine-zelenskyy-in-brussels-as-trump-takes-russia-s-side/live-80254829?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html"
+        }
+      ],
+      "source_count": 24,
+      "regions": [
+        "Africa",
+        "Asia-Pacific",
+        "Australia",
+        "Canada",
+        "Europe",
+        "Germany",
+        "Global",
+        "Hong Kong",
+        "India",
+        "Japan",
+        "Middle East",
+        "North Africa",
+        "Russia",
+        "South Africa",
+        "South America",
+        "Southeast Asia",
+        "Thailand",
+        "UK",
+        "US",
+        "Ukraine"
+      ],
+      "score": 0.7295,
+      "mentions": 76,
+      "diversity": 10
+    },
+    {
+      "rank": 2,
+      "headline": "LIVE: US House overwhelmingly votes to override Trump veto of Epstein bill",
+      "summary": "The House of Representatives votes with overwhelming bipartisan support to override President Trump's veto of legislation requiring the release of documents related to Jeffrey Epstein. The successful override allows the bill to become law, compelling the disclosure of records that have remained sealed in the criminal case.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/us-congress-overrides-trump-veto-of-epstein-bill/a-80257955?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 15,
+      "regions": [
+        "Australia",
+        "Canada",
+        "Europe",
+        "Germany",
+        "Global",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "Pakistan",
+        "Southeast Asia",
+        "UK",
+        "US",
+        "Ukraine",
+        "West Africa"
+      ],
+      "score": 0.6786,
+      "mentions": 24,
+      "diversity": 9
+    },
+    {
+      "rank": 3,
+      "headline": "Watch: Key measures in Burnham's 10-year plan",
+      "summary": "Prime Minister Andy Burnham has outlined a decade-long strategy addressing major policy areas, with specific measures aimed at reshaping governance across multiple sectors. The plan has drawn scrutiny from analysts and journalists questioning both its financial feasibility and whether it represents a coherent governing framework or a broader political vision.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/videos/cm4gnnk650xgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/uk-pm-andy-burnham-vows-to-abolish-the-house-of-lords/a-80247438?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 15,
+      "regions": [
+        "Australia",
+        "Canada",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "North Africa",
+        "Pakistan",
+        "South Africa",
+        "Southeast Asia",
+        "UK",
+        "US",
+        "West Africa"
+      ],
+      "score": 0.6093,
+      "mentions": 24,
+      "diversity": 8
+    },
+    {
+      "rank": 4,
+      "headline": "Philippines' Sara Duterte has been impeached - what happens next?",
+      "summary": "The Philippine Senate has voted to convict Vice President Sara Duterte in an impeachment trial, removing her from office and barring her from holding future elected positions. The proceedings centered on charges related to unexplained wealth and her refusal to cooperate with the investigation, effectively ending her eligibility to run for president in 2028.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/videos/cr20vvnp85nzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/philippine-senate-ousts-vp-sara-duterte-from-office/a-80247305?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 12,
+      "regions": [
+        "Australia",
+        "Canada",
+        "Germany",
+        "Global",
+        "Hong Kong",
+        "India",
+        "Indonesia",
+        "Japan",
+        "Southeast Asia",
+        "Thailand",
+        "UK",
+        "US"
+      ],
+      "score": 0.5532,
+      "mentions": 14,
+      "diversity": 7
+    },
+    {
+      "rank": 5,
+      "headline": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "summary": "Israel's government has approved plans for approximately 3,000 new settler homes in the West Bank, drawing international criticism. The decision reflects continuity with previous policies despite a change in leadership, raising questions about whether the new administration will shift course on settlement expansion.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss"
+        },
+        {
+          "name": "Middle East Eye",
+          "link": "https://www.middleeasteye.net/opinion/eisenkot-israel-cheerleading-western-arab-governments-palestinians-genocide"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Canada",
+        "Middle East",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.5312,
+      "mentions": 8,
+      "diversity": 4
+    },
+    {
+      "rank": 6,
+      "headline": "$200 million of Nvidia chips found in stolen trucks in California",
+      "summary": "California law enforcement recovered approximately $200 million worth of Nvidia artificial intelligence chips during a freeway pursuit involving stolen trucks. The theft highlights the high-value target that advanced semiconductor inventory has become amid global demand for AI computing components.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/200-million-of-nvidia-chips-found-in-stolen-trucks-in-california/a-80246488?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/two-indians-arrested-with-nvidia-chips-worth-over-200-million-in-stolen-trucks/article71824488.ece"
+        },
+        {
+          "name": "Nikkei Asia",
+          "link": "https://asia.nikkei.com/business/technology/artificial-intelligence/foxconn-says-nvidia-ai-chips-stolen-in-taiwan"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Canada",
+        "Europe",
+        "Germany",
+        "India",
+        "Japan",
+        "Southeast Asia"
+      ],
+      "score": 0.4429,
+      "mentions": 7,
+      "diversity": 5
+    },
+    {
+      "rank": 7,
+      "headline": "Will the ‘mother of all deals’ solve all tensions between the EU and India?",
+      "summary": "India and the European Union have signed a long-delayed free trade agreement that both sides frame as a historic shift in their economic relationship. The pact, finalized during Prime Minister Modi's recent European visit, comes after similar trade deals with the United States and Canada, though significant trade tensions between the two blocs remain unresolved.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india?traffic_source=rss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/national/pm-modi-departs-for-delhi-after-concluding-four-nation-tour/article71827809.ece"
+        },
+        {
+          "name": "Nikkei Asia",
+          "link": "https://asia.nikkei.com/economy/trade/modi-in-brussels-to-ink-eu-trade-pact-after-clinching-us-canada-deals"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "India",
+        "Japan",
+        "Middle East"
+      ],
+      "score": 0.411,
+      "mentions": 5,
+      "diversity": 3
+    },
+    {
+      "rank": 8,
+      "headline": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "summary": "The European Union has imposed a €1.9 billion fine on TikTok for designing features that encourage excessive use, marking one of the largest penalties the bloc has issued against a tech platform. The company must now modify its app to remove mechanisms that regulators say exploit user psychology to maximize engagement.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/eu-hits-tiktok-with-record-fine-over-addictive-design/a-80254730?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 10,
+      "regions": [
+        "Europe",
+        "Germany",
+        "Indonesia",
+        "Middle East",
+        "North Africa",
+        "Southeast Asia",
+        "Thailand",
+        "UK"
+      ],
+      "score": 0.3373,
+      "mentions": 11,
+      "diversity": 3
+    },
+    {
+      "rank": 9,
+      "headline": "ECB raises interest rates again amid Iran war energy inflation",
+      "summary": "The European Central Bank raises its benchmark interest rate by 0.25 percentage points to 2.75%, seeking to control inflation driven partly by energy price spikes from regional Middle Eastern tensions. Higher borrowing costs across the eurozone aim to cool demand and stabilize prices, though they also increase expenses for businesses and consumers taking loans.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1"
+        },
+        {
+          "name": "Middle East Eye",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/european-central-bank-raises-interest-rates-israeli-us-war-iran-fuels"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Germany",
+        "Middle East",
+        "UK"
+      ],
+      "score": 0.3182,
+      "mentions": 3,
+      "diversity": 2
+    },
+    {
+      "rank": 10,
+      "headline": "India condemns ‘accidental’ Israeli strike on UN post in Syria; three Nepalese personnel killed",
+      "summary": "An Israeli artillery strike hit a United Nations peacekeeping facility in southern Syria, killing at least four personnel including three Nepalese troops and wounding others. Israel described the strike as accidental, while India, Saudi Arabia, Qatar, and the UAE have issued condemnations of the attack.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/national/india-condemns-accidental-israeli-strike-on-un-post-in-syria-three-nepalese-personnel-killed/article71825420.ece"
+        },
+        {
+          "name": "The Express Tribune",
+          "link": "https://tribune.com.pk/story/2646037/saudi-arabia-qatar-uae-condemn-deadly-israeli-attack-on-undof-facility-in-southern-syria"
+        },
+        {
+          "name": "Euronews",
+          "link": "https://www.euronews.com/2026/12/17/death-toll-from-israels-accidental-strike-on-un-outpost-in-syria-rises-to-four-un-says"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Canada",
+        "Europe",
+        "India",
+        "Pakistan",
+        "Southeast Asia"
+      ],
+      "score": 0.3092,
+      "mentions": 6,
+      "diversity": 4
+    }
+  ]
+}
