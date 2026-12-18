@@ -1,374 +1,381 @@
 {
-  "published_at": "2026-12-17T16:25:52.763042+00:00",
+  "published_at": "2026-12-18T16:10:41.570526+00:00",
   "story_count": 10,
   "stories": [
     {
       "rank": 1,
-      "headline": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
-      "summary": "Commerce Secretary Marco Rubio signals that federal prosecutors will soon indict Alice Huang, an Nvidia executive, in connection with the company's unauthorized sales of advanced chips to China. The case centers on Nvidia's efforts to circumvent export controls designed to limit Beijing's access to cutting-edge semiconductor technology.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
+      "headline": "Israeli strikes kill UN peacekeepers in Syria, tensions escalate",
+      "summary": "Four Nepali peacekeepers serving with the UN in Syria died in an Israeli military strike, prompting Nepal's government to demand accountability and announce diplomatic visits to both countries. Protests have erupted in Kathmandu as Nepali citizens express anger over the deaths and call for answers about the circumstances of the strike.",
+      "is_grouped": true,
+      "angle_count": 3,
+      "angles": [
         {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss"
+          "headline": "Nepalis demand Israel ‘answer for the attack’ after UN peacekeepers killed in Syria",
+          "summary": "Four Nepali peacekeepers serving with the UN in Syria died in an Israeli military strike, prompting Nepal's government to demand accountability and announce diplomatic visits to both countries. Protests have erupted in Kathmandu as Nepali citizens express anger over the deaths and call for answers about the circumstances of the strike."
         },
         {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/ukraine-zelenskyy-in-brussels-as-trump-takes-russia-s-side/live-80254829?maca=en-rss-en-all-1573-xml-mrss"
+          "headline": "Eisenkot is Israel's quick rebrand to avoid a deeper reckoning",
+          "summary": "Israel's newly appointed Prime Minister Gadi Eisenkot is rapidly reversing several Netanyahu-era policies in his first week in office, signaling a shift in direction on key governance issues. Critics question whether these early moves represent substantive change or a strategic rebranding designed to deflect calls for deeper institutional accountability."
         },
         {
-          "name": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html"
+          "headline": "Israel vows to protect media after attacks in right-wing protests",
+          "summary": "Israeli government officials pledge to safeguard journalists and news outlets following recent physical attacks by right-wing demonstrators against media personnel. The incidents reflect ongoing tensions between protest movements and press coverage of political developments in Israel."
         }
       ],
-      "source_count": 24,
-      "regions": [
-        "Africa",
-        "Asia-Pacific",
-        "Australia",
-        "Canada",
-        "Europe",
-        "Germany",
-        "Global",
-        "Hong Kong",
-        "India",
-        "Japan",
-        "Middle East",
-        "North Africa",
-        "Russia",
-        "South Africa",
-        "South America",
-        "Southeast Asia",
-        "Thailand",
-        "UK",
-        "US",
-        "Ukraine"
-      ],
-      "score": 0.7295,
-      "mentions": 76,
-      "diversity": 10
-    },
-    {
-      "rank": 2,
-      "headline": "LIVE: US House overwhelmingly votes to override Trump veto of Epstein bill",
-      "summary": "The House of Representatives votes with overwhelming bipartisan support to override President Trump's veto of legislation requiring the release of documents related to Jeffrey Epstein. The successful override allows the bill to become law, compelling the disclosure of records that have remained sealed in the criminal case.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss"
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/asia/south-asia/article/3378591/nepalis-demand-israel-answer-attack-after-un-peacekeepers-killed-syria"
         },
         {
-          "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/us-congress-overrides-trump-veto-of-epstein-bill/a-80257955?maca=en-rss-en-all-1573-xml-mrss"
-        }
-      ],
-      "source_count": 15,
-      "regions": [
-        "Australia",
-        "Canada",
-        "Europe",
-        "Germany",
-        "Global",
-        "Hong Kong",
-        "India",
-        "Middle East",
-        "Pakistan",
-        "Southeast Asia",
-        "UK",
-        "US",
-        "Ukraine",
-        "West Africa"
-      ],
-      "score": 0.6786,
-      "mentions": 24,
-      "diversity": 9
-    },
-    {
-      "rank": 3,
-      "headline": "Watch: Key measures in Burnham's 10-year plan",
-      "summary": "Prime Minister Andy Burnham has outlined a decade-long strategy addressing major policy areas, with specific measures aimed at reshaping governance across multiple sectors. The plan has drawn scrutiny from analysts and journalists questioning both its financial feasibility and whether it represents a coherent governing framework or a broader political vision.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/videos/cm4gnnk650xgo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/uk-pm-andy-burnham-vows-to-abolish-the-house-of-lords/a-80247438?maca=en-rss-en-all-1573-xml-mrss"
-        }
-      ],
-      "source_count": 15,
-      "regions": [
-        "Australia",
-        "Canada",
-        "Germany",
-        "Hong Kong",
-        "India",
-        "Middle East",
-        "North Africa",
-        "Pakistan",
-        "South Africa",
-        "Southeast Asia",
-        "UK",
-        "US",
-        "West Africa"
-      ],
-      "score": 0.6093,
-      "mentions": 24,
-      "diversity": 8
-    },
-    {
-      "rank": 4,
-      "headline": "Philippines' Sara Duterte has been impeached - what happens next?",
-      "summary": "The Philippine Senate has voted to convict Vice President Sara Duterte in an impeachment trial, removing her from office and barring her from holding future elected positions. The proceedings centered on charges related to unexplained wealth and her refusal to cooperate with the investigation, effectively ending her eligibility to run for president in 2028.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/videos/cr20vvnp85nzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/philippine-senate-ousts-vp-sara-duterte-from-office/a-80247305?maca=en-rss-en-all-1573-xml-mrss"
-        }
-      ],
-      "source_count": 12,
-      "regions": [
-        "Australia",
-        "Canada",
-        "Germany",
-        "Global",
-        "Hong Kong",
-        "India",
-        "Indonesia",
-        "Japan",
-        "Southeast Asia",
-        "Thailand",
-        "UK",
-        "US"
-      ],
-      "score": 0.5532,
-      "mentions": 14,
-      "diversity": 7
-    },
-    {
-      "rank": 5,
-      "headline": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-      "summary": "Israel's government has approved plans for approximately 3,000 new settler homes in the West Bank, drawing international criticism. The decision reflects continuity with previous policies despite a change in leadership, raising questions about whether the new administration will shift course on settlement expansion.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss"
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/nepal-foreign-minister-to-visit-syria-israel-after-four-peacekeepers-killed-in-strike/article71830257.ece"
         },
         {
           "name": "Middle East Eye",
-          "link": "https://www.middleeasteye.net/opinion/eisenkot-israel-cheerleading-western-arab-governments-palestinians-genocide"
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/nepal-condemns-israeli-killing-four-nationals-protests-erupt"
         }
       ],
-      "source_count": 5,
+      "source_count": 7,
       "regions": [
         "Canada",
+        "Global",
+        "Hong Kong",
+        "India",
         "Middle East",
         "Southeast Asia",
-        "UK"
+        "Thailand"
       ],
-      "score": 0.5312,
-      "mentions": 8,
-      "diversity": 4
+      "score": 0.4093,
+      "mentions": 12,
+      "diversity": 7
     },
     {
-      "rank": 6,
-      "headline": "$200 million of Nvidia chips found in stolen trucks in California",
-      "summary": "California law enforcement recovered approximately $200 million worth of Nvidia artificial intelligence chips during a freeway pursuit involving stolen trucks. The theft highlights the high-value target that advanced semiconductor inventory has become amid global demand for AI computing components.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
+      "rank": 2,
+      "headline": "Multiple parties chart conflicting visions for Gaza's future",
+      "summary": "Egypt has agreed to participate in training a new police force for Gaza through the Board of Peace, an initiative led by the Trump administration. The arrangement represents an effort to establish security infrastructure in Gaza as part of broader reconstruction plans following recent conflict.",
+      "is_grouped": true,
+      "angle_count": 3,
+      "angles": [
         {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/200-million-of-nvidia-chips-found-in-stolen-trucks-in-california/a-80246488?maca=en-rss-en-all-1573-xml-mrss"
+          "headline": "Trump-led 'Board of Peace' says Egypt to help train Gaza police",
+          "summary": "Egypt has agreed to participate in training a new police force for Gaza through the Board of Peace, an initiative led by the Trump administration. The arrangement represents an effort to establish security infrastructure in Gaza as part of broader reconstruction plans following recent conflict."
         },
         {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/two-indians-arrested-with-nvidia-chips-worth-over-200-million-in-stolen-trucks/article71824488.ece"
+          "headline": "Gaza: Displaced families struggle to keep their belongings dry",
+          "summary": "Displaced families in Gaza face deteriorating conditions as heavy rains flood makeshift shelters and damage the few possessions they retain. Aid organizations warn that waterlogged camps risk spreading disease while already-stretched relief efforts lack sufficient resources to address the crisis."
         },
         {
-          "name": "Nikkei Asia",
-          "link": "https://asia.nikkei.com/business/technology/artificial-intelligence/foxconn-says-nvidia-ai-chips-stolen-in-taiwan"
+          "headline": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
+          "summary": "Former Israeli military chief Gadi Eisenkot, recently appointed as prime minister, states that Israel will maintain a long-term military presence in Gaza rather than pursue a near-term withdrawal. The position signals Israel's intention to sustain operations in the territory beyond the immediate conflict phase."
         }
       ],
-      "source_count": 6,
+      "sources": [
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/trump-led-board-of-peace-says-egypt-to-help-train-gaza-police/article71832116.ece"
+        },
+        {
+          "name": "The Express Tribune",
+          "link": "https://tribune.com.pk/story/2646214/trumps-board-of-peace-signs-egypt-deal-to-train-new-gaza-police-force"
+        },
+        {
+          "name": "Middle East Eye",
+          "link": "https://www.middleeasteye.net/news/trumps-board-peace-egypt-sign-deal-train-gaza-police-force"
+        }
+      ],
+      "source_count": 8,
       "regions": [
-        "Canada",
+        "Africa",
         "Europe",
-        "Germany",
         "India",
-        "Japan",
+        "Middle East",
+        "North Africa",
+        "Pakistan",
         "Southeast Asia"
       ],
-      "score": 0.4429,
-      "mentions": 7,
-      "diversity": 5
+      "score": 0.3068,
+      "mentions": 13,
+      "diversity": 7
     },
     {
-      "rank": 7,
-      "headline": "Will the ‘mother of all deals’ solve all tensions between the EU and India?",
-      "summary": "India and the European Union have signed a long-delayed free trade agreement that both sides frame as a historic shift in their economic relationship. The pact, finalized during Prime Minister Modi's recent European visit, comes after similar trade deals with the United States and Canada, though significant trade tensions between the two blocs remain unresolved.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india?traffic_source=rss"
-        },
-        {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/national/pm-modi-departs-for-delhi-after-concluding-four-nation-tour/article71827809.ece"
-        },
-        {
-          "name": "Nikkei Asia",
-          "link": "https://asia.nikkei.com/economy/trade/modi-in-brussels-to-ink-eu-trade-pact-after-clinching-us-canada-deals"
-        }
-      ],
-      "source_count": 3,
-      "regions": [
-        "India",
-        "Japan",
-        "Middle East"
-      ],
-      "score": 0.411,
-      "mentions": 5,
-      "diversity": 3
-    },
-    {
-      "rank": 8,
-      "headline": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "summary": "The European Union has imposed a €1.9 billion fine on TikTok for designing features that encourage excessive use, marking one of the largest penalties the bloc has issued against a tech platform. The company must now modify its app to remove mechanisms that regulators say exploit user psychology to maximize engagement.",
+      "rank": 3,
+      "headline": "Why has the King got involved in Burnham's Lords plan?",
+      "summary": "Britain's Prime Minister Burnham has proposed replacing the House of Lords with a smaller, directly elected senate, a constitutional shift that requires royal involvement since the monarchy plays a formal role in Parliament. King Charles has engaged with the proposal through proper constitutional channels, and Burnham has clarified there is no conflict between the government and the Crown despite their differing perspectives on the plan.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/videos/cjlyddyg22rxo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss"
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords"
         },
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/eu-hits-tiktok-with-record-fine-over-addictive-design/a-80254730?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/uk-pm-burnham-says-half-size-senate-to-replace-house-of-lords/a-80261159?maca=en-rss-en-all-1573-xml-mrss"
         }
       ],
       "source_count": 10,
       "regions": [
-        "Europe",
+        "Australia",
+        "Canada",
         "Germany",
-        "Indonesia",
-        "Middle East",
-        "North Africa",
+        "Hong Kong",
+        "India",
+        "South Africa",
         "Southeast Asia",
-        "Thailand",
-        "UK"
+        "UK",
+        "US"
       ],
-      "score": 0.3373,
-      "mentions": 11,
-      "diversity": 3
+      "score": 0.7262,
+      "mentions": 10,
+      "diversity": 7
     },
     {
-      "rank": 9,
-      "headline": "ECB raises interest rates again amid Iran war energy inflation",
-      "summary": "The European Central Bank raises its benchmark interest rate by 0.25 percentage points to 2.75%, seeking to control inflation driven partly by energy price spikes from regional Middle Eastern tensions. Higher borrowing costs across the eurozone aim to cool demand and stabilize prices, though they also increase expenses for businesses and consumers taking loans.",
+      "rank": 4,
+      "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "summary": "Ukraine has struck the Kerch Bridge, a major infrastructure link connecting mainland Russia to the occupied Crimean peninsula, according to Russian claims. The bridge serves as a critical supply route for Russian military operations in the region and its damage would disrupt logistics supporting Russian forces there.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 12,
+      "regions": [
+        "Canada",
+        "Eastern Europe",
+        "Europe",
+        "Germany",
+        "India",
+        "Middle East",
+        "Russia",
+        "Southeast Asia",
+        "Thailand",
+        "UK",
+        "Ukraine"
+      ],
+      "score": 0.725,
+      "mentions": 25,
+      "diversity": 5
+    },
+    {
+      "rank": 5,
+      "headline": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "summary": "Congress has overridden President Trump's veto of legislation requiring the release of remaining documents related to Jeffrey Epstein, allowing the files to become law despite his opposition. Trump responded by stating he has nothing to hide, though his veto attempt and the near-unanimous congressional override underscore the political pressure surrounding the case's transparency.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/epstein-records-bill-becomes-law-as-united-us-congress-swiftly-overrides-trumps-veto/article71828616.ece"
+        },
+        {
+          "name": "Euronews",
+          "link": "https://www.euronews.com/2026/12/18/trump-says-he-has-nothing-to-hide-after-congress-overrides-epstein-files-veto"
+        }
+      ],
+      "source_count": 9,
+      "regions": [
+        "Africa",
+        "Australia",
+        "Canada",
+        "Europe",
+        "India",
+        "South Africa",
+        "Southeast Asia",
+        "UK",
+        "Ukraine"
+      ],
+      "score": 0.6395,
+      "mentions": 11,
+      "diversity": 6
+    },
+    {
+      "rank": 6,
+      "headline": "US Commerce chief Howard Lutnick denies criticism over Nvidia scandal",
+      "summary": "Commerce Secretary Howard Lutnick defended his department's handling of an Nvidia export licensing matter during a Senate hearing, rejecting allegations that he compromised national security concerns. His testimony addressed criticism over whether appropriate scrutiny was applied to the semiconductor company's requests to sell advanced chips abroad.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/us-commerce-chief-howard-lutnick-denies-criticism-over-nvidia-scandal/a-80260301?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
-          "name": "Financial Times",
-          "link": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1"
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/18/business/dealbook/lutnick-senate-testimony-blame.html"
         },
         {
-          "name": "Middle East Eye",
-          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/european-central-bank-raises-interest-rates-israeli-us-war-iran-fuels"
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/defiant-us-commerce-chief-denies-being-soft-on-national-security/article71829842.ece"
         }
       ],
-      "source_count": 3,
+      "source_count": 6,
       "regions": [
+        "Australia",
+        "Canada",
         "Germany",
-        "Middle East",
-        "UK"
+        "India",
+        "Southeast Asia",
+        "US"
       ],
-      "score": 0.3182,
-      "mentions": 3,
-      "diversity": 2
+      "score": 0.5807,
+      "mentions": 8,
+      "diversity": 5
     },
     {
-      "rank": 10,
-      "headline": "India condemns ‘accidental’ Israeli strike on UN post in Syria; three Nepalese personnel killed",
-      "summary": "An Israeli artillery strike hit a United Nations peacekeeping facility in southern Syria, killing at least four personnel including three Nepalese troops and wounding others. Israel described the strike as accidental, while India, Saudi Arabia, Qatar, and the UAE have issued condemnations of the attack.",
+      "rank": 7,
+      "headline": "Japan embarks on largest postwar military buildup",
+      "summary": "Japan is significantly expanding its military capabilities and defense budget, citing regional security threats including North Korea's weapons development and China's military growth. The shift marks a departure from Japan's postwar pacifism and includes plans for advanced submarines and closer defense partnerships with allies like India and the United States.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/japan-embarks-on-largest-postwar-military-buildup/a-80261392?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/china/diplomacy/article/3378651/wary-china-warns-japan-nuclear-weapons-after-tokyo-revises-defence-policy"
+        },
+        {
           "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/national/india-condemns-accidental-israeli-strike-on-un-post-in-syria-three-nepalese-personnel-killed/article71825420.ece"
+          "link": "https://www.thehindu.com/news/international/japan-overhauls-defence-strategy-citing-strong-sense-of-crisis/article71830892.ece"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Japan",
+        "South Africa",
+        "Thailand"
+      ],
+      "score": 0.5564,
+      "mentions": 9,
+      "diversity": 5
+    },
+    {
+      "rank": 8,
+      "headline": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
+      "summary": "A migrant boat capsizes off Lampedusa, Italy, leaving at least 15 people dead, including seven children. Rescue teams recovered bodies and pulled dozens of survivors from the water near the Mediterranean island, which remains a primary arrival point for migrants crossing from North Africa.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss"
         },
         {
-          "name": "The Express Tribune",
-          "link": "https://tribune.com.pk/story/2646037/saudi-arabia-qatar-uae-condemn-deadly-israeli-attack-on-undof-facility-in-southern-syria"
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/at-least-15-people-drown-after-boat-capsizes-off-italy-s-lampedusa/a-80262717?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
-          "name": "Euronews",
-          "link": "https://www.euronews.com/2026/12/17/death-toll-from-israels-accidental-strike-on-un-outpost-in-syria-rises-to-four-un-says"
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/14-migrants-drown-in-shipwreck-off-italys-lampedusa-32-rescued/article71830578.ece"
         }
       ],
       "source_count": 5,
       "regions": [
-        "Canada",
-        "Europe",
+        "Germany",
         "India",
-        "Pakistan",
-        "Southeast Asia"
+        "Middle East",
+        "Southeast Asia",
+        "Thailand"
       ],
-      "score": 0.3092,
-      "mentions": 6,
+      "score": 0.5143,
+      "mentions": 5,
       "diversity": 4
+    },
+    {
+      "rank": 9,
+      "headline": "What Sara Duterte's ouster means for Philippine politics",
+      "summary": "The Philippine Senate has convicted and removed Vice President Sara Duterte from office, barring her from seeking elected office in 2028. Her ouster intensifies uncertainty about the country's political direction and succession planning as the nation approaches its next electoral cycle.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The Express Tribune",
+          "link": "https://tribune.com.pk/story/2646187/ousted-philippine-vp-duterte-says-she-accepts-her-conviction-did-not-lobby-for-votes"
+        },
+        {
+          "name": "Nikkei Asia",
+          "link": "https://asia.nikkei.com/politics/sara-duterte-s-ouster-raises-questions-over-philippines-next-leader"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Asia-Pacific",
+        "Germany",
+        "Japan",
+        "Pakistan",
+        "Southeast Asia",
+        "Thailand"
+      ],
+      "score": 0.5086,
+      "mentions": 7,
+      "diversity": 4
+    },
+    {
+      "rank": 10,
+      "headline": "German states back commission to assess possible ban on far-right AfD",
+      "summary": "German state leaders have established a commission to examine whether the far-right Alternative for Germany (AfD) party meets legal grounds for a constitutional ban. The move reflects growing concern among mainstream parties about the AfD's influence while navigating the high legal bar required to dissolve a political party in Germany.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/germany-news-coalition-divided-over-approach-to-afd-ban/live-80260581?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The Straits Times",
+          "link": "https://www.straitstimes.com/world/europe/leaders-of-german-states-expected-to-endorse-review-that-could-seek-to-ban-afd"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Germany",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.4475,
+      "mentions": 4,
+      "diversity": 2
     }
   ]
 }
