@@ -1,0 +1,343 @@
+{
+  "published_at": "2026-12-19T15:29:06.472379+00:00",
+  "story_count": 10,
+  "stories": [
+    {
+      "rank": 1,
+      "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "summary": "Romania reports that Russian forces have targeted three cargo vessels operating in its territorial waters, marking an escalation of attacks beyond Ukraine's borders. The incidents occur as Russia continues widespread strikes across Ukrainian cities and infrastructure, extending the conflict's reach into NATO-affiliated shipping lanes in the Black Sea region.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/russia-central-asia/article/3378709/russia-drones-turn-ukraine-city-killing-zone-last-few-citizens"
+        }
+      ],
+      "source_count": 8,
+      "regions": [
+        "Canada",
+        "Hong Kong",
+        "Middle East",
+        "Pakistan",
+        "Russia",
+        "Southeast Asia",
+        "UK",
+        "Ukraine"
+      ],
+      "score": 0.875,
+      "mentions": 26,
+      "diversity": 6
+    },
+    {
+      "rank": 2,
+      "headline": "Trump threatens to pull US troops from South Korea over trade deficit",
+      "summary": "Trump has linked the continued presence of roughly 28,000 US troops in South Korea to resolving what he characterizes as an unfavorable trade balance with Seoul. He has also indicated plans to meet with North Korea's leader Kim Jong Un in the coming year, signaling a potential shift in diplomatic engagement on the peninsula.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit"
+        }
+      ],
+      "source_count": 10,
+      "regions": [
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Japan",
+        "Middle East",
+        "Southeast Asia",
+        "Thailand",
+        "Ukraine"
+      ],
+      "score": 0.7197,
+      "mentions": 14,
+      "diversity": 5
+    },
+    {
+      "rank": 3,
+      "headline": "France deploys police nationwide ahead of cost-of-living protests",
+      "summary": "French authorities deploy 70,000 police officers across the country in preparation for anticipated cost-of-living protests expected before Christmas. The nationwide mobilization aims to prevent escalation similar to riots that occurred in October, with heightened security measures also protecting commercial areas during the holiday shopping season.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/france-braces-for-fresh-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/europe/article/3378688/france-deploys-70000-police-prevent-repeat-october-riots"
+        }
+      ],
+      "source_count": 7,
+      "regions": [
+        "Canada",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "North Africa",
+        "Southeast Asia"
+      ],
+      "score": 0.6947,
+      "mentions": 8,
+      "diversity": 6
+    },
+    {
+      "rank": 4,
+      "headline": "Proposed $7bn US weapons deal for Israel: What we know",
+      "summary": "The United States has approved a $6-7 billion arms sale to Israel, supplying air defense systems and related military equipment. The administration used an expedited process that bypasses the standard Congressional review period, reflecting the ongoing security situation in the region.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3378699/united-states-approves-us6-billion-arms-sales-israel"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/us-approves-6-billion-in-arms-sales-to-israel/article71834187.ece"
+        }
+      ],
+      "source_count": 9,
+      "regions": [
+        "Europe",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "Pakistan",
+        "Southeast Asia",
+        "Thailand"
+      ],
+      "score": 0.6663,
+      "mentions": 14,
+      "diversity": 5
+    },
+    {
+      "rank": 5,
+      "headline": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+      "summary": "A US soldier has been convicted of wire fraud for placing bets on prediction markets regarding Nicolas Maduro's political fate, while facing acquittal on some related charges. The case raises questions about how military personnel handle classified information and financial trading on public platforms tied to geopolitical events.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Canada",
+        "Germany",
+        "Hong Kong",
+        "Middle East",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.6623,
+      "mentions": 6,
+      "diversity": 5
+    },
+    {
+      "rank": 6,
+      "headline": "Trump administration moves to deport 4,400 Somali refugees",
+      "summary": "The Trump administration is moving to deport approximately 4,400 Somali refugees who lack permanent resident status, citing security concerns. The action targets individuals in a temporary protected status category and represents an expansion of the administration's deportation efforts.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html"
+        },
+        {
+          "name": "Middle East Eye",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/somali-refugees-without-permanent-resident-status-face-deportation"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Africa",
+        "Germany",
+        "Middle East",
+        "Southeast Asia",
+        "US"
+      ],
+      "score": 0.5528,
+      "mentions": 5,
+      "diversity": 5
+    },
+    {
+      "rank": 7,
+      "headline": "NYC subway killing: Jacky Liang's family demands tougher juvenile laws",
+      "summary": "Jacky Liang, a Chinese immigrant chef, was killed in a New York City subway station in an attack that has drawn attention to violence in the transit system. His family is now calling for legislative changes to juvenile criminal laws, using his death to push for policy reform.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/mourners-say-goodbye-to-chinese-chef-killed-in-new-york-subway-station/article71834423.ece"
+        }
+      ],
+      "source_count": 4,
+      "regions": [
+        "Germany",
+        "Hong Kong",
+        "India",
+        "US"
+      ],
+      "score": 0.4828,
+      "mentions": 5,
+      "diversity": 4
+    },
+    {
+      "rank": 8,
+      "headline": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
+      "summary": "The UN peacekeeping mission in Lebanon, established in 1978 and now the deadliest in UN history, faces a planned drawdown after nearly five decades of operations in a volatile border region. The UN has approved conditions for reducing the force's presence while maintaining operations through the end of 2027, though different parties dispute the legitimacy of arrangements regarding Israeli-occupied territory in southern Lebanon.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/united-nations-to-vote-on-drawdown-of-nearly-50-year-peacekeeping-force-in-lebanon/article71830143.ece"
+        },
+        {
+          "name": "Middle East Eye",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-says-un-resolution-disregards-israels-occupation-south-lebanon"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Canada",
+        "India",
+        "Middle East",
+        "Thailand"
+      ],
+      "score": 0.4528,
+      "mentions": 5,
+      "diversity": 4
+    },
+    {
+      "rank": 9,
+      "headline": "At least 15 people drown after boat capsizes off Italy's Lampedusa",
+      "summary": "A migrant boat capsizes off Lampedusa, resulting in at least 19 deaths, with the majority being women and children. The incident occurs in waters near the Italian island where Mediterranean migration routes frequently encounter dangerous conditions.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/at-least-15-people-drown-after-boat-capsizes-off-italy-s-lampedusa/a-80262717?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/europe/article/3378721/italy-death-toll-migrant-shipwreck-rises-17-all-women-and-children"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/death-toll-in-migrant-shipwreck-off-italy-rises-to-19-including-nine-children/article71835559.ece"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Southeast Asia"
+      ],
+      "score": 0.4528,
+      "mentions": 5,
+      "diversity": 4
+    },
+    {
+      "rank": 10,
+      "headline": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
+      "summary": "Nepal and Syria are demanding accountability after Israeli military strikes killed peacekeepers serving under a UN mandate in the region. The deaths have prompted calls from both nations for investigations and justice, with families of the fallen soldiers joining officials in pressing for answers about the incident.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss"
+        },
+        {
+          "name": "Middle East Eye",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/nepals-foreign-minister-calls-full-accountability-peacekeepers-killing"
+        },
+        {
+          "name": "Africanews",
+          "link": "http://www.africanews.com/2026/12/18/deaths-of-un-peacekeepers-prompt-calls-for-greater-accountability/"
+        }
+      ],
+      "source_count": 4,
+      "regions": [
+        "Africa",
+        "Middle East",
+        "Southeast Asia"
+      ],
+      "score": 0.4123,
+      "mentions": 6,
+      "diversity": 3
+    }
+  ]
+}
