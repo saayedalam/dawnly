@@ -1,360 +1,379 @@
 {
-  "published_at": "2026-12-22T17:31:18.645463+00:00",
+  "published_at": "2026-12-23T17:11:14.837322+00:00",
   "story_count": 10,
   "stories": [
     {
       "rank": 1,
-      "headline": "Six members of Maradona's medical team guilty of contributing to his death",
-      "summary": "An Argentine court has convicted six members of Diego Maradona's medical team of criminal responsibility in the football legend's 2020 death, with sentences ranging up to 10 years in prison. The verdict holds his physicians accountable for negligent care during his recovery from brain surgery, finding they failed to provide adequate monitoring and medical attention in his final weeks.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
+      "headline": "China navigates pressures on trade, technology, geopolitics",
+      "summary": "The U.S. has implemented new export controls on advanced semiconductors destined for China, but enforcement remains difficult due to transshipment through third countries and the global nature of chip supply chains. The restrictions risk escalating trade tensions with Beijing and may prompt retaliatory measures as both nations compete for dominance in artificial intelligence technology.",
+      "is_grouped": true,
+      "angle_count": 4,
+      "angles": [
+        {
+          "headline": "Why new US chip controls will be all but impossible to enforce",
+          "summary": "The U.S. has implemented new export controls on advanced semiconductors destined for China, but enforcement remains difficult due to transshipment through third countries and the global nature of chip supply chains. The restrictions risk escalating trade tensions with Beijing and may prompt retaliatory measures as both nations compete for dominance in artificial intelligence technology."
+        },
+        {
+          "headline": "China says foreign forces ‘exploiting’ hospitalised Jimmy Lai",
+          "summary": "Jimmy Lai, the Hong Kong media mogul detained under a national security law, has been hospitalized, prompting international attention to his case and calls from the US for his humanitarian release. China characterizes foreign concern over his condition as an attempt to exploit the situation for political purposes."
+        },
+        {
+          "headline": "China imposes hefty fines on Japanese firms for illegal critical mineral exports",
+          "summary": "China has fined Japanese companies for violating export regulations on critical minerals, escalating trade tensions over access to materials essential for semiconductors and green technology. The enforcement action reflects Beijing's broader strategy of using rare earth export restrictions as leverage in disputes with Japan, the United States, and other trading partners over technology restrictions and supply chain policies."
+        }
+      ],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/maradona-death-trial-doctor-sentenced-to-10-years-prison/a-80280952?maca=en-rss-en-all-1573-xml-mrss"
-        }
-      ],
-      "source_count": 9,
-      "regions": [
-        "Australia",
-        "Canada",
-        "Germany",
-        "Hong Kong",
-        "India",
-        "Middle East",
-        "South America",
-        "Southeast Asia",
-        "UK"
-      ],
-      "score": 0.7669,
-      "mentions": 11,
-      "diversity": 8
-    },
-    {
-      "rank": 2,
-      "headline": "UN Security Council backs interim secretary-general",
-      "summary": "The UN Security Council has appointed Catherine Pollard as the organization's first interim secretary-general in 65 years, following a succession process that stalled over disagreements among permanent members. Pollard, a Grenadian diplomat and current UN Controller, will serve in a caretaker capacity while member states continue negotiations to select a permanent successor to António Guterres.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/un-appoints-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-xml-mrss"
-        },
-        {
-          "name": "Financial Times",
-          "link": "https://www.ft.com/content/fb80eca0-df0d-4c52-9c37-a49ae3ea37ab?syn-25a6b1a6=1"
-        }
-      ],
-      "source_count": 11,
-      "regions": [
-        "Africa",
-        "Canada",
-        "Europe",
-        "Germany",
-        "Hong Kong",
-        "India",
-        "South America",
-        "Southeast Asia",
-        "Thailand",
-        "UK",
-        "US"
-      ],
-      "score": 0.763,
-      "mentions": 15,
-      "diversity": 7
-    },
-    {
-      "rank": 3,
-      "headline": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
-      "summary": "The U.S. Congress has approved restrictions on exporting advanced AI chips, particularly to China, as part of efforts to maintain technological advantage in artificial intelligence development. China signals it will take retaliatory measures if the restrictions take effect, while the policy has also drawn concerns from European and Japanese allies who depend on access to these components.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-xml-mrss"
-        },
-        {
-          "name": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html"
-        }
-      ],
-      "source_count": 11,
-      "regions": [
-        "Australia",
-        "Canada",
-        "Europe",
-        "Germany",
-        "Hong Kong",
-        "India",
-        "Indonesia",
-        "Japan",
-        "UK",
-        "US"
-      ],
-      "score": 0.7158,
-      "mentions": 20,
-      "diversity": 6
-    },
-    {
-      "rank": 4,
-      "headline": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
-      "summary": "A drone strike in Iraq has killed at least four people, including three Iranians and one Iraqi, with initial reports suggesting a commander from the Iran-backed militia Kataib Hezbollah was among the casualties. Iran's government has pledged retaliation for what it characterizes as targeted assassinations, potentially escalating tensions in a region already marked by proxy conflicts between Iranian and other regional powers.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/middle-east/article/3378980/deadly-drone-strike-iraq-sparks-calls-revenge-iran"
+          "link": "https://www.scmp.com/economy/china-economy/article/3379143/new-cold-war-ai-how-us-chip-bill-could-threaten-trade-truce-prompt-chinese-response"
+        },
+        {
+          "name": "Nikkei Asia",
+          "link": "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill"
         }
       ],
-      "source_count": 10,
+      "source_count": 14,
       "regions": [
-        "Africa",
+        "Australia",
+        "Canada",
         "Europe",
-        "Germany",
+        "Global",
         "Hong Kong",
         "India",
-        "Indonesia",
-        "Middle East",
+        "Japan",
+        "New Zealand",
+        "Pakistan",
+        "South Africa",
         "Southeast Asia",
-        "Thailand"
+        "Thailand",
+        "UK"
       ],
-      "score": 0.7134,
-      "mentions": 17,
-      "diversity": 6
+      "score": 0.4454,
+      "mentions": 22,
+      "diversity": 13
     },
     {
-      "rank": 5,
-      "headline": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "summary": "Gadi Eisenkot, Israel's newly appointed prime minister, prepares to meet with U.S. President Trump in his first such meeting, with discussions expected to focus on Iran policy and regional security concerns. The meeting takes place as Israel intensifies military operations in Gaza and faces the challenge of building consensus on both its adversaries and international partnerships.",
+      "rank": 2,
+      "headline": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
+      "summary": "Former Israeli national security adviser Gadi Eisenkot's recent meeting with Trump has led the U.S. president to consider a potential Israeli military withdrawal from Syria as part of broader discussions about regional strategy. Trump indicated there is no immediate plan for new military action against Iran, suggesting a shift toward diplomatic negotiation rather than escalation in Middle East tensions.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table?traffic_source=rss"
         },
         {
-          "name": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html"
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/no-immediate-plan-for-iran-strikes-trump-says-after-eisenkot-talks/a-80282555?maca=en-rss-en-all-1573-xml-mrss"
         }
       ],
-      "source_count": 12,
+      "source_count": 17,
       "regions": [
+        "Australia",
         "Canada",
         "Europe",
+        "Germany",
+        "Global",
+        "Hong Kong",
         "India",
+        "Indonesia",
         "Middle East",
         "North Africa",
         "Pakistan",
         "Southeast Asia",
         "Thailand",
-        "UK",
-        "US"
-      ],
-      "score": 0.6464,
-      "mentions": 18,
-      "diversity": 5
-    },
-    {
-      "rank": 6,
-      "headline": "Zelensky claims first successful strike on Russia using Ukrainian-made missile",
-      "summary": "Ukraine's President Zelensky announces that the country has successfully struck a Russian target using the domestically developed FP-7 ballistic missile. The strike marks a significant step in Ukraine's effort to develop independent long-range weapons capability amid its ongoing conflict with Russia.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile"
-        },
-        {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article71846424.ece"
-        },
-        {
-          "name": "The Globe and Mail",
-          "link": "https://www.theglobeandmail.com/world/article-zelensky-first-successful-strike-russia-using-ukrainian-made-ballistic/"
-        }
-      ],
-      "source_count": 6,
-      "regions": [
-        "Canada",
-        "Hong Kong",
-        "India",
-        "Southeast Asia",
+        "US",
         "Ukraine"
       ],
-      "score": 0.4967,
-      "mentions": 8,
-      "diversity": 5
+      "score": 0.8205,
+      "mentions": 24,
+      "diversity": 8
     },
     {
-      "rank": 7,
-      "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "summary": "Both Russian and Ukrainian forces are intensifying strikes against bridge infrastructure as the conflict approaches a potential Christmas ceasefire, with Russia targeting crossings in eastern Ukraine while Ukraine damages supply routes including the Crimea bridge. The destruction of these transport links reflects each side's effort to degrade the other's logistics and military mobility before any pause in fighting.",
+      "rank": 3,
+      "headline": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "summary": "Russian military strikes have killed at least 14 people in Ukraine, with attacks damaging residential areas and a school in Kyiv as a planned Christmas ceasefire approaches. Ukrainian civilians are sheltering in metro stations ahead of the temporary truce, which some observers hope could potentially extend into a longer-term pause in fighting.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Sydney Morning Herald",
-          "link": "https://www.smh.com.au/world/africa/ukraine-playing-with-fire-with-backing-for-rebels-fighting-russians-a-world-away-20261222-p61o3n.html?ref=rss&utm_medium=rss&utm_source=rss_world"
-        },
-        {
-          "name": "The Straits Times",
-          "link": "https://www.straitstimes.com/world/europe/russia-hits-bridge-in-ukraines-zaporizhzhia-cargo-ships-defence-ministry-says"
-        }
-      ],
-      "source_count": 6,
-      "regions": [
-        "Australia",
-        "Global",
-        "Russia",
-        "Southeast Asia",
-        "UK",
-        "Ukraine"
-      ],
-      "score": 0.4594,
-      "mentions": 11,
-      "diversity": 4
-    },
-    {
-      "rank": 8,
-      "headline": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "summary": "A series of explosions at a Serbian explosives factory has killed 20 people, marking one of the country's deadliest industrial incidents in recent years. Russia has denied any involvement in the blasts, though the incident occurs amid heightened tensions in the region.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss"
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss"
         },
         {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/death-toll-from-serbias-explosives-factory-blasts-climbs-to-20/article71846521.ece"
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 14,
+      "regions": [
+        "Canada",
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "Pakistan",
+        "Russia",
+        "Southeast Asia",
+        "Thailand",
+        "UK",
+        "US",
+        "Ukraine"
+      ],
+      "score": 0.7859,
+      "mentions": 32,
+      "diversity": 6
+    },
+    {
+      "rank": 4,
+      "headline": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "summary": "Hezbollah supporters are blocking roads around Beirut airport and setting fires as part of escalating protests against potential disarmament measures. The disruptions are constraining traffic and airport access across the capital, prompting the Lebanese government to publicly criticize the demonstrations.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/lebanon-hezbollah-supporters-block-roads-light-fires/a-80283740?maca=en-rss-en-all-1573-xml-mrss"
         }
       ],
       "source_count": 7,
       "regions": [
-        "India",
+        "Canada",
+        "Europe",
+        "Germany",
         "Middle East",
-        "North Africa",
-        "Russia",
         "Southeast Asia",
         "Thailand",
         "UK"
       ],
-      "score": 0.4221,
-      "mentions": 7,
+      "score": 0.6124,
+      "mentions": 9,
       "diversity": 4
     },
     {
-      "rank": 9,
-      "headline": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-      "summary": "Luis Rubiales, the former head of Spain's soccer federation, remains convicted after the country's highest court rejected his appeal of a ruling stemming from his unsolicited kiss of player Jenni Hermoso at the 2022 World Cup final. The decision confirms the legal consequences for conduct that sparked international debate about consent and power dynamics in sports.",
+      "rank": 5,
+      "headline": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "summary": "Clint Eastwood, the actor and director who shaped American cinema across seven decades, dies at 96 after a career spanning Sergio Leone westerns, groundbreaking films like \"Unforgiven\" and \"Million Dollar Baby,\" and four Academy Awards. His influence extends across multiple generations of filmmakers and audiences, cementing his role as one of Hollywood's most consequential figures in both performance and direction.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss"
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
-          "name": "Channel NewsAsia",
-          "link": "https://www.channelnewsasia.com/sport/spains-supreme-court-upholds-conviction-ex-soccer-chief-rubiales-over-hermoso-kiss-6732186"
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
         }
       ],
-      "source_count": 3,
+      "source_count": 10,
       "regions": [
-        "Middle East",
+        "Africa",
+        "Canada",
+        "Germany",
+        "India",
+        "Indonesia",
+        "South Africa",
         "Southeast Asia",
-        "UK"
+        "UK",
+        "US"
       ],
-      "score": 0.4,
-      "mentions": 3,
-      "diversity": 3
+      "score": 0.601,
+      "mentions": 15,
+      "diversity": 5
     },
     {
-      "rank": 10,
-      "headline": "Sixth man jailed for sexual abuse of Joanne Young",
-      "summary": "A sixth man receives a prison sentence for his involvement in the sexual abuse of Joanne Young, a British woman whose case drew national attention. The conviction reflects ongoing prosecutions in a case involving the deliberate drugging and assault of a woman by multiple perpetrators.",
+      "rank": 6,
+      "headline": "Maradona fans relive Argentina icon’s death as doctors sentenced to prison",
+      "summary": "An Argentine court has sentenced multiple healthcare workers to prison for criminal responsibility in Diego Maradona's death in November 2020, finding they failed to provide adequate care during his recovery from brain surgery. The conviction marks a legal closure for Maradona's family and supporters, who have grieved the loss of the football legend over the past years.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss"
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/sports/2026/12/23/maradona-fans-relieve-argentina-icons-death-as-doctors-sentenced-to-prison?traffic_source=rss"
         },
         {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/europe/article/3379029/uk-jails-sixth-man-pelicot-rape-case"
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/maradona-doctors-convicted-of-criminal-responsibility-for-his-death/article71846502.ece"
+        },
+        {
+          "name": "Euronews",
+          "link": "https://www.euronews.com/2026/12/23/he-can-now-rest-in-peace-maradonas-daughters-and-fans-react-to-verdict"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Africa",
+        "Australia",
+        "Europe",
+        "India",
+        "Middle East",
+        "South America"
+      ],
+      "score": 0.5688,
+      "mentions": 6,
+      "diversity": 6
+    },
+    {
+      "rank": 7,
+      "headline": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+      "summary": "Kenya's health ministry has declared the country free of Ebola after completing 42 consecutive days without detecting a new case, meeting the international threshold for outbreak containment. The outbreak, which began in June 2024, resulted in 39 confirmed cases and 15 deaths before containment measures brought transmission to a halt.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/kenya-officially-ebola-free-health-ministry/article71850029.ece"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Germany",
+        "India",
+        "Middle East",
+        "Southeast Asia",
+        "West Africa"
+      ],
+      "score": 0.5025,
+      "mentions": 5,
+      "diversity": 5
+    },
+    {
+      "rank": 8,
+      "headline": "Why sale of US Red Cross building to Trump foundation prompted backlash",
+      "summary": "The Trump Foundation has agreed to purchase the American Red Cross headquarters building in Washington, D.C., which sits adjacent to the White House and could allow for expansion of the executive complex. Critics have raised concerns about the transaction's timing, pricing, and potential conflicts of interest, particularly regarding the foundation's involvement in a real estate deal with a charitable organization.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss"
+        },
+        {
+          "name": "Euronews",
+          "link": "https://www.euronews.com/2026/12/22/trump-eyes-historic-red-cross-headquarters-for-white-house-expansion"
         },
         {
           "name": "Sydney Morning Herald",
-          "link": "https://www.smh.com.au/world/europe/man-jailed-for-life-for-drugging-raping-wife-in-case-that-shocked-britain-20261222-p61o3a.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+          "link": "https://www.smh.com.au/world/north-america/trump-touts-deal-to-sell-red-cross-hq-to-his-own-foundation-and-extend-white-house-complex-20261223-p61od8.html?ref=rss&utm_medium=rss&utm_source=rss_world"
         }
       ],
       "source_count": 4,
       "regions": [
         "Australia",
-        "Hong Kong",
-        "Southeast Asia",
-        "UK"
+        "Canada",
+        "Europe",
+        "Middle East"
       ],
-      "score": 0.3879,
+      "score": 0.4355,
       "mentions": 4,
       "diversity": 4
+    },
+    {
+      "rank": 9,
+      "headline": "SpaceX achieves historic milestone in bid for fully reusable rockets",
+      "summary": "SpaceX successfully recovered both the booster and upper stage of its Starship rocket after an orbital flight, a significant step toward reusable spaceflight that reduces launch costs. The achievement demonstrates progress on the company's goal of rapid rocket reusability, which is central to its plans for lunar missions and Mars exploration.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "Euronews",
+          "link": "https://www.euronews.com/video/2026/12/23/spacex-recovers-both-stages-of-starship-rocket-for-the-first-time"
+        },
+        {
+          "name": "Sydney Morning Herald",
+          "link": "https://www.smh.com.au/world/spacex-rockets-historic-first-landing-20261223-p61oeq.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Australia",
+        "Europe",
+        "Germany",
+        "Global",
+        "Ukraine"
+      ],
+      "score": 0.3883,
+      "mentions": 7,
+      "diversity": 3
+    },
+    {
+      "rank": 10,
+      "headline": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
+      "summary": "Four Nepali UN peacekeepers who died in an Israeli artillery strike in Syria return home for funeral rites and national mourning. The incident highlights the dangers faced by peacekeeping forces operating in conflict zones where military operations continue despite their neutral mandate.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss"
+        },
+        {
+          "name": "Euronews",
+          "link": "https://www.euronews.com/2026/12/23/bodies-of-four-un-peacekeepers-killed-by-israeli-artillery-in-syria-arrive-in-nepal"
+        },
+        {
+          "name": "Bangkok Post",
+          "link": "https://www.bangkokpost.com/world/3377831/bodies-of-nepali-un-peacekeepers-killed-in-israel-return-home"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Europe",
+        "Middle East",
+        "Thailand"
+      ],
+      "score": 0.3696,
+      "mentions": 3,
+      "diversity": 3
     }
   ]
 }
