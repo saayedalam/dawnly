@@ -1,377 +1,369 @@
 {
-  "published_at": "2026-12-23T17:11:14.837322+00:00",
+  "published_at": "2026-12-24T17:10:33.614336+00:00",
   "story_count": 10,
   "stories": [
     {
       "rank": 1,
-      "headline": "China navigates pressures on trade, technology, geopolitics",
-      "summary": "The U.S. has implemented new export controls on advanced semiconductors destined for China, but enforcement remains difficult due to transshipment through third countries and the global nature of chip supply chains. The restrictions risk escalating trade tensions with Beijing and may prompt retaliatory measures as both nations compete for dominance in artificial intelligence technology.",
+      "headline": "Trade tensions ease as China, US extend truce agreement",
+      "summary": "The United States and China have agreed to extend their trade truce for six months, maintaining the current pause on new tariffs through July. The extension comes after difficult negotiations in Miami and allows both countries additional time to address trade disputes, though tensions remain over technology exports including artificial intelligence chips.",
       "is_grouped": true,
-      "angle_count": 4,
+      "angle_count": 3,
       "angles": [
         {
-          "headline": "Why new US chip controls will be all but impossible to enforce",
-          "summary": "The U.S. has implemented new export controls on advanced semiconductors destined for China, but enforcement remains difficult due to transshipment through third countries and the global nature of chip supply chains. The restrictions risk escalating trade tensions with Beijing and may prompt retaliatory measures as both nations compete for dominance in artificial intelligence technology."
+          "headline": "U.S. and China agree to extend their trade truce for 6 months",
+          "summary": "The United States and China have agreed to extend their trade truce for six months, maintaining the current pause on new tariffs through July. The extension comes after difficult negotiations in Miami and allows both countries additional time to address trade disputes, though tensions remain over technology exports including artificial intelligence chips."
         },
         {
-          "headline": "China says foreign forces ‘exploiting’ hospitalised Jimmy Lai",
-          "summary": "Jimmy Lai, the Hong Kong media mogul detained under a national security law, has been hospitalized, prompting international attention to his case and calls from the US for his humanitarian release. China characterizes foreign concern over his condition as an attempt to exploit the situation for political purposes."
+          "headline": "Secondary explosions risk after at least 2 killed in chemical plant blast in Shanxi, China",
+          "summary": "A chemical plant explosion in Shanxi Province kills at least two people and leaves five others missing, with authorities warning of potential secondary blasts as rescue efforts continue. The incident poses ongoing risks to surrounding areas as emergency responders work to stabilize the facility and locate those unaccounted for."
         },
         {
-          "headline": "China imposes hefty fines on Japanese firms for illegal critical mineral exports",
-          "summary": "China has fined Japanese companies for violating export regulations on critical minerals, escalating trade tensions over access to materials essential for semiconductors and green technology. The enforcement action reflects Beijing's broader strategy of using rare earth export restrictions as leverage in disputes with Japan, the United States, and other trading partners over technology restrictions and supply chain policies."
+          "headline": "China protests to Japan after knifeman gets suspended jail term for embassy break-in",
+          "summary": "A Japanese man who broke into China's embassy in Tokyo with a knife received a suspended jail sentence, prompting China to file an official protest with Japan's government. The case reflects ongoing tensions between the countries, with the incident treated differently by each side—as a security breach in Japan and as a nationalist act in China."
         }
       ],
       "sources": [
         {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
           "name": "South China Morning Post",
-          "link": "https://www.scmp.com/economy/china-economy/article/3379143/new-cold-war-ai-how-us-chip-bill-could-threaten-trade-truce-prompt-chinese-response"
-        },
-        {
-          "name": "Nikkei Asia",
-          "link": "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill"
+          "link": "https://www.scmp.com/news/china/diplomacy/article/3379280/very-difficult-miami-talks-and-us-china-trade-truce-nearly-unravelled"
         }
       ],
-      "source_count": 14,
+      "source_count": 12,
       "regions": [
-        "Australia",
-        "Canada",
+        "Africa",
         "Europe",
-        "Global",
+        "Germany",
         "Hong Kong",
         "India",
         "Japan",
-        "New Zealand",
-        "Pakistan",
         "South Africa",
         "Southeast Asia",
         "Thailand",
-        "UK"
+        "US"
       ],
-      "score": 0.4454,
-      "mentions": 22,
-      "diversity": 13
+      "score": 0.6542,
+      "mentions": 19,
+      "diversity": 10
     },
     {
       "rank": 2,
-      "headline": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
-      "summary": "Former Israeli national security adviser Gadi Eisenkot's recent meeting with Trump has led the U.S. president to consider a potential Israeli military withdrawal from Syria as part of broader discussions about regional strategy. Trump indicated there is no immediate plan for new military action against Iran, suggesting a shift toward diplomatic negotiation rather than escalation in Middle East tensions.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table?traffic_source=rss"
-        },
-        {
-          "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/no-immediate-plan-for-iran-strikes-trump-says-after-eisenkot-talks/a-80282555?maca=en-rss-en-all-1573-xml-mrss"
-        }
-      ],
-      "source_count": 17,
-      "regions": [
-        "Australia",
-        "Canada",
-        "Europe",
-        "Germany",
-        "Global",
-        "Hong Kong",
-        "India",
-        "Indonesia",
-        "Middle East",
-        "North Africa",
-        "Pakistan",
-        "Southeast Asia",
-        "Thailand",
-        "US",
-        "Ukraine"
-      ],
-      "score": 0.8205,
-      "mentions": 24,
-      "diversity": 8
-    },
-    {
-      "rank": 3,
-      "headline": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "summary": "Russian military strikes have killed at least 14 people in Ukraine, with attacks damaging residential areas and a school in Kyiv as a planned Christmas ceasefire approaches. Ukrainian civilians are sheltering in metro stations ahead of the temporary truce, which some observers hope could potentially extend into a longer-term pause in fighting.",
+      "headline": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "summary": "Ukrainian officials and their European partners are proposing to extend a 48-hour ceasefire agreement beyond its current timeframe into January. The proposal comes as both sides have already leveled accusations of violations during the existing truce period.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss"
         },
         {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-xml-mrss"
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
         }
       ],
-      "source_count": 14,
+      "source_count": 15,
       "regions": [
+        "Africa",
+        "Australia",
         "Canada",
         "Europe",
         "Germany",
-        "Hong Kong",
         "India",
+        "Indonesia",
         "Middle East",
         "Pakistan",
         "Russia",
         "Southeast Asia",
-        "Thailand",
         "UK",
         "US",
         "Ukraine"
       ],
-      "score": 0.7859,
-      "mentions": 32,
+      "score": 0.9045,
+      "mentions": 40,
+      "diversity": 7
+    },
+    {
+      "rank": 3,
+      "headline": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "summary": "A suicide bombing at a funeral in northwestern Pakistan kills at least 19 people and wounds many others, with casualty figures varying across reports. The attack strikes mourners gathered for a funeral service, adding to the region's ongoing struggle with militant violence.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 9,
+      "regions": [
+        "Australia",
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Thailand",
+        "UK",
+        "US"
+      ],
+      "score": 0.7384,
+      "mentions": 9,
       "diversity": 6
     },
     {
       "rank": 4,
-      "headline": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "summary": "Hezbollah supporters are blocking roads around Beirut airport and setting fires as part of escalating protests against potential disarmament measures. The disruptions are constraining traffic and airport access across the capital, prompting the Lebanese government to publicly criticize the demonstrations.",
+      "headline": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "summary": "SpaceX implemented speed restrictions on its Starlink satellite internet service in Ukraine, citing concerns that the technology was being used to coordinate drone attacks against Russian forces. The company's decision highlights the tension between providing humanitarian connectivity and preventing military applications of commercial infrastructure during active conflict.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss"
         },
         {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/lebanon-hezbollah-supporters-block-roads-light-fires/a-80283740?maca=en-rss-en-all-1573-xml-mrss"
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1"
         }
       ],
       "source_count": 7,
       "regions": [
+        "Australia",
         "Canada",
-        "Europe",
-        "Germany",
+        "India",
         "Middle East",
         "Southeast Asia",
-        "Thailand",
         "UK"
       ],
-      "score": 0.6124,
-      "mentions": 9,
-      "diversity": 4
+      "score": 0.6818,
+      "mentions": 7,
+      "diversity": 6
     },
     {
       "rank": 5,
-      "headline": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "summary": "Clint Eastwood, the actor and director who shaped American cinema across seven decades, dies at 96 after a career spanning Sergio Leone westerns, groundbreaking films like \"Unforgiven\" and \"Million Dollar Baby,\" and four Academy Awards. His influence extends across multiple generations of filmmakers and audiences, cementing his role as one of Hollywood's most consequential figures in both performance and direction.",
+      "headline": "Catherine Pollard sworn in as UN's first female interim leader",
+      "summary": "Catherine Pollard assumes the role of interim UN secretary-general, becoming the first woman to lead the organization in this capacity following a deadlock among Security Council members over a permanent successor. Her appointment occurs as the UN navigates leadership transitions and addresses criticism about the council's inability to reach consensus on the next permanent chief.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
-          "name": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/article/3379186/catherine-pollard-sworn-interim-un-chief-amid-deadlock"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/national/india-voices-support-for-catherine-pollard-criticises-unscs-inability-to-name-guterres-successor-in-time/article71851388.ece"
         }
       ],
       "source_count": 10,
       "regions": [
         "Africa",
         "Canada",
+        "Europe",
         "Germany",
+        "Hong Kong",
         "India",
         "Indonesia",
-        "South Africa",
+        "South America",
         "Southeast Asia",
-        "UK",
-        "US"
+        "Ukraine"
       ],
-      "score": 0.601,
-      "mentions": 15,
-      "diversity": 5
+      "score": 0.6187,
+      "mentions": 11,
+      "diversity": 7
     },
     {
       "rank": 6,
-      "headline": "Maradona fans relive Argentina icon’s death as doctors sentenced to prison",
-      "summary": "An Argentine court has sentenced multiple healthcare workers to prison for criminal responsibility in Diego Maradona's death in November 2020, finding they failed to provide adequate care during his recovery from brain surgery. The conviction marks a legal closure for Maradona's family and supporters, who have grieved the loss of the football legend over the past years.",
+      "headline": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
+      "summary": "Hundreds of Palestinians gather in Bethlehem's Manger Square for Christmas Eve celebrations, maintaining traditions in the city's historic birthplace of Christianity. The gathering reflects cautious hope among residents that the intensity of recent conflict in Gaza may be diminishing.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/sports/2026/12/23/maradona-fans-relieve-argentina-icons-death-as-doctors-sentenced-to-prison?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss"
         },
         {
           "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/maradona-doctors-convicted-of-criminal-responsibility-for-his-death/article71846502.ece"
+          "link": "https://www.thehindu.com/news/international/bethlehem-celebrates-christmas-with-hopes-for-post-war-turnaround/article71852922.ece"
         },
         {
           "name": "Euronews",
-          "link": "https://www.euronews.com/2026/12/23/he-can-now-rest-in-peace-maradonas-daughters-and-fans-react-to-verdict"
+          "link": "https://www.euronews.com/video/2026/12/24/christmas-traditions-bring-bethlehems-manger-square-to-life"
         }
       ],
       "source_count": 6,
       "regions": [
         "Africa",
-        "Australia",
+        "Canada",
         "Europe",
         "India",
         "Middle East",
-        "South America"
+        "Thailand"
       ],
-      "score": 0.5688,
+      "score": 0.6041,
       "mentions": 6,
       "diversity": 6
     },
     {
       "rank": 7,
-      "headline": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
-      "summary": "Kenya's health ministry has declared the country free of Ebola after completing 42 consecutive days without detecting a new case, meeting the international threshold for outbreak containment. The outbreak, which began in June 2024, resulted in 39 confirmed cases and 15 deaths before containment measures brought transmission to a halt.",
+      "headline": "El Nino fueled mudslides kill dozens in Peru",
+      "summary": "Heavy rainfall from El Niño triggered mudslides in Peru's mountainous regions, killing at least 61 people with dozens more still missing. Rescue teams continue searching through debris as the region faces ongoing instability from the climate pattern's unusually intense precipitation.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss"
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-xml-mrss"
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/americas/article/3379224/dozens-missing-peru-mountain-mudslide-death-toll-passes-60"
         },
         {
           "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/kenya-officially-ebola-free-health-ministry/article71850029.ece"
+          "link": "https://www.thehindu.com/news/international/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino/article71851769.ece"
         }
       ],
-      "source_count": 5,
+      "source_count": 6,
       "regions": [
+        "Africa",
+        "Europe",
         "Germany",
+        "Hong Kong",
         "India",
-        "Middle East",
-        "Southeast Asia",
-        "West Africa"
+        "Southeast Asia"
       ],
-      "score": 0.5025,
-      "mentions": 5,
+      "score": 0.5441,
+      "mentions": 6,
       "diversity": 5
     },
     {
       "rank": 8,
-      "headline": "Why sale of US Red Cross building to Trump foundation prompted backlash",
-      "summary": "The Trump Foundation has agreed to purchase the American Red Cross headquarters building in Washington, D.C., which sits adjacent to the White House and could allow for expansion of the executive complex. Critics have raised concerns about the transaction's timing, pricing, and potential conflicts of interest, particularly regarding the foundation's involvement in a real estate deal with a charitable organization.",
+      "headline": "Sale of Meta smart glasses banned in Netherlands",
+      "summary": "A Dutch court has ordered Meta to stop selling its smart glasses in the Netherlands due to privacy concerns related to the device's camera and data collection capabilities. The ruling reflects growing regulatory scrutiny in Europe over how tech companies handle personal data collected through wearable devices.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss"
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Euronews",
-          "link": "https://www.euronews.com/2026/12/22/trump-eyes-historic-red-cross-headquarters-for-white-house-expansion"
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
-          "name": "Sydney Morning Herald",
-          "link": "https://www.smh.com.au/world/north-america/trump-touts-deal-to-sell-red-cross-hq-to-his-own-foundation-and-extend-white-house-complex-20261223-p61od8.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears"
         }
       ],
-      "source_count": 4,
+      "source_count": 6,
       "regions": [
-        "Australia",
-        "Canada",
-        "Europe",
-        "Middle East"
+        "Germany",
+        "Global",
+        "Hong Kong",
+        "Southeast Asia",
+        "UK"
       ],
-      "score": 0.4355,
-      "mentions": 4,
+      "score": 0.5049,
+      "mentions": 7,
       "diversity": 4
     },
     {
       "rank": 9,
-      "headline": "SpaceX achieves historic milestone in bid for fully reusable rockets",
-      "summary": "SpaceX successfully recovered both the booster and upper stage of its Starship rocket after an orbital flight, a significant step toward reusable spaceflight that reduces launch costs. The achievement demonstrates progress on the company's goal of rapid rocket reusability, which is central to its plans for lunar missions and Mars exploration.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-xml-mrss"
-        },
-        {
-          "name": "Euronews",
-          "link": "https://www.euronews.com/video/2026/12/23/spacex-recovers-both-stages-of-starship-rocket-for-the-first-time"
-        },
-        {
-          "name": "Sydney Morning Herald",
-          "link": "https://www.smh.com.au/world/spacex-rockets-historic-first-landing-20261223-p61oeq.html?ref=rss&utm_medium=rss&utm_source=rss_world"
-        }
-      ],
-      "source_count": 5,
-      "regions": [
-        "Australia",
-        "Europe",
-        "Germany",
-        "Global",
-        "Ukraine"
-      ],
-      "score": 0.3883,
-      "mentions": 7,
-      "diversity": 3
-    },
-    {
-      "rank": 10,
-      "headline": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
-      "summary": "Four Nepali UN peacekeepers who died in an Israeli artillery strike in Syria return home for funeral rites and national mourning. The incident highlights the dangers faced by peacekeeping forces operating in conflict zones where military operations continue despite their neutral mandate.",
+      "headline": "Huge fire rips through hundreds of homes in Cape Town",
+      "summary": "A fire has destroyed several hundred homes in a Cape Town informal settlement, leaving residents without shelter as the holiday season approaches. The blaze occurs amid South Africa's ongoing challenges with housing and infrastructure in densely populated areas.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss"
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town?traffic_source=rss"
         },
         {
           "name": "Euronews",
-          "link": "https://www.euronews.com/2026/12/23/bodies-of-four-un-peacekeepers-killed-by-israeli-artillery-in-syria-arrive-in-nepal"
+          "link": "https://www.euronews.com/video/2026/12/24/south-africa-families-left-homeless-in-cape-town-ahead-of-christmas"
         },
         {
-          "name": "Bangkok Post",
-          "link": "https://www.bangkokpost.com/world/3377831/bodies-of-nepali-un-peacekeepers-killed-in-israel-return-home"
+          "name": "Africanews",
+          "link": "http://www.africanews.com/2026/12/24/south-africa-families-left-homeless-in-cape-town-ahead-of-christmas/"
+        }
+      ],
+      "source_count": 4,
+      "regions": [
+        "Africa",
+        "Europe",
+        "Middle East",
+        "Southeast Asia"
+      ],
+      "score": 0.4993,
+      "mentions": 5,
+      "diversity": 4
+    },
+    {
+      "rank": 10,
+      "headline": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
+      "summary": "Armed conflict in the Democratic Republic of Congo hampers disease control efforts, allowing Ebola cases in rebel-held areas to exceed officially reported numbers. Kenya's declaration of Ebola-free status reflects containment progress in neighboring regions despite the ongoing outbreak.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/kenya-officially-ebola-free-health-ministry/article71850029.ece"
+        },
+        {
+          "name": "The Straits Times",
+          "link": "https://www.straitstimes.com/world/ebola-cases-in-rebel-held-congo-exceed-official-figures-documents-show"
         }
       ],
       "source_count": 3,
       "regions": [
-        "Europe",
+        "India",
         "Middle East",
-        "Thailand"
+        "Southeast Asia"
       ],
-      "score": 0.3696,
+      "score": 0.41,
       "mentions": 3,
       "diversity": 3
     }
