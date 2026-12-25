@@ -1,370 +1,354 @@
 {
-  "published_at": "2026-12-24T17:10:33.614336+00:00",
+  "published_at": "2026-12-25T17:12:26.204743+00:00",
   "story_count": 10,
   "stories": [
     {
       "rank": 1,
-      "headline": "Trade tensions ease as China, US extend truce agreement",
-      "summary": "The United States and China have agreed to extend their trade truce for six months, maintaining the current pause on new tariffs through July. The extension comes after difficult negotiations in Miami and allows both countries additional time to address trade disputes, though tensions remain over technology exports including artificial intelligence chips.",
-      "is_grouped": true,
-      "angle_count": 3,
-      "angles": [
-        {
-          "headline": "U.S. and China agree to extend their trade truce for 6 months",
-          "summary": "The United States and China have agreed to extend their trade truce for six months, maintaining the current pause on new tariffs through July. The extension comes after difficult negotiations in Miami and allows both countries additional time to address trade disputes, though tensions remain over technology exports including artificial intelligence chips."
-        },
-        {
-          "headline": "Secondary explosions risk after at least 2 killed in chemical plant blast in Shanxi, China",
-          "summary": "A chemical plant explosion in Shanxi Province kills at least two people and leaves five others missing, with authorities warning of potential secondary blasts as rescue efforts continue. The incident poses ongoing risks to surrounding areas as emergency responders work to stabilize the facility and locate those unaccounted for."
-        },
-        {
-          "headline": "China protests to Japan after knifeman gets suspended jail term for embassy break-in",
-          "summary": "A Japanese man who broke into China's embassy in Tokyo with a knife received a suspended jail sentence, prompting China to file an official protest with Japan's government. The case reflects ongoing tensions between the countries, with the incident treated differently by each side—as a security breach in Japan and as a nationalist act in China."
-        }
-      ],
-      "sources": [
-        {
-          "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-xml-mrss"
-        },
-        {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/china/diplomacy/article/3379280/very-difficult-miami-talks-and-us-china-trade-truce-nearly-unravelled"
-        }
-      ],
-      "source_count": 12,
-      "regions": [
-        "Africa",
-        "Europe",
-        "Germany",
-        "Hong Kong",
-        "India",
-        "Japan",
-        "South Africa",
-        "Southeast Asia",
-        "Thailand",
-        "US"
-      ],
-      "score": 0.6542,
-      "mentions": 19,
-      "diversity": 10
-    },
-    {
-      "rank": 2,
-      "headline": "Ukraine and European allies call for 48-hour truce to extend into January",
-      "summary": "Ukrainian officials and their European partners are proposing to extend a 48-hour ceasefire agreement beyond its current timeframe into January. The proposal comes as both sides have already leveled accusations of violations during the existing truce period.",
+      "headline": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+      "summary": "King Charles warns in his Christmas broadcast that technological advancement should not diminish human connection and moral values. Queen Camilla's absence from the traditional Sandringham service due to illness marked a rare gap in the royal Christmas observance.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss"
         },
         {
           "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+          "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
         }
       ],
-      "source_count": 15,
+      "source_count": 18,
       "regions": [
         "Africa",
         "Australia",
         "Canada",
         "Europe",
         "Germany",
+        "Hong Kong",
         "India",
         "Indonesia",
         "Middle East",
         "Pakistan",
         "Russia",
         "Southeast Asia",
+        "Thailand",
         "UK",
         "US",
         "Ukraine"
       ],
-      "score": 0.9045,
-      "mentions": 40,
+      "score": 0.8833,
+      "mentions": 55,
+      "diversity": 8
+    },
+    {
+      "rank": 2,
+      "headline": "Finland says it likely shot down an armed Russian cruise missile",
+      "summary": "Finnish air defenses downed what officials assess to be an armed Russian cruise missile, marking an escalation in cross-border incidents involving the two nations. President Alexander Stubb stated the strike appears unintentional rather than a deliberate attack, though Finland is investigating the circumstances of the incident.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
+        }
+      ],
+      "source_count": 11,
+      "regions": [
+        "Australia",
+        "Canada",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "Russia",
+        "Southeast Asia",
+        "Thailand",
+        "US",
+        "Ukraine"
+      ],
+      "score": 0.6395,
+      "mentions": 12,
       "diversity": 7
     },
     {
       "rank": 3,
-      "headline": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "summary": "A suicide bombing at a funeral in northwestern Pakistan kills at least 19 people and wounds many others, with casualty figures varying across reports. The attack strikes mourners gathered for a funeral service, adding to the region's ongoing struggle with militant violence.",
+      "headline": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+      "summary": "Former Prime Minister Sheikh Hasina plans to return to Bangladesh on December 28 after months in India, prompting authorities to deploy security measures including sandbags around key locations. Her return marks a significant political moment as her Awami League party seeks to regain influence following her departure during civil unrest earlier this year.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "Pakistan",
+        "Thailand"
+      ],
+      "score": 0.6322,
+      "mentions": 9,
+      "diversity": 5
+    },
+    {
+      "rank": 4,
+      "headline": "China warns of global economic chaos over US chip law",
+      "summary": "The U.S. is moving to restrict China's access to advanced semiconductor technology through new legislation, a step China characterizes as destabilizing to global markets and supply chains. Beijing has signaled it will pursue countermeasures in response to what it views as an economic threat to its technological development.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss"
         },
         {
           "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
         }
       ],
       "source_count": 9,
       "regions": [
-        "Australia",
-        "Europe",
-        "Germany",
+        "Canada",
         "Hong Kong",
         "India",
+        "Indonesia",
+        "Middle East",
+        "Southeast Asia",
         "Thailand",
         "UK",
         "US"
       ],
-      "score": 0.7384,
+      "score": 0.6239,
       "mentions": 9,
       "diversity": 6
     },
     {
-      "rank": 4,
-      "headline": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-      "summary": "SpaceX implemented speed restrictions on its Starlink satellite internet service in Ukraine, citing concerns that the technology was being used to coordinate drone attacks against Russian forces. The company's decision highlights the tension between providing humanitarian connectivity and preventing military applications of commercial infrastructure during active conflict.",
+      "rank": 5,
+      "headline": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "summary": "Severe storms across the US have knocked out power for over 200,000 people and disrupted travel on Christmas Day, with hundreds of flights cancelled. The weather system has also triggered flooding in some areas, affecting holiday plans for millions of Americans.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss"
         },
         {
-          "name": "Financial Times",
-          "link": "https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1"
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-xml-mrss"
         }
       ],
       "source_count": 7,
       "regions": [
-        "Australia",
-        "Canada",
+        "Europe",
+        "Germany",
         "India",
+        "Indonesia",
         "Middle East",
         "Southeast Asia",
         "UK"
       ],
-      "score": 0.6818,
-      "mentions": 7,
-      "diversity": 6
-    },
-    {
-      "rank": 5,
-      "headline": "Catherine Pollard sworn in as UN's first female interim leader",
-      "summary": "Catherine Pollard assumes the role of interim UN secretary-general, becoming the first woman to lead the organization in this capacity following a deadlock among Security Council members over a permanent successor. Her appointment occurs as the UN navigates leadership transitions and addresses criticism about the council's inability to reach consensus on the next permanent chief.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-xml-mrss"
-        },
-        {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/article/3379186/catherine-pollard-sworn-interim-un-chief-amid-deadlock"
-        },
-        {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/national/india-voices-support-for-catherine-pollard-criticises-unscs-inability-to-name-guterres-successor-in-time/article71851388.ece"
-        }
-      ],
-      "source_count": 10,
-      "regions": [
-        "Africa",
-        "Canada",
-        "Europe",
-        "Germany",
-        "Hong Kong",
-        "India",
-        "Indonesia",
-        "South America",
-        "Southeast Asia",
-        "Ukraine"
-      ],
-      "score": 0.6187,
-      "mentions": 11,
-      "diversity": 7
+      "score": 0.543,
+      "mentions": 8,
+      "diversity": 4
     },
     {
       "rank": 6,
-      "headline": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
-      "summary": "Hundreds of Palestinians gather in Bethlehem's Manger Square for Christmas Eve celebrations, maintaining traditions in the city's historic birthplace of Christianity. The gathering reflects cautious hope among residents that the intensity of recent conflict in Gaza may be diminishing.",
+      "headline": "Sudan accuses RSF of launching attacks from Ethiopia",
+      "summary": "Sudan's military reports that Rapid Support Forces fighters have crossed from Ethiopian territory to attack army positions, with at least three people killed in the clashes. Ethiopia has warned the RSF against using its soil for operations, indicating tension over the paramilitary group's presence along the border.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss"
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss"
         },
         {
           "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/bethlehem-celebrates-christmas-with-hopes-for-post-war-turnaround/article71852922.ece"
+          "link": "https://www.thehindu.com/news/international/sudans-military-says-rsf-crossed-border-from-ethiopia-fighting-continues/article71856410.ece"
         },
         {
-          "name": "Euronews",
-          "link": "https://www.euronews.com/video/2026/12/24/christmas-traditions-bring-bethlehems-manger-square-to-life"
+          "name": "The Express Tribune",
+          "link": "https://tribune.com.pk/story/2647393/sudans-military-says-rsf-crossed-border-from-ethiopia-and-fighting-continues"
         }
       ],
-      "source_count": 6,
+      "source_count": 5,
       "regions": [
-        "Africa",
-        "Canada",
-        "Europe",
         "India",
         "Middle East",
-        "Thailand"
+        "Pakistan",
+        "Southeast Asia"
       ],
-      "score": 0.6041,
+      "score": 0.4134,
       "mentions": 6,
-      "diversity": 6
+      "diversity": 3
     },
     {
       "rank": 7,
-      "headline": "El Nino fueled mudslides kill dozens in Peru",
-      "summary": "Heavy rainfall from El Niño triggered mudslides in Peru's mountainous regions, killing at least 61 people with dozens more still missing. Rescue teams continue searching through debris as the region faces ongoing instability from the climate pattern's unusually intense precipitation.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-xml-mrss"
-        },
-        {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/americas/article/3379224/dozens-missing-peru-mountain-mudslide-death-toll-passes-60"
-        },
-        {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino/article71851769.ece"
-        }
-      ],
-      "source_count": 6,
-      "regions": [
-        "Africa",
-        "Europe",
-        "Germany",
-        "Hong Kong",
-        "India",
-        "Southeast Asia"
-      ],
-      "score": 0.5441,
-      "mentions": 6,
-      "diversity": 5
-    },
-    {
-      "rank": 8,
-      "headline": "Sale of Meta smart glasses banned in Netherlands",
-      "summary": "A Dutch court has ordered Meta to stop selling its smart glasses in the Netherlands due to privacy concerns related to the device's camera and data collection capabilities. The ruling reflects growing regulatory scrutiny in Europe over how tech companies handle personal data collected through wearable devices.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-xml-mrss"
-        },
-        {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears"
-        }
-      ],
-      "source_count": 6,
-      "regions": [
-        "Germany",
-        "Global",
-        "Hong Kong",
-        "Southeast Asia",
-        "UK"
-      ],
-      "score": 0.5049,
-      "mentions": 7,
-      "diversity": 4
-    },
-    {
-      "rank": 9,
-      "headline": "Huge fire rips through hundreds of homes in Cape Town",
-      "summary": "A fire has destroyed several hundred homes in a Cape Town informal settlement, leaving residents without shelter as the holiday season approaches. The blaze occurs amid South Africa's ongoing challenges with housing and infrastructure in densely populated areas.",
+      "headline": "A Christmas of grief for Venezuela families six months after earthquake",
+      "summary": "Venezuelan families mark Christmas six months after an earthquake that claimed lives in their communities, gathering to remember those they lost. The commemorations reflect how the disaster continues to shape the country's holiday season through collective mourning and remembrance.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town?traffic_source=rss"
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss"
         },
         {
           "name": "Euronews",
-          "link": "https://www.euronews.com/video/2026/12/24/south-africa-families-left-homeless-in-cape-town-ahead-of-christmas"
+          "link": "https://www.euronews.com/video/2026/12/25/candles-and-white-balloons-among-the-rubble-venezuelans-mourn-earthquake-victims-at-christ"
         },
         {
-          "name": "Africanews",
-          "link": "http://www.africanews.com/2026/12/24/south-africa-families-left-homeless-in-cape-town-ahead-of-christmas/"
-        }
-      ],
-      "source_count": 4,
-      "regions": [
-        "Africa",
-        "Europe",
-        "Middle East",
-        "Southeast Asia"
-      ],
-      "score": 0.4993,
-      "mentions": 5,
-      "diversity": 4
-    },
-    {
-      "rank": 10,
-      "headline": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
-      "summary": "Armed conflict in the Democratic Republic of Congo hampers disease control efforts, allowing Ebola cases in rebel-held areas to exceed officially reported numbers. Kenya's declaration of Ebola-free status reflects containment progress in neighboring regions despite the ongoing outbreak.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss"
-        },
-        {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/kenya-officially-ebola-free-health-ministry/article71850029.ece"
-        },
-        {
-          "name": "The Straits Times",
-          "link": "https://www.straitstimes.com/world/ebola-cases-in-rebel-held-congo-exceed-official-figures-documents-show"
+          "name": "Bangkok Post",
+          "link": "https://www.bangkokpost.com/world/3378535/families-of-venezuelan-earthquake-victims-hold-christmas-eve-vigil"
         }
       ],
       "source_count": 3,
       "regions": [
-        "India",
+        "Europe",
         "Middle East",
+        "Thailand"
+      ],
+      "score": 0.4,
+      "mentions": 3,
+      "diversity": 3
+    },
+    {
+      "rank": 8,
+      "headline": "Libya reopens Tripoli airport after 12-year closure due to conflict",
+      "summary": "Libya's Tripoli International Airport resumes operations after remaining closed since the 2011 conflict that followed Muammar Gaddafi's fall. The reopening restores a critical transportation hub for the North African nation and signals progress toward stability after years of civil war and political division.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "Africanews",
+          "link": "http://www.africanews.com/2026/12/25/important-milestone-libyas-tripoli-airport-reopens-after-12-years/"
+        },
+        {
+          "name": "The Straits Times",
+          "link": "https://www.straitstimes.com/world/middle-east/libyan-authorities-reopen-tripoli-international-airport-after-12-years-of-closure"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Africa",
+        "Germany",
         "Southeast Asia"
       ],
-      "score": 0.41,
+      "score": 0.4,
       "mentions": 3,
+      "diversity": 3
+    },
+    {
+      "rank": 9,
+      "headline": "Trump doesn't rule out US military action against Cuba",
+      "summary": "Trump indicates he is considering military intervention in Cuba, citing what he describes as the country's weakened condition. Secretary of State Marco Rubio is simultaneously engaging in diplomatic discussions with Cuban officials while China calls on the U.S. to abandon threats of force.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/china-says-us-should-cease-threats-of-force-against-cuba/article71855885.ece"
+        },
+        {
+          "name": "The Express Tribune",
+          "link": "https://tribune.com.pk/story/2647364/trump-says-rubio-speaking-to-cuba-describes-country-as-in-a-very-weakened-state"
+        }
+      ],
+      "source_count": 7,
+      "regions": [
+        "Germany",
+        "India",
+        "Indonesia",
+        "Pakistan",
+        "Southeast Asia",
+        "Ukraine"
+      ],
+      "score": 0.3918,
+      "mentions": 12,
+      "diversity": 3
+    },
+    {
+      "rank": 10,
+      "headline": "Sydney records coldest Christmas in 14 years",
+      "summary": "Sydney experienced temperatures significantly below its seasonal average on Christmas Day, marking the coldest celebration since 2010. The unseasonable cold disrupted typical summer conditions across Australia's largest city during a period when residents ordinarily expect warm weather.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/sydney-records-coldest-christmas-in-14-years/a-80294177?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/asia/australasia/article/3379317/what-summer-sydney-shivers-through-chilliest-christmas-years"
+        },
+        {
+          "name": "Channel NewsAsia",
+          "link": "https://www.channelnewsasia.com/sustainability/australia-east-coast-coldest-christmas-storms-6736631"
+        }
+      ],
+      "source_count": 4,
+      "regions": [
+        "Germany",
+        "Hong Kong",
+        "Southeast Asia",
+        "Thailand"
+      ],
+      "score": 0.3909,
+      "mentions": 4,
       "diversity": 3
     }
   ]
