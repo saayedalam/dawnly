@@ -1,40 +1,37 @@
 {
-  "published_at": "2026-12-25T17:12:26.204743+00:00",
+  "published_at": "2026-12-26T16:10:38.757998+00:00",
   "story_count": 10,
   "stories": [
     {
       "rank": 1,
-      "headline": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
-      "summary": "King Charles warns in his Christmas broadcast that technological advancement should not diminish human connection and moral values. Queen Camilla's absence from the traditional Sandringham service due to illness marked a rare gap in the royal Christmas observance.",
+      "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "summary": "Finland reports that Russian aircraft crossed into its airspace, marking another breach of its border in a pattern of repeated incursions. The accusation comes as Russia intensifies military operations in Ukraine following the end of a brief holiday ceasefire.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
+          "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-xml-mrss"
         }
       ],
-      "source_count": 18,
+      "source_count": 15,
       "regions": [
-        "Africa",
         "Australia",
         "Canada",
-        "Europe",
         "Germany",
         "Hong Kong",
         "India",
         "Indonesia",
-        "Middle East",
-        "Pakistan",
+        "North Africa",
         "Russia",
         "Southeast Asia",
         "Thailand",
@@ -42,68 +39,134 @@
         "US",
         "Ukraine"
       ],
-      "score": 0.8833,
-      "mentions": 55,
-      "diversity": 8
+      "score": 0.8091,
+      "mentions": 35,
+      "diversity": 7
     },
     {
       "rank": 2,
-      "headline": "Finland says it likely shot down an armed Russian cruise missile",
-      "summary": "Finnish air defenses downed what officials assess to be an armed Russian cruise missile, marking an escalation in cross-border incidents involving the two nations. President Alexander Stubb stated the strike appears unintentional rather than a deliberate attack, though Finland is investigating the circumstances of the incident.",
+      "headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "summary": "Boko Haram launched an attack near Chad's border with Niger that resulted in 56 military deaths, according to Chad's army. The assault underscores the ongoing security challenges in the Sahel region, where the militant group continues to target government forces across multiple countries.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
+        }
+      ],
+      "source_count": 9,
+      "regions": [
+        "Canada",
+        "Europe",
+        "Germany",
+        "India",
+        "Middle East",
+        "North Africa",
+        "Southeast Asia",
+        "UK",
+        "US"
+      ],
+      "score": 0.6547,
+      "mentions": 9,
+      "diversity": 5
+    },
+    {
+      "rank": 3,
+      "headline": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+      "summary": "Two separate stampedes during Christmas celebrations in Nigeria have killed at least 20 people over consecutive days, occurring at crowded public gatherings. The incidents highlight the dangers of large holiday crowds in spaces with inadequate safety measures and crowd management.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss"
         },
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
-          "name": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead"
         }
       ],
-      "source_count": 11,
+      "source_count": 6,
       "regions": [
-        "Australia",
-        "Canada",
         "Germany",
         "Hong Kong",
         "India",
         "Middle East",
-        "Russia",
         "Southeast Asia",
-        "Thailand",
-        "US",
-        "Ukraine"
+        "West Africa"
       ],
-      "score": 0.6395,
-      "mentions": 12,
-      "diversity": 7
+      "score": 0.6184,
+      "mentions": 8,
+      "diversity": 6
     },
     {
-      "rank": 3,
-      "headline": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
-      "summary": "Former Prime Minister Sheikh Hasina plans to return to Bangladesh on December 28 after months in India, prompting authorities to deploy security measures including sandbags around key locations. Her return marks a significant political moment as her Awami League party seeks to regain influence following her departure during civil unrest earlier this year.",
+      "rank": 4,
+      "headline": "What’s happening along the Sudan-Ethiopia border?",
+      "summary": "Fighting erupts along the Sudan-Ethiopia border as the Sudanese army accuses Ethiopian forces of supporting the RSF militia in cross-border attacks, while Ethiopia denies involvement in the conflict. Rival militias and the regular army clash in the region, with both sides claiming military victories and reporting casualties from drone strikes.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss"
         },
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/ethiopia-rejects-sudans-accusations-of-supporting-rsf-attacks/article71859110.ece"
+        }
+      ],
+      "source_count": 7,
+      "regions": [
+        "Africa",
+        "Brazil",
+        "Germany",
+        "India",
+        "Middle East",
+        "Southeast Asia"
+      ],
+      "score": 0.607,
+      "mentions": 8,
+      "diversity": 6
+    },
+    {
+      "rank": 5,
+      "headline": "At least 14 people killed in retirement home fire in southern Brazil",
+      "summary": "A fire at a retirement home in southern Brazil has killed at least 14 people and injured eight others. The blaze occurred on Christmas Day, with investigators working to determine its cause and whether safety protocols were properly followed.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
           "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says"
+          "link": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people"
         }
       ],
       "source_count": 6,
@@ -113,243 +176,177 @@
         "India",
         "Middle East",
         "Pakistan",
-        "Thailand"
+        "Southeast Asia"
       ],
-      "score": 0.6322,
-      "mentions": 9,
+      "score": 0.5969,
+      "mentions": 6,
       "diversity": 5
     },
     {
-      "rank": 4,
-      "headline": "China warns of global economic chaos over US chip law",
-      "summary": "The U.S. is moving to restrict China's access to advanced semiconductor technology through new legislation, a step China characterizes as destabilizing to global markets and supply chains. Beijing has signaled it will pursue countermeasures in response to what it views as an economic threat to its technological development.",
+      "rank": 6,
+      "headline": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
+      "summary": "Vehicles are being set ablaze in Bangladesh as former Prime Minister Sheikh Hasina prepares to return to the country on December 28, following her ousting amid violent protests. The announcement has triggered fresh unrest, with Hasina stating she will not be deterred by threats to her life.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss"
-        },
-        {
-          "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
-        }
-      ],
-      "source_count": 9,
-      "regions": [
-        "Canada",
-        "Hong Kong",
-        "India",
-        "Indonesia",
-        "Middle East",
-        "Southeast Asia",
-        "Thailand",
-        "UK",
-        "US"
-      ],
-      "score": 0.6239,
-      "mentions": 9,
-      "diversity": 6
-    },
-    {
-      "rank": 5,
-      "headline": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "summary": "Severe storms across the US have knocked out power for over 200,000 people and disrupted travel on Christmas Day, with hundreds of flights cancelled. The weather system has also triggered flooding in some areas, affecting holiday plans for millions of Americans.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss"
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss"
         },
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/sheikh-hasina-vows-to-return-to-bangladesh-says-death-warrant-will-not-deter-her/article71858967.ece"
         }
       ],
-      "source_count": 7,
+      "source_count": 6,
       "regions": [
-        "Europe",
         "Germany",
         "India",
-        "Indonesia",
         "Middle East",
+        "Pakistan",
         "Southeast Asia",
-        "UK"
+        "Thailand"
       ],
-      "score": 0.543,
-      "mentions": 8,
+      "score": 0.5947,
+      "mentions": 9,
       "diversity": 4
     },
     {
-      "rank": 6,
-      "headline": "Sudan accuses RSF of launching attacks from Ethiopia",
-      "summary": "Sudan's military reports that Rapid Support Forces fighters have crossed from Ethiopian territory to attack army positions, with at least three people killed in the clashes. Ethiopia has warned the RSF against using its soil for operations, indicating tension over the paramilitary group's presence along the border.",
+      "rank": 7,
+      "headline": "Ebola death toll surpasses 7,000 in DR Congo",
+      "summary": "The death toll from the Ebola outbreak in the Democratic Republic of Congo has exceeded 7,000, marking a significant milestone in the epidemic. Violence in rebel-controlled areas has disrupted containment efforts and allowed cases to spread beyond official tracking, complicating public health response operations.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
           "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/sudans-military-says-rsf-crossed-border-from-ethiopia-fighting-continues/article71856410.ece"
+          "link": "https://www.thehindu.com/news/international/ebola-cases-in-rebel-held-congo-exceed-official-figures-documents-show/article71857270.ece"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Africa",
+        "Brazil",
+        "Germany",
+        "India",
+        "Middle East",
+        "Southeast Asia"
+      ],
+      "score": 0.5774,
+      "mentions": 6,
+      "diversity": 6
+    },
+    {
+      "rank": 8,
+      "headline": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+      "summary": "Iraqi security forces have increased patrols and checkpoints across Baghdad following warnings from Kataeb Hezbollah, an Iran-backed militia group, that prompted authorities to place troops on the highest alert level. The militia's threats appear linked to recent arrests of its members and escalating tensions around the U.S. embassy compound in the capital.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss"
         },
         {
-          "name": "The Express Tribune",
-          "link": "https://tribune.com.pk/story/2647393/sudans-military-says-rsf-crossed-border-from-ethiopia-and-fighting-continues"
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "Middle East Eye",
+          "link": "https://www.middleeasteye.net/news/iraq-high-alert-after-kataeb-hezbollah-warns-residents-near-us-embassy-leave"
         }
       ],
       "source_count": 5,
       "regions": [
-        "India",
+        "Canada",
+        "Germany",
         "Middle East",
-        "Pakistan",
         "Southeast Asia"
       ],
-      "score": 0.4134,
+      "score": 0.5687,
       "mentions": 6,
-      "diversity": 3
+      "diversity": 4
     },
     {
-      "rank": 7,
-      "headline": "A Christmas of grief for Venezuela families six months after earthquake",
-      "summary": "Venezuelan families mark Christmas six months after an earthquake that claimed lives in their communities, gathering to remember those they lost. The commemorations reflect how the disaster continues to shape the country's holiday season through collective mourning and remembrance.",
+      "rank": 9,
+      "headline": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
+      "summary": "North Korea has opened a new ski resort under Kim Jong Un's leadership as part of a broader effort to attract international visitors and generate foreign revenue. The facility represents the regime's investment in leisure infrastructure and signals an attempt to project economic development and modern amenities to the outside world.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss"
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss"
         },
-        {
-          "name": "Euronews",
-          "link": "https://www.euronews.com/video/2026/12/25/candles-and-white-balloons-among-the-rubble-venezuelans-mourn-earthquake-victims-at-christ"
-        },
-        {
-          "name": "Bangkok Post",
-          "link": "https://www.bangkokpost.com/world/3378535/families-of-venezuelan-earthquake-victims-hold-christmas-eve-vigil"
-        }
-      ],
-      "source_count": 3,
-      "regions": [
-        "Europe",
-        "Middle East",
-        "Thailand"
-      ],
-      "score": 0.4,
-      "mentions": 3,
-      "diversity": 3
-    },
-    {
-      "rank": 8,
-      "headline": "Libya reopens Tripoli airport after 12-year closure due to conflict",
-      "summary": "Libya's Tripoli International Airport resumes operations after remaining closed since the 2011 conflict that followed Muammar Gaddafi's fall. The reopening restores a critical transportation hub for the North African nation and signals progress toward stability after years of civil war and political division.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
-          "name": "Africanews",
-          "link": "http://www.africanews.com/2026/12/25/important-milestone-libyas-tripoli-airport-reopens-after-12-years/"
-        },
-        {
-          "name": "The Straits Times",
-          "link": "https://www.straitstimes.com/world/middle-east/libyan-authorities-reopen-tripoli-international-airport-after-12-years-of-closure"
-        }
-      ],
-      "source_count": 3,
-      "regions": [
-        "Africa",
-        "Germany",
-        "Southeast Asia"
-      ],
-      "score": 0.4,
-      "mentions": 3,
-      "diversity": 3
-    },
-    {
-      "rank": 9,
-      "headline": "Trump doesn't rule out US military action against Cuba",
-      "summary": "Trump indicates he is considering military intervention in Cuba, citing what he describes as the country's weakened condition. Secretary of State Marco Rubio is simultaneously engaging in diplomatic discussions with Cuban officials while China calls on the U.S. to abandon threats of force.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-xml-mrss"
-        },
-        {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/china-says-us-should-cease-threats-of-force-against-cuba/article71855885.ece"
-        },
-        {
-          "name": "The Express Tribune",
-          "link": "https://tribune.com.pk/story/2647364/trump-says-rubio-speaking-to-cuba-describes-country-as-in-a-very-weakened-state"
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/asia/east-asia/article/3379374/north-koreas-kim-opens-ski-resort-hails-it-mark-civilised-life"
         }
       ],
       "source_count": 7,
       "regions": [
         "Germany",
-        "India",
-        "Indonesia",
-        "Pakistan",
+        "Hong Kong",
+        "Middle East",
         "Southeast Asia",
+        "Thailand",
         "Ukraine"
       ],
-      "score": 0.3918,
-      "mentions": 12,
-      "diversity": 3
+      "score": 0.5362,
+      "mentions": 7,
+      "diversity": 4
     },
     {
       "rank": 10,
-      "headline": "Sydney records coldest Christmas in 14 years",
-      "summary": "Sydney experienced temperatures significantly below its seasonal average on Christmas Day, marking the coldest celebration since 2010. The unseasonable cold disrupted typical summer conditions across Australia's largest city during a period when residents ordinarily expect warm weather.",
+      "headline": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+      "summary": "Israeli military operations in Gaza result in multiple confirmed deaths, with at least four Palestinians killed and a girl among the wounded in recent attacks. The casualty figures vary across sources, with some reports indicating higher numbers, reflecting the ongoing difficulty in obtaining verified information from the conflict zone.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/sydney-records-coldest-christmas-in-14-years/a-80294177?maca=en-rss-en-all-1573-xml-mrss"
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss"
         },
         {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/asia/australasia/article/3379317/what-summer-sydney-shivers-through-chilliest-christmas-years"
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/israeli-forces-kill-people-in-gaza-civil-defence/article71859466.ece"
         },
         {
-          "name": "Channel NewsAsia",
-          "link": "https://www.channelnewsasia.com/sustainability/australia-east-coast-coldest-christmas-storms-6736631"
+          "name": "Middle East Eye",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-kill-child-gaza"
         }
       ],
-      "source_count": 4,
+      "source_count": 5,
       "regions": [
-        "Germany",
-        "Hong Kong",
-        "Southeast Asia",
-        "Thailand"
+        "Canada",
+        "India",
+        "Middle East",
+        "Southeast Asia"
       ],
-      "score": 0.3909,
-      "mentions": 4,
-      "diversity": 3
+      "score": 0.4733,
+      "mentions": 6,
+      "diversity": 4
     }
   ]
 }
