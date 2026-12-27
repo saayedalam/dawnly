@@ -1,0 +1,361 @@
+{
+  "published_at": "2026-12-27T16:56:12.575977+00:00",
+  "algorithm": "hdbscan",
+  "story_count": 10,
+  "stories": [
+    {
+      "rank": 1,
+      "headline": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "is_grouped": true,
+      "angle_count": 3,
+      "angles": [
+        {
+          "headline": "Scores injured as pro-Netanyahu protesters clash with Israeli police"
+        },
+        {
+          "headline": "Israeli fire kills at least 4 people in Gaza, and other Mideast news"
+        },
+        {
+          "headline": "Israeli forces bombard several areas of southern Syria"
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 16,
+      "regions": [
+        "Africa",
+        "Australia",
+        "Canada",
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "North Africa",
+        "Pakistan",
+        "Southeast Asia",
+        "UK",
+        "US"
+      ],
+      "score": 0.89,
+      "mentions": 26,
+      "diversity": 13
+    },
+    {
+      "rank": 2,
+      "headline": "Russian attacks kill at least 12 across Ukraine",
+      "is_grouped": true,
+      "angle_count": 3,
+      "angles": [
+        {
+          "headline": "Russian attacks kill at least 12 across Ukraine"
+        },
+        {
+          "headline": "Kremlin’s war against Ukraine spills across Nato borders"
+        },
+        {
+          "headline": "Ukraine: Zelenskyy warns of large Russian strikes before New Year"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379465/russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes-and-incursions"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/article71861804.ece"
+        }
+      ],
+      "source_count": 11,
+      "regions": [
+        "Australia",
+        "Canada",
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "Russia",
+        "Southeast Asia",
+        "UK",
+        "Ukraine"
+      ],
+      "score": 0.5499,
+      "mentions": 16,
+      "diversity": 11
+    },
+    {
+      "rank": 3,
+      "headline": "Israel kills Hezbollah military chief in major attack in Lebanon",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon"
+        }
+      ],
+      "source_count": 8,
+      "regions": [
+        "Canada",
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "Southeast Asia",
+        "US"
+      ],
+      "score": 0.6967,
+      "mentions": 9,
+      "diversity": 6
+    },
+    {
+      "rank": 4,
+      "headline": "Serbia votes in presidential election in the wake of deadly factory blasts",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html"
+        }
+      ],
+      "source_count": 8,
+      "regions": [
+        "Canada",
+        "Germany",
+        "India",
+        "Southeast Asia",
+        "US",
+        "Ukraine"
+      ],
+      "score": 0.5729,
+      "mentions": 8,
+      "diversity": 4
+    },
+    {
+      "rank": 5,
+      "headline": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league?traffic_source=rss"
+        },
+        {
+          "name": "ABC News Australia",
+          "link": "https://www.abc.net.au/news/2026-12-27/epl-boxing-day-manchester-city-win-liverpool-draw/107538652"
+        }
+      ],
+      "source_count": 4,
+      "regions": [
+        "Australia",
+        "Middle East",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.508,
+      "mentions": 4,
+      "diversity": 4
+    },
+    {
+      "rank": 6,
+      "headline": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "Sydney Morning Herald",
+          "link": "https://www.smh.com.au/world/middle-east/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-20261228-p61oxw.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+        }
+      ],
+      "source_count": 4,
+      "regions": [
+        "Australia",
+        "Germany",
+        "Middle East",
+        "Southeast Asia"
+      ],
+      "score": 0.508,
+      "mentions": 4,
+      "diversity": 4
+    },
+    {
+      "rank": 7,
+      "headline": "Mada Masr case puts press freedom on trial in Egypt",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/national/sheikh-hasina-to-arrive-in-kolkata-bangladesh-return-security-updates/article71861428.ece"
+        },
+        {
+          "name": "Channel NewsAsia",
+          "link": "https://www.channelnewsasia.com/asia/bangladesh-sheikh-hasina-arrest-return-prosecutor-6738281"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Germany",
+        "India",
+        "North Africa",
+        "Southeast Asia",
+        "Thailand"
+      ],
+      "score": 0.471,
+      "mentions": 7,
+      "diversity": 4
+    },
+    {
+      "rank": 8,
+      "headline": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss"
+        },
+        {
+          "name": "Euronews",
+          "link": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Brazil",
+        "Europe",
+        "Middle East",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.4631,
+      "mentions": 5,
+      "diversity": 4
+    },
+    {
+      "rank": 9,
+      "headline": "Hezbollah blocks roads to Beirut airport, flights canceled",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "Middle East Eye",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-suspend-airport-blockade-chief-staffs-funeral"
+        },
+        {
+          "name": "The Straits Times",
+          "link": "https://www.straitstimes.com/world/middle-east/hezbollah-supporters-to-suspend-beirut-airport-road-blockade"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Germany",
+        "Middle East",
+        "Southeast Asia"
+      ],
+      "score": 0.4531,
+      "mentions": 5,
+      "diversity": 3
+    },
+    {
+      "rank": 10,
+      "headline": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/africa/article/3379464/least-21-killed-cameroon-crowd-crush-french-rappers-show"
+        },
+        {
+          "name": "The Globe and Mail",
+          "link": "https://www.theglobeandmail.com/world/article-dead-in-crowd-crush-french-rapper-tiakolas-concert-cameroon/"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Canada",
+        "Hong Kong",
+        "Middle East",
+        "North Africa",
+        "Southeast Asia"
+      ],
+      "score": 0.4399,
+      "mentions": 6,
+      "diversity": 4
+    }
+  ]
+}

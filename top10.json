@@ -1,351 +1,358 @@
 {
-  "published_at": "2026-12-26T16:10:38.757998+00:00",
+  "published_at": "2026-12-27T16:55:35.649877+00:00",
   "story_count": 10,
   "stories": [
     {
       "rank": 1,
-      "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "summary": "Finland reports that Russian aircraft crossed into its airspace, marking another breach of its border in a pattern of repeated incursions. The accusation comes as Russia intensifies military operations in Ukraine following the end of a brief holiday ceasefire.",
+      "headline": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+      "summary": "A Hezbollah commander killed in an Israeli airstrike is being mourned at a funeral as the incident marks an escalation in strikes targeting the militant group's leadership. Israel has conducted additional military operations in Lebanon's Bekaa Valley following the commander's death, intensifying cross-border tensions.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-xml-mrss"
-        }
-      ],
-      "source_count": 15,
-      "regions": [
-        "Australia",
-        "Canada",
-        "Germany",
-        "Hong Kong",
-        "India",
-        "Indonesia",
-        "North Africa",
-        "Russia",
-        "Southeast Asia",
-        "Thailand",
-        "UK",
-        "US",
-        "Ukraine"
-      ],
-      "score": 0.8091,
-      "mentions": 35,
-      "diversity": 7
-    },
-    {
-      "rank": 2,
-      "headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "summary": "Boko Haram launched an attack near Chad's border with Niger that resulted in 56 military deaths, according to Chad's army. The assault underscores the ongoing security challenges in the Sahel region, where the militant group continues to target government forces across multiple countries.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss"
         },
         {
           "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
+          "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
         }
       ],
-      "source_count": 9,
+      "source_count": 14,
       "regions": [
+        "Australia",
         "Canada",
         "Europe",
         "Germany",
+        "Hong Kong",
         "India",
         "Middle East",
-        "North Africa",
+        "Pakistan",
         "Southeast Asia",
         "UK",
         "US"
       ],
-      "score": 0.6547,
-      "mentions": 9,
-      "diversity": 5
+      "score": 0.9,
+      "mentions": 28,
+      "diversity": 7
+    },
+    {
+      "rank": 2,
+      "headline": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "summary": "Pro-Netanyahu supporters clashed with Israeli police during a rally in Tel Aviv, resulting in dozens of injuries on both sides. The confrontation reflects deep political divisions over the new government's policies and raises concerns about civil unrest during this transitional period.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 14,
+      "regions": [
+        "Africa",
+        "Australia",
+        "Canada",
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "North Africa",
+        "Pakistan",
+        "Southeast Asia",
+        "UK",
+        "US"
+      ],
+      "score": 0.7123,
+      "mentions": 16,
+      "diversity": 8
     },
     {
       "rank": 3,
-      "headline": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
-      "summary": "Two separate stampedes during Christmas celebrations in Nigeria have killed at least 20 people over consecutive days, occurring at crowded public gatherings. The incidents highlight the dangers of large holiday crowds in spaces with inadequate safety measures and crowd management.",
+      "headline": "Russian attacks kill at least 12 across Ukraine",
+      "summary": "Russian strikes across Ukrainian territory have killed at least twelve people as part of ongoing military operations. Incidents associated with the conflict are also affecting neighboring NATO countries, with reports of drones crossing borders into Poland and other European nations.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss"
         },
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead"
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1"
         }
       ],
-      "source_count": 6,
+      "source_count": 13,
       "regions": [
+        "Australia",
+        "Canada",
+        "Europe",
         "Germany",
         "Hong Kong",
         "India",
         "Middle East",
+        "Russia",
         "Southeast Asia",
-        "West Africa"
+        "Thailand",
+        "UK",
+        "Ukraine"
       ],
-      "score": 0.6184,
-      "mentions": 8,
-      "diversity": 6
+      "score": 0.6808,
+      "mentions": 28,
+      "diversity": 7
     },
     {
       "rank": 4,
-      "headline": "What’s happening along the Sudan-Ethiopia border?",
-      "summary": "Fighting erupts along the Sudan-Ethiopia border as the Sudanese army accuses Ethiopian forces of supporting the RSF militia in cross-border attacks, while Ethiopia denies involvement in the conflict. Rival militias and the regular army clash in the region, with both sides claiming military victories and reporting casualties from drone strikes.",
+      "headline": "Tracking the US warship spotted off Cuba",
+      "summary": "A U.S. warship operates near Cuba as tensions escalate between Washington and Havana, with some American lawmakers cautioning against military action. Cuban President Miguel Díaz-Canel has stated his country will not capitulate despite concerns about potential U.S. aggression.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss"
         },
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
           "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/ethiopia-rejects-sudans-accusations-of-supporting-rsf-attacks/article71859110.ece"
+          "link": "https://www.thehindu.com/news/international/cuban-president-says-will-not-surrender-in-face-of-us-aggression-reports/article71861215.ece"
         }
       ],
-      "source_count": 7,
+      "source_count": 8,
       "regions": [
-        "Africa",
+        "Australia",
         "Brazil",
+        "Europe",
         "Germany",
         "India",
         "Middle East",
-        "Southeast Asia"
+        "Southeast Asia",
+        "Thailand"
       ],
-      "score": 0.607,
-      "mentions": 8,
+      "score": 0.561,
+      "mentions": 13,
       "diversity": 6
     },
     {
       "rank": 5,
-      "headline": "At least 14 people killed in retirement home fire in southern Brazil",
-      "summary": "A fire at a retirement home in southern Brazil has killed at least 14 people and injured eight others. The blaze occurred on Christmas Day, with investigators working to determine its cause and whether safety protocols were properly followed.",
+      "headline": "Serbia votes in presidential election in the wake of deadly factory blasts",
+      "summary": "Voters in Serbia cast ballots for their next president as the country processes recent explosions at a munitions factory that killed multiple people. The timing places the election in a moment of national crisis, testing public confidence in government leadership during an emergency.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss"
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
         },
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-xml-mrss"
-        },
-        {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people"
-        }
-      ],
-      "source_count": 6,
-      "regions": [
-        "Germany",
-        "Hong Kong",
-        "India",
-        "Middle East",
-        "Pakistan",
-        "Southeast Asia"
-      ],
-      "score": 0.5969,
-      "mentions": 6,
-      "diversity": 5
-    },
-    {
-      "rank": 6,
-      "headline": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
-      "summary": "Vehicles are being set ablaze in Bangladesh as former Prime Minister Sheikh Hasina prepares to return to the country on December 28, following her ousting amid violent protests. The announcement has triggered fresh unrest, with Hasina stating she will not be deterred by threats to her life.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
           "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/sheikh-hasina-vows-to-return-to-bangladesh-says-death-warrant-will-not-deter-her/article71858967.ece"
-        }
-      ],
-      "source_count": 6,
-      "regions": [
-        "Germany",
-        "India",
-        "Middle East",
-        "Pakistan",
-        "Southeast Asia",
-        "Thailand"
-      ],
-      "score": 0.5947,
-      "mentions": 9,
-      "diversity": 4
-    },
-    {
-      "rank": 7,
-      "headline": "Ebola death toll surpasses 7,000 in DR Congo",
-      "summary": "The death toll from the Ebola outbreak in the Democratic Republic of Congo has exceeded 7,000, marking a significant milestone in the epidemic. Violence in rebel-controlled areas has disrupted containment efforts and allowed cases to spread beyond official tracking, complicating public health response operations.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-xml-mrss"
-        },
-        {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/ebola-cases-in-rebel-held-congo-exceed-official-figures-documents-show/article71857270.ece"
-        }
-      ],
-      "source_count": 6,
-      "regions": [
-        "Africa",
-        "Brazil",
-        "Germany",
-        "India",
-        "Middle East",
-        "Southeast Asia"
-      ],
-      "score": 0.5774,
-      "mentions": 6,
-      "diversity": 6
-    },
-    {
-      "rank": 8,
-      "headline": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
-      "summary": "Iraqi security forces have increased patrols and checkpoints across Baghdad following warnings from Kataeb Hezbollah, an Iran-backed militia group, that prompted authorities to place troops on the highest alert level. The militia's threats appear linked to recent arrests of its members and escalating tensions around the U.S. embassy compound in the capital.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-all-1573-xml-mrss"
-        },
-        {
-          "name": "Middle East Eye",
-          "link": "https://www.middleeasteye.net/news/iraq-high-alert-after-kataeb-hezbollah-warns-residents-near-us-embassy-leave"
-        }
-      ],
-      "source_count": 5,
-      "regions": [
-        "Canada",
-        "Germany",
-        "Middle East",
-        "Southeast Asia"
-      ],
-      "score": 0.5687,
-      "mentions": 6,
-      "diversity": 4
-    },
-    {
-      "rank": 9,
-      "headline": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
-      "summary": "North Korea has opened a new ski resort under Kim Jong Un's leadership as part of a broader effort to attract international visitors and generate foreign revenue. The facility represents the regime's investment in leisure infrastructure and signals an attempt to project economic development and modern amenities to the outside world.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-all-1573-xml-mrss"
-        },
-        {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/asia/east-asia/article/3379374/north-koreas-kim-opens-ski-resort-hails-it-mark-civilised-life"
+          "link": "https://www.thehindu.com/news/international/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/article71861466.ece"
         }
       ],
       "source_count": 7,
       "regions": [
+        "Canada",
         "Germany",
-        "Hong Kong",
-        "Middle East",
+        "India",
         "Southeast Asia",
-        "Thailand",
+        "US",
         "Ukraine"
       ],
-      "score": 0.5362,
+      "score": 0.5328,
       "mentions": 7,
       "diversity": 4
     },
     {
-      "rank": 10,
-      "headline": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-      "summary": "Israeli military operations in Gaza result in multiple confirmed deaths, with at least four Palestinians killed and a girl among the wounded in recent attacks. The casualty figures vary across sources, with some reports indicating higher numbers, reflecting the ongoing difficulty in obtaining verified information from the conflict zone.",
+      "rank": 6,
+      "headline": "Hezbollah blocks roads to Beirut airport, flights canceled",
+      "summary": "Hezbollah supporters have blocked roads to Beirut airport, forcing the suspension of flights in response to Israel's killing of a senior commander. The blockade, described as the group's longest action of this kind, represents an escalation in tensions between Hezbollah and Israel that is now affecting civilian travel in Lebanon.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "Middle East Eye",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-suspend-airport-blockade-chief-staffs-funeral"
+        },
+        {
+          "name": "The Straits Times",
+          "link": "https://www.straitstimes.com/world/middle-east/hezbollah-supporters-to-suspend-beirut-airport-road-blockade"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Germany",
+        "Middle East",
+        "Southeast Asia"
+      ],
+      "score": 0.48,
+      "mentions": 5,
+      "diversity": 3
+    },
+    {
+      "rank": 7,
+      "headline": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+      "summary": "A crowd crush outside a concert venue in Cameroon kills at least 21 people before French rapper Tiakola's performance begins. The incident reflects ongoing safety concerns at large public gatherings in West Africa, where stampedes have caused multiple fatalities during recent events.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/africa/article/3379464/least-21-killed-cameroon-crowd-crush-french-rappers-show"
+        }
+      ],
+      "source_count": 9,
+      "regions": [
+        "Africa",
+        "Canada",
+        "Germany",
+        "Hong Kong",
+        "Middle East",
+        "North Africa",
+        "Southeast Asia",
+        "Thailand",
+        "West Africa"
+      ],
+      "score": 0.4414,
+      "mentions": 14,
+      "diversity": 6
+    },
+    {
+      "rank": 8,
+      "headline": "Four killed in helicopter crash in Nepal",
+      "summary": "A Simrik Air helicopter crashes in Nepal's Dolakha district, killing four people on board. The incident marks another aviation accident in a region where mountainous terrain and weather conditions present ongoing challenges for helicopter operations.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/four-killed-in-helicopter-crash-in-nepal/a-80299941?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/asia/south-asia/article/3379459/nepal-helicopter-crash-kills-4"
         },
         {
           "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/israeli-forces-kill-people-in-gaza-civil-defence/article71859466.ece"
-        },
-        {
-          "name": "Middle East Eye",
-          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-kill-child-gaza"
+          "link": "https://www.thehindu.com/news/international/nepal-helicopter-accident-updates/article71861507.ece"
         }
       ],
-      "source_count": 5,
+      "source_count": 4,
       "regions": [
-        "Canada",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Southeast Asia"
+      ],
+      "score": 0.4076,
+      "mentions": 4,
+      "diversity": 4
+    },
+    {
+      "rank": 9,
+      "headline": "Israeli forces bombard several areas of southern Syria",
+      "summary": "Israeli forces conduct airstrikes across multiple locations in southern Syria, targeting infrastructure and military positions near the Israeli border. The bombardment damages civilian facilities including a water pumping station, disrupting services in an already strained region.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/israeli-shelling-damages-water-pumping-station-in-southern-syria/article71862734.ece"
+        },
+        {
+          "name": "The Straits Times",
+          "link": "https://www.straitstimes.com/world/middle-east/israeli-shelling-damages-water-pumping-station-in-southern-syria"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
         "India",
         "Middle East",
         "Southeast Asia"
       ],
-      "score": 0.4733,
-      "mentions": 6,
+      "score": 0.4,
+      "mentions": 3,
+      "diversity": 3
+    },
+    {
+      "rank": 10,
+      "headline": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "summary": "A severe heatwave linked to El Niño conditions has caused at least 13 deaths across Bolivia, according to the country's president. The extreme temperatures are part of a broader pattern of climate disruption affecting South America, with neighboring countries experiencing destructive flooding from the same weather system.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss"
+        },
+        {
+          "name": "Euronews",
+          "link": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Brazil",
+        "Europe",
+        "Middle East",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.39,
+      "mentions": 5,
       "diversity": 4
     }
   ]

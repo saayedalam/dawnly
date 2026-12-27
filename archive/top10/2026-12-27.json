@@ -1,0 +1,359 @@
+{
+  "published_at": "2026-12-27T16:55:35.649877+00:00",
+  "story_count": 10,
+  "stories": [
+    {
+      "rank": 1,
+      "headline": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+      "summary": "A Hezbollah commander killed in an Israeli airstrike is being mourned at a funeral as the incident marks an escalation in strikes targeting the militant group's leadership. Israel has conducted additional military operations in Lebanon's Bekaa Valley following the commander's death, intensifying cross-border tensions.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+        }
+      ],
+      "source_count": 14,
+      "regions": [
+        "Australia",
+        "Canada",
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "Pakistan",
+        "Southeast Asia",
+        "UK",
+        "US"
+      ],
+      "score": 0.9,
+      "mentions": 28,
+      "diversity": 7
+    },
+    {
+      "rank": 2,
+      "headline": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "summary": "Pro-Netanyahu supporters clashed with Israeli police during a rally in Tel Aviv, resulting in dozens of injuries on both sides. The confrontation reflects deep political divisions over the new government's policies and raises concerns about civil unrest during this transitional period.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 14,
+      "regions": [
+        "Africa",
+        "Australia",
+        "Canada",
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "North Africa",
+        "Pakistan",
+        "Southeast Asia",
+        "UK",
+        "US"
+      ],
+      "score": 0.7123,
+      "mentions": 16,
+      "diversity": 8
+    },
+    {
+      "rank": 3,
+      "headline": "Russian attacks kill at least 12 across Ukraine",
+      "summary": "Russian strikes across Ukrainian territory have killed at least twelve people as part of ongoing military operations. Incidents associated with the conflict are also affecting neighboring NATO countries, with reports of drones crossing borders into Poland and other European nations.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1"
+        }
+      ],
+      "source_count": 13,
+      "regions": [
+        "Australia",
+        "Canada",
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "Russia",
+        "Southeast Asia",
+        "Thailand",
+        "UK",
+        "Ukraine"
+      ],
+      "score": 0.6808,
+      "mentions": 28,
+      "diversity": 7
+    },
+    {
+      "rank": 4,
+      "headline": "Tracking the US warship spotted off Cuba",
+      "summary": "A U.S. warship operates near Cuba as tensions escalate between Washington and Havana, with some American lawmakers cautioning against military action. Cuban President Miguel Díaz-Canel has stated his country will not capitulate despite concerns about potential U.S. aggression.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/cuban-president-says-will-not-surrender-in-face-of-us-aggression-reports/article71861215.ece"
+        }
+      ],
+      "source_count": 8,
+      "regions": [
+        "Australia",
+        "Brazil",
+        "Europe",
+        "Germany",
+        "India",
+        "Middle East",
+        "Southeast Asia",
+        "Thailand"
+      ],
+      "score": 0.561,
+      "mentions": 13,
+      "diversity": 6
+    },
+    {
+      "rank": 5,
+      "headline": "Serbia votes in presidential election in the wake of deadly factory blasts",
+      "summary": "Voters in Serbia cast ballots for their next president as the country processes recent explosions at a munitions factory that killed multiple people. The timing places the election in a moment of national crisis, testing public confidence in government leadership during an emergency.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/article71861466.ece"
+        }
+      ],
+      "source_count": 7,
+      "regions": [
+        "Canada",
+        "Germany",
+        "India",
+        "Southeast Asia",
+        "US",
+        "Ukraine"
+      ],
+      "score": 0.5328,
+      "mentions": 7,
+      "diversity": 4
+    },
+    {
+      "rank": 6,
+      "headline": "Hezbollah blocks roads to Beirut airport, flights canceled",
+      "summary": "Hezbollah supporters have blocked roads to Beirut airport, forcing the suspension of flights in response to Israel's killing of a senior commander. The blockade, described as the group's longest action of this kind, represents an escalation in tensions between Hezbollah and Israel that is now affecting civilian travel in Lebanon.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "Middle East Eye",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-suspend-airport-blockade-chief-staffs-funeral"
+        },
+        {
+          "name": "The Straits Times",
+          "link": "https://www.straitstimes.com/world/middle-east/hezbollah-supporters-to-suspend-beirut-airport-road-blockade"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Germany",
+        "Middle East",
+        "Southeast Asia"
+      ],
+      "score": 0.48,
+      "mentions": 5,
+      "diversity": 3
+    },
+    {
+      "rank": 7,
+      "headline": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+      "summary": "A crowd crush outside a concert venue in Cameroon kills at least 21 people before French rapper Tiakola's performance begins. The incident reflects ongoing safety concerns at large public gatherings in West Africa, where stampedes have caused multiple fatalities during recent events.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/africa/article/3379464/least-21-killed-cameroon-crowd-crush-french-rappers-show"
+        }
+      ],
+      "source_count": 9,
+      "regions": [
+        "Africa",
+        "Canada",
+        "Germany",
+        "Hong Kong",
+        "Middle East",
+        "North Africa",
+        "Southeast Asia",
+        "Thailand",
+        "West Africa"
+      ],
+      "score": 0.4414,
+      "mentions": 14,
+      "diversity": 6
+    },
+    {
+      "rank": 8,
+      "headline": "Four killed in helicopter crash in Nepal",
+      "summary": "A Simrik Air helicopter crashes in Nepal's Dolakha district, killing four people on board. The incident marks another aviation accident in a region where mountainous terrain and weather conditions present ongoing challenges for helicopter operations.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/four-killed-in-helicopter-crash-in-nepal/a-80299941?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/asia/south-asia/article/3379459/nepal-helicopter-crash-kills-4"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/nepal-helicopter-accident-updates/article71861507.ece"
+        }
+      ],
+      "source_count": 4,
+      "regions": [
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Southeast Asia"
+      ],
+      "score": 0.4076,
+      "mentions": 4,
+      "diversity": 4
+    },
+    {
+      "rank": 9,
+      "headline": "Israeli forces bombard several areas of southern Syria",
+      "summary": "Israeli forces conduct airstrikes across multiple locations in southern Syria, targeting infrastructure and military positions near the Israeli border. The bombardment damages civilian facilities including a water pumping station, disrupting services in an already strained region.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/israeli-shelling-damages-water-pumping-station-in-southern-syria/article71862734.ece"
+        },
+        {
+          "name": "The Straits Times",
+          "link": "https://www.straitstimes.com/world/middle-east/israeli-shelling-damages-water-pumping-station-in-southern-syria"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "India",
+        "Middle East",
+        "Southeast Asia"
+      ],
+      "score": 0.4,
+      "mentions": 3,
+      "diversity": 3
+    },
+    {
+      "rank": 10,
+      "headline": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "summary": "A severe heatwave linked to El Niño conditions has caused at least 13 deaths across Bolivia, according to the country's president. The extreme temperatures are part of a broader pattern of climate disruption affecting South America, with neighboring countries experiencing destructive flooding from the same weather system.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss"
+        },
+        {
+          "name": "Euronews",
+          "link": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Brazil",
+        "Europe",
+        "Middle East",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.39,
+      "mentions": 5,
+      "diversity": 4
+    }
+  ]
+}
