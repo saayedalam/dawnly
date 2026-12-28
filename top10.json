@@ -1,358 +1,373 @@
 {
-  "published_at": "2026-12-27T16:55:35.649877+00:00",
+  "published_at": "2026-12-28T20:44:58.515520+00:00",
   "story_count": 10,
   "stories": [
     {
       "rank": 1,
-      "headline": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-      "summary": "A Hezbollah commander killed in an Israeli airstrike is being mourned at a funeral as the incident marks an escalation in strikes targeting the militant group's leadership. Israel has conducted additional military operations in Lebanon's Bekaa Valley following the commander's death, intensifying cross-border tensions.",
+      "headline": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+      "summary": "The United States has conducted limited military strikes on Cuba, with the scope and objectives still uncertain as officials assess the situation. International responses include legal challenges from France and the UN over the strikes' compliance with international law, while Cuban communities express concern about potential escalation.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss"
         },
         {
           "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+          "link": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine"
         }
       ],
-      "source_count": 14,
-      "regions": [
-        "Australia",
-        "Canada",
-        "Europe",
-        "Germany",
-        "Hong Kong",
-        "India",
-        "Middle East",
-        "Pakistan",
-        "Southeast Asia",
-        "UK",
-        "US"
-      ],
-      "score": 0.9,
-      "mentions": 28,
-      "diversity": 7
-    },
-    {
-      "rank": 2,
-      "headline": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "summary": "Pro-Netanyahu supporters clashed with Israeli police during a rally in Tel Aviv, resulting in dozens of injuries on both sides. The confrontation reflects deep political divisions over the new government's policies and raises concerns about civil unrest during this transitional period.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-xml-mrss"
-        }
-      ],
-      "source_count": 14,
+      "source_count": 29,
       "regions": [
         "Africa",
         "Australia",
         "Canada",
         "Europe",
         "Germany",
+        "Global",
         "Hong Kong",
         "India",
+        "Japan",
+        "Mexico",
+        "Middle East",
+        "North Africa",
+        "Pakistan",
+        "Russia",
+        "South Africa",
+        "South America",
+        "Southeast Asia",
+        "Thailand",
+        "UK",
+        "US",
+        "Ukraine",
+        "West Africa"
+      ],
+      "score": 0.6918,
+      "mentions": 158,
+      "diversity": 10
+    },
+    {
+      "rank": 2,
+      "headline": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
+      "summary": "A declining share of Americans support military intervention to defend Taiwan, reflecting broader exhaustion over sustained military commitments abroad. The shift occurs as the incoming administration signals potential changes to Taiwan policy and debates restrictions on semiconductor exports to China, both moves that could reshape the US strategic posture in Asia.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html"
+        }
+      ],
+      "source_count": 17,
+      "regions": [
+        "Asia-Pacific",
+        "Australia",
+        "Canada",
+        "Europe",
+        "Germany",
+        "Global",
+        "Hong Kong",
+        "India",
+        "Indonesia",
+        "Japan",
         "North Africa",
         "Pakistan",
         "Southeast Asia",
         "UK",
         "US"
       ],
-      "score": 0.7123,
-      "mentions": 16,
+      "score": 0.5044,
+      "mentions": 25,
       "diversity": 8
     },
     {
       "rank": 3,
-      "headline": "Russian attacks kill at least 12 across Ukraine",
-      "summary": "Russian strikes across Ukrainian territory have killed at least twelve people as part of ongoing military operations. Incidents associated with the conflict are also affecting neighboring NATO countries, with reports of drones crossing borders into Poland and other European nations.",
+      "headline": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "summary": "Sheikh Hasina, who fled Bangladesh during recent political turmoil, attempted to cross back into the country but was blocked at the border and has pledged to make another effort to return. Her blocked entry has drawn criticism from political opponents who accuse India of supporting her attempted return, raising questions about regional involvement in Bangladesh's internal instability.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss"
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-xml-mrss"
-        },
-        {
-          "name": "Financial Times",
-          "link": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1"
-        }
-      ],
-      "source_count": 13,
-      "regions": [
-        "Australia",
-        "Canada",
-        "Europe",
-        "Germany",
-        "Hong Kong",
-        "India",
-        "Middle East",
-        "Russia",
-        "Southeast Asia",
-        "Thailand",
-        "UK",
-        "Ukraine"
-      ],
-      "score": 0.6808,
-      "mentions": 28,
-      "diversity": 7
-    },
-    {
-      "rank": 4,
-      "headline": "Tracking the US warship spotted off Cuba",
-      "summary": "A U.S. warship operates near Cuba as tensions escalate between Washington and Havana, with some American lawmakers cautioning against military action. Cuban President Miguel Díaz-Canel has stated his country will not capitulate despite concerns about potential U.S. aggression.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523?maca=en-rss-en-all-1573-xml-mrss"
-        },
-        {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/cuban-president-says-will-not-surrender-in-face-of-us-aggression-reports/article71861215.ece"
-        }
-      ],
-      "source_count": 8,
-      "regions": [
-        "Australia",
-        "Brazil",
-        "Europe",
-        "Germany",
-        "India",
-        "Middle East",
-        "Southeast Asia",
-        "Thailand"
-      ],
-      "score": 0.561,
-      "mentions": 13,
-      "diversity": 6
-    },
-    {
-      "rank": 5,
-      "headline": "Serbia votes in presidential election in the wake of deadly factory blasts",
-      "summary": "Voters in Serbia cast ballots for their next president as the country processes recent explosions at a munitions factory that killed multiple people. The timing places the election in a moment of national crisis, testing public confidence in government leadership during an emergency.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-all-1573-xml-mrss"
-        },
-        {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/article71861466.ece"
-        }
-      ],
-      "source_count": 7,
-      "regions": [
-        "Canada",
-        "Germany",
-        "India",
-        "Southeast Asia",
-        "US",
-        "Ukraine"
-      ],
-      "score": 0.5328,
-      "mentions": 7,
-      "diversity": 4
-    },
-    {
-      "rank": 6,
-      "headline": "Hezbollah blocks roads to Beirut airport, flights canceled",
-      "summary": "Hezbollah supporters have blocked roads to Beirut airport, forcing the suspension of flights in response to Israel's killing of a senior commander. The blockade, described as the group's longest action of this kind, represents an escalation in tensions between Hezbollah and Israel that is now affecting civilian travel in Lebanon.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-all-1573-xml-mrss"
-        },
-        {
-          "name": "Middle East Eye",
-          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-suspend-airport-blockade-chief-staffs-funeral"
-        },
-        {
-          "name": "The Straits Times",
-          "link": "https://www.straitstimes.com/world/middle-east/hezbollah-supporters-to-suspend-beirut-airport-road-blockade"
-        }
-      ],
-      "source_count": 3,
-      "regions": [
-        "Germany",
-        "Middle East",
-        "Southeast Asia"
-      ],
-      "score": 0.48,
-      "mentions": 5,
-      "diversity": 3
-    },
-    {
-      "rank": 7,
-      "headline": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
-      "summary": "A crowd crush outside a concert venue in Cameroon kills at least 21 people before French rapper Tiakola's performance begins. The incident reflects ongoing safety concerns at large public gatherings in West Africa, where stampedes have caused multiple fatalities during recent events.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
           "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/africa/article/3379464/least-21-killed-cameroon-crowd-crush-french-rappers-show"
+          "link": "https://www.scmp.com/week-asia/people/article/3379506/bangladeshs-ousted-pm-hasina-heads-home-clashes-kill-1-injure-20"
         }
       ],
       "source_count": 9,
       "regions": [
-        "Africa",
+        "Asia-Pacific",
         "Canada",
         "Germany",
         "Hong Kong",
-        "Middle East",
-        "North Africa",
-        "Southeast Asia",
+        "India",
+        "Japan",
+        "Pakistan",
         "Thailand",
-        "West Africa"
+        "UK"
       ],
-      "score": 0.4414,
-      "mentions": 14,
-      "diversity": 6
+      "score": 0.503,
+      "mentions": 19,
+      "diversity": 5
     },
     {
-      "rank": 8,
-      "headline": "Four killed in helicopter crash in Nepal",
-      "summary": "A Simrik Air helicopter crashes in Nepal's Dolakha district, killing four people on board. The incident marks another aviation accident in a region where mountainous terrain and weather conditions present ongoing challenges for helicopter operations.",
+      "rank": 4,
+      "headline": "Putin admits Russian cruise missile entered Finnish airspace",
+      "summary": "Putin acknowledges that a Russian cruise missile crossed into Finnish airspace, attributing the incident to a technical malfunction. The admission comes as Russia continues missile strikes against Ukrainian targets, raising questions about the frequency of such airspace violations along NATO member Finland's border.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 14,
+      "regions": [
+        "Canada",
+        "Europe",
+        "Germany",
+        "Global",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "North Africa",
+        "Russia",
+        "Southeast Asia",
+        "UK",
+        "Ukraine"
+      ],
+      "score": 0.5,
+      "mentions": 27,
+      "diversity": 7
+    },
+    {
+      "rank": 5,
+      "headline": "Why is Sudan accusing Ethiopia of supporting the RSF?",
+      "summary": "Sudan's military government accuses Ethiopia of providing weapons, training, and safe haven to the Rapid Support Forces (RSF), a paramilitary group fighting against Sudan's army in the ongoing civil war. The accusation reflects escalating tensions along their shared border, where fighting has expanded beyond Sudan's internal conflict and prompted thousands of civilians to flee the region.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/28/nx-s1-6093261/sudan-accuses-ethiopia-of-civil-war-involvement-threatening-regional-stability"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fighting/article71866234.ece"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Africa",
+        "Canada",
+        "India",
+        "Middle East",
+        "US"
+      ],
+      "score": 0.4541,
+      "mentions": 6,
+      "diversity": 4
+    },
+    {
+      "rank": 6,
+      "headline": "Germany: 2 dead, several missing after apartment building collapses",
+      "summary": "A residential building has collapsed in Germany, with rescue teams confirming at least two deaths and searching for several missing people in the rubble. Emergency responders are working to access trapped individuals as authorities investigate the cause of the structural failure.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/four-killed-in-helicopter-crash-in-nepal/a-80299941?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/germany-2-dead-several-missing-after-apartment-building-collapses/a-80303577?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
           "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/asia/south-asia/article/3379459/nepal-helicopter-crash-kills-4"
+          "link": "https://www.scmp.com/news/world/europe/article/3379526/block-flats-collapses-germany-11-people-missing"
         },
         {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/nepal-helicopter-accident-updates/article71861507.ece"
+          "name": "The Express Tribune",
+          "link": "https://tribune.com.pk/story/2647814/one-dead-four-injured-after-apartment-building-collapses-in-western-germany"
         }
       ],
       "source_count": 4,
       "regions": [
         "Germany",
         "Hong Kong",
-        "India",
+        "Pakistan",
         "Southeast Asia"
       ],
-      "score": 0.4076,
+      "score": 0.3375,
       "mentions": 4,
       "diversity": 4
     },
     {
-      "rank": 9,
-      "headline": "Israeli forces bombard several areas of southern Syria",
-      "summary": "Israeli forces conduct airstrikes across multiple locations in southern Syria, targeting infrastructure and military positions near the Israeli border. The bombardment damages civilian facilities including a water pumping station, disrupting services in an already strained region.",
+      "rank": 7,
+      "headline": "Building in Istanbul collapses onto highway during demolition",
+      "summary": "An 11-storey building in Istanbul collapsed onto a highway during its planned demolition, disrupting traffic and prompting an immediate emergency response. The incident raises questions about demolition safety protocols and oversight in the city's ongoing urban development projects.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss"
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition?traffic_source=rss"
         },
         {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/israeli-shelling-damages-water-pumping-station-in-southern-syria/article71862734.ece"
+          "name": "Euronews",
+          "link": "https://www.euronews.com/video/2026/12/28/11-storey-building-collapses-onto-busy-istanbul-highway"
         },
         {
-          "name": "The Straits Times",
-          "link": "https://www.straitstimes.com/world/middle-east/israeli-shelling-damages-water-pumping-station-in-southern-syria"
+          "name": "Africanews",
+          "link": "http://www.africanews.com/2026/12/28/11-storey-building-collapses-onto-busy-istanbul-highway/"
         }
       ],
       "source_count": 3,
       "regions": [
-        "India",
-        "Middle East",
-        "Southeast Asia"
+        "Africa",
+        "Europe",
+        "Middle East"
       ],
-      "score": 0.4,
+      "score": 0.3141,
       "mentions": 3,
       "diversity": 3
     },
     {
-      "rank": 10,
-      "headline": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "summary": "A severe heatwave linked to El Niño conditions has caused at least 13 deaths across Bolivia, according to the country's president. The extreme temperatures are part of a broader pattern of climate disruption affecting South America, with neighboring countries experiencing destructive flooding from the same weather system.",
+      "rank": 8,
+      "headline": "At least 21 dead in crowd crush at rapper's concert in Cameroon",
+      "summary": "A crowd crush at a French rapper's concert in Cameroon kills at least 21 people, with the incident occurring as fans gathered before the performance began. Cameroon's authorities attribute the stampede to poor organization, pointing to inadequate crowd management as the underlying cause.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss"
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/several-dead-in-crowd-crush-at-rapper-concert-in-cameroon/article71863133.ece"
         },
         {
           "name": "Euronews",
-          "link": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
+          "link": "https://www.euronews.com/video/2026/12/28/cameroon-death-toll-rises-to-21-after-crowd-crush-before-french-rap-stars-concert"
+        },
+        {
+          "name": "Sydney Morning Herald",
+          "link": "https://www.smh.com.au/world/africa/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon-authorities-say-20261228-p61oxx.html?ref=rss&utm_medium=rss&utm_source=rss_world"
         }
       ],
       "source_count": 5,
       "regions": [
-        "Brazil",
+        "Africa",
+        "Australia",
         "Europe",
-        "Middle East",
-        "Southeast Asia",
-        "UK"
+        "India",
+        "Southeast Asia"
       ],
-      "score": 0.39,
-      "mentions": 5,
+      "score": 0.2815,
+      "mentions": 6,
+      "diversity": 5
+    },
+    {
+      "rank": 9,
+      "headline": "Radomir Saicic, from chemistry professor to Serbia's President",
+      "summary": "Radomir Saicic, a chemistry professor backed by Serbia's student movement, wins the presidential election with a decisive majority. His victory reflects significant electoral momentum behind a candidate outside the traditional political establishment.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/radomir-saicic-from-chemistry-professor-to-serbias-president/article71863789.ece"
+        },
+        {
+          "name": "Euronews",
+          "link": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+        },
+        {
+          "name": "The Globe and Mail",
+          "link": "https://www.theglobeandmail.com/world/article-serbia-election-saicic-victory-student-movement/"
+        }
+      ],
+      "source_count": 8,
+      "regions": [
+        "Africa",
+        "Canada",
+        "Eastern Europe",
+        "Europe",
+        "India",
+        "North Africa",
+        "Southeast Asia",
+        "Ukraine"
+      ],
+      "score": 0.2433,
+      "mentions": 11,
+      "diversity": 6
+    },
+    {
+      "rank": 10,
+      "headline": "6 People Are Injured in Shooting at Sikh Temple in California",
+      "summary": "A shooting at a Sikh temple in California resulted in six people being hospitalized with injuries. Authorities arrested a suspect in connection with the incident at the gurdwara.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3379597/shooting-california-sikh-temple-leaves-6-hospitalised"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/shooting-at-gurdwara-in-california-one-arrested/article71864024.ece"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Hong Kong",
+        "India",
+        "Pakistan",
+        "Southeast Asia",
+        "US"
+      ],
+      "score": 0.2387,
+      "mentions": 6,
       "diversity": 4
     }
   ]
