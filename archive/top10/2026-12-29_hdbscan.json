@@ -1,0 +1,360 @@
+{
+  "published_at": "2026-12-29T17:53:13.065020+00:00",
+  "algorithm": "hdbscan",
+  "story_count": 10,
+  "stories": [
+    {
+      "rank": 1,
+      "headline": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+      "is_grouped": true,
+      "angle_count": 12,
+      "angles": [
+        {
+          "headline": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?"
+        },
+        {
+          "headline": "Air China’s Cuba flight remains on track despite US strikes. Will it take off?"
+        },
+        {
+          "headline": "Protests erupt across US against attack on Cuba"
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/china/military/article/3379629/did-cubas-drones-really-pose-direct-threat-us-observers-are-not-so-sure"
+        },
+        {
+          "name": "The Express Tribune",
+          "link": "https://tribune.com.pk/story/2647956/us-claim-of-cuban-drone-threat-bullsht-sources-tell-cnn"
+        }
+      ],
+      "source_count": 22,
+      "regions": [
+        "Africa",
+        "Australia",
+        "Brazil",
+        "Canada",
+        "Europe",
+        "Germany",
+        "Global",
+        "Hong Kong",
+        "India",
+        "Indonesia",
+        "Middle East",
+        "New Zealand",
+        "Pakistan",
+        "South America",
+        "Southeast Asia",
+        "Thailand",
+        "UK",
+        "US",
+        "Ukraine"
+      ],
+      "score": 0.89,
+      "mentions": 55,
+      "diversity": 19
+    },
+    {
+      "rank": 2,
+      "headline": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "is_grouped": true,
+      "angle_count": 3,
+      "angles": [
+        {
+          "headline": "Pope welcomes Chow Chow puppy Max to Vatican"
+        },
+        {
+          "headline": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties"
+        },
+        {
+          "headline": "Chinese shipyards capture 94% of global car carrier orders as EV exports fuel dominance"
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/europe/article/3379704/pope-leo-welcomes-new-puppy-lion-mane-max-his-household"
+        },
+        {
+          "name": "The Globe and Mail",
+          "link": "https://www.theglobeandmail.com/world/article-pope-leo-welcomes-new-puppy-into-household/"
+        }
+      ],
+      "source_count": 10,
+      "regions": [
+        "Canada",
+        "Global",
+        "Hong Kong",
+        "India",
+        "Japan",
+        "Southeast Asia",
+        "Thailand",
+        "UK"
+      ],
+      "score": 0.7475,
+      "mentions": 14,
+      "diversity": 8
+    },
+    {
+      "rank": 3,
+      "headline": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/national/the-petrapole-moment-and-what-it-means-for-india-bangladesh-relation/article71868462.ece"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Germany",
+        "India",
+        "Japan",
+        "Middle East",
+        "Thailand"
+      ],
+      "score": 0.7889,
+      "mentions": 7,
+      "diversity": 5
+    },
+    {
+      "rank": 4,
+      "headline": "5 global economic risks in 2027",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/5-global-economic-risks-in-2027/a-80260692?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/2ec0916f-3e6b-42b9-9f41-86987fb46fc2?syn-25a6b1a6=1"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/the-view-from-india-three-global-developments-to-watch-in-2027/article71864855.ece"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Europe",
+        "Germany",
+        "Global",
+        "India",
+        "Japan",
+        "UK"
+      ],
+      "score": 0.6375,
+      "mentions": 8,
+      "diversity": 4
+    },
+    {
+      "rank": 5,
+      "headline": "England crumble to huge defeat in second Test",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/sports/2026/12/29/south-africa-beat-england-by-191-runs-in-second-test-to-level-the-series?traffic_source=rss"
+        },
+        {
+          "name": "Channel NewsAsia",
+          "link": "https://www.channelnewsasia.com/sport/safricas-emphatic-test-victory-over-england-hailed-captain-and-coach-6741741"
+        }
+      ],
+      "source_count": 4,
+      "regions": [
+        "Middle East",
+        "South Africa",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.5752,
+      "mentions": 5,
+      "diversity": 4
+    },
+    {
+      "rank": 6,
+      "headline": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/middle-east/article/3379628/gaza-war-death-toll-hits-75000-health-ministry-says"
+        },
+        {
+          "name": "Euronews",
+          "link": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Africa",
+        "Canada",
+        "Europe",
+        "Hong Kong",
+        "US"
+      ],
+      "score": 0.5647,
+      "mentions": 5,
+      "diversity": 4
+    },
+    {
+      "rank": 7,
+      "headline": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/tech/tech-war/article/3379673/us-chip-bill-targets-chinas-open-weight-ai-models-can-washington-curb-their-rise"
+        },
+        {
+          "name": "Nikkei Asia",
+          "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-he-will-let-china-chip-curb-bill-become-law-without-signing-it"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Australia",
+        "Hong Kong",
+        "Indonesia",
+        "Japan",
+        "Middle East"
+      ],
+      "score": 0.5227,
+      "mentions": 5,
+      "diversity": 4
+    },
+    {
+      "rank": 8,
+      "headline": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident/article71866471.ece"
+        },
+        {
+          "name": "Sydney Morning Herald",
+          "link": "https://www.smh.com.au/world/putin-admits-russian-missile-crossed-into-nato-country-20261229-p61p9b.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+        }
+      ],
+      "source_count": 4,
+      "regions": [
+        "Australia",
+        "India",
+        "North Africa",
+        "US"
+      ],
+      "score": 0.5227,
+      "mentions": 5,
+      "diversity": 4
+    },
+    {
+      "rank": 9,
+      "headline": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html"
+        },
+        {
+          "name": "The Express Tribune",
+          "link": "https://tribune.com.pk/story/2647958/3-killed-13-injured-by-houthi-fire-in-yemens-taiz-province-official"
+        },
+        {
+          "name": "Middle East Eye",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-say-they-have-neutralised-863-houthi-fighters"
+        }
+      ],
+      "source_count": 4,
+      "regions": [
+        "Middle East",
+        "Pakistan",
+        "Southeast Asia",
+        "US"
+      ],
+      "score": 0.4517,
+      "mentions": 4,
+      "diversity": 4
+    },
+    {
+      "rank": 10,
+      "headline": "Australian rules player Impey dies in boat accident",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/sport/articles/c64gg0rjjzjzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "ABC News Australia",
+          "link": "https://www.abc.net.au/news/2026-12-29/jarman-impey-beloved-by-teammates-and-wider-afl-community/107542510"
+        },
+        {
+          "name": "Channel NewsAsia",
+          "link": "https://www.channelnewsasia.com/sport/australian-rules-hawthorn-defender-impey-dies-31-in-boating-accident-6741796"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Australia",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.4467,
+      "mentions": 4,
+      "diversity": 3
+    }
+  ]
+}

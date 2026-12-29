@@ -1,41 +1,44 @@
 {
-  "published_at": "2026-12-28T20:44:58.515520+00:00",
+  "published_at": "2026-12-29T17:52:09.482395+00:00",
   "story_count": 10,
   "stories": [
     {
       "rank": 1,
-      "headline": "Trump chose a limited strike on Cuba - but what comes next is unclear",
-      "summary": "The United States has conducted limited military strikes on Cuba, with the scope and objectives still uncertain as officials assess the situation. International responses include legal challenges from France and the UN over the strikes' compliance with international law, while Cuban communities express concern about potential escalation.",
+      "headline": "UK 'can't support' US strikes on Cuba, says Burnham",
+      "summary": "UK Labour leader Keir Starmer's government declines to endorse U.S. military action against Cuba, marking a rare public divergence between London and Washington on a foreign policy decision. The position reflects concerns about escalating regional tensions and sets the British stance apart from American support for the strikes.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss"
         },
         {
           "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine"
+          "link": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code"
         }
       ],
-      "source_count": 29,
+      "source_count": 33,
       "regions": [
         "Africa",
+        "Asia-Pacific",
         "Australia",
+        "Brazil",
         "Canada",
         "Europe",
         "Germany",
         "Global",
         "Hong Kong",
         "India",
+        "Indonesia",
         "Japan",
-        "Mexico",
         "Middle East",
+        "New Zealand",
         "North Africa",
         "Pakistan",
         "Russia",
@@ -48,327 +51,311 @@
         "Ukraine",
         "West Africa"
       ],
-      "score": 0.6918,
-      "mentions": 158,
+      "score": 0.6818,
+      "mentions": 152,
       "diversity": 10
     },
     {
       "rank": 2,
-      "headline": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
-      "summary": "A declining share of Americans support military intervention to defend Taiwan, reflecting broader exhaustion over sustained military commitments abroad. The shift occurs as the incoming administration signals potential changes to Taiwan policy and debates restrictions on semiconductor exports to China, both moves that could reshape the US strategic posture in Asia.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped"
-        },
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-xml-mrss"
-        },
-        {
-          "name": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html"
-        }
-      ],
-      "source_count": 17,
-      "regions": [
-        "Asia-Pacific",
-        "Australia",
-        "Canada",
-        "Europe",
-        "Germany",
-        "Global",
-        "Hong Kong",
-        "India",
-        "Indonesia",
-        "Japan",
-        "North Africa",
-        "Pakistan",
-        "Southeast Asia",
-        "UK",
-        "US"
-      ],
-      "score": 0.5044,
-      "mentions": 25,
-      "diversity": 8
-    },
-    {
-      "rank": 3,
-      "headline": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-      "summary": "Sheikh Hasina, who fled Bangladesh during recent political turmoil, attempted to cross back into the country but was blocked at the border and has pledged to make another effort to return. Her blocked entry has drawn criticism from political opponents who accuse India of supporting her attempted return, raising questions about regional involvement in Bangladesh's internal instability.",
+      "headline": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "summary": "Finland's President describes how Vladimir Putin acknowledged responsibility after a Russian missile crossed into Finnish airspace last week, characterizing the incident as unintentional. Finland is strengthening its air defence systems in response to the breach of its borders.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-all-1573-xml-mrss"
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss"
         },
         {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/week-asia/people/article/3379506/bangladeshs-ousted-pm-hasina-heads-home-clashes-kill-1-injure-20"
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile"
         }
       ],
       "source_count": 9,
       "regions": [
-        "Asia-Pacific",
+        "Australia",
         "Canada",
+        "Germany",
+        "India",
+        "Middle East",
+        "North Africa",
+        "Southeast Asia",
+        "UK",
+        "US"
+      ],
+      "score": 0.4992,
+      "mentions": 11,
+      "diversity": 6
+    },
+    {
+      "rank": 3,
+      "headline": "Russian attack on Ukraine kills three people",
+      "summary": "A Russian attack kills three people in Ukraine's Zaporizhzhia region as Moscow and Kyiv prepare for a significant prisoner exchange involving roughly 1,400 captured soldiers from each side. The strike occurs amid Ukraine's military efforts to isolate Russian-held Crimea and signals continued combat operations even as diplomatic negotiations advance toward a potential ceasefire.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379724/russia-and-ukraine-swap-pows-kyiv-warns-major-missile-strike-ceasefire"
+        }
+      ],
+      "source_count": 12,
+      "regions": [
+        "Australia",
+        "Europe",
+        "Global",
+        "Hong Kong",
+        "Middle East",
+        "Pakistan",
+        "Russia",
+        "Southeast Asia",
+        "Thailand",
+        "US",
+        "Ukraine"
+      ],
+      "score": 0.4856,
+      "mentions": 29,
+      "diversity": 8
+    },
+    {
+      "rank": 4,
+      "headline": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
+      "summary": "Sheikh Hasina's unsuccessful attempt to return to Bangladesh from India intensified political tensions and resulted in violent clashes that killed at least 17 people, mostly supporters of her Awami League party. Her failed homecoming highlighted the deep instability in Bangladesh and created diplomatic complications for India, which has hosted the exiled former prime minister.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/asia/south-asia/article/3379713/deaths-rise-17-bangladesh-unrest-over-hasinas-failed-return"
+        }
+      ],
+      "source_count": 8,
+      "regions": [
         "Germany",
         "Hong Kong",
         "India",
         "Japan",
+        "Middle East",
         "Pakistan",
-        "Thailand",
-        "UK"
+        "Southeast Asia",
+        "Thailand"
       ],
-      "score": 0.503,
-      "mentions": 19,
+      "score": 0.4403,
+      "mentions": 12,
       "diversity": 5
     },
     {
-      "rank": 4,
-      "headline": "Putin admits Russian cruise missile entered Finnish airspace",
-      "summary": "Putin acknowledges that a Russian cruise missile crossed into Finnish airspace, attributing the incident to a technical malfunction. The admission comes as Russia continues missile strikes against Ukrainian targets, raising questions about the frequency of such airspace violations along NATO member Finland's border.",
+      "rank": 5,
+      "headline": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+      "summary": "The Gaza Ministry of Health reports that deaths from the Israel-Hamas conflict have reached 75,000 since the war began in October 2023. The figure includes both direct casualties from military operations and indirect deaths from disease, malnutrition, and lack of medical care in the territory.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/middle-east/article/3379628/gaza-war-death-toll-hits-75000-health-ministry-says"
+        },
+        {
+          "name": "Euronews",
+          "link": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Africa",
+        "Canada",
+        "Europe",
+        "Hong Kong",
+        "Middle East",
+        "US"
+      ],
+      "score": 0.3631,
+      "mentions": 7,
+      "diversity": 5
+    },
+    {
+      "rank": 6,
+      "headline": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "summary": "Severe storms across the US Northeast have claimed three lives, bringing heavy rain and snow to the region. The West Coast now faces its own bout of severe weather as the storm system moves across the country.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-xml-mrss"
-        }
-      ],
-      "source_count": 14,
-      "regions": [
-        "Canada",
-        "Europe",
-        "Germany",
-        "Global",
-        "Hong Kong",
-        "India",
-        "Middle East",
-        "North Africa",
-        "Russia",
-        "Southeast Asia",
-        "UK",
-        "Ukraine"
-      ],
-      "score": 0.5,
-      "mentions": 27,
-      "diversity": 7
-    },
-    {
-      "rank": 5,
-      "headline": "Why is Sudan accusing Ethiopia of supporting the RSF?",
-      "summary": "Sudan's military government accuses Ethiopia of providing weapons, training, and safe haven to the Rapid Support Forces (RSF), a paramilitary group fighting against Sudan's army in the ongoing civil war. The accusation reflects escalating tensions along their shared border, where fighting has expanded beyond Sudan's internal conflict and prompted thousands of civilians to flee the region.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss"
-        },
-        {
-          "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/28/nx-s1-6093261/sudan-accuses-ethiopia-of-civil-war-involvement-threatening-regional-stability"
+          "link": "https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
           "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fighting/article71866234.ece"
-        }
-      ],
-      "source_count": 5,
-      "regions": [
-        "Africa",
-        "Canada",
-        "India",
-        "Middle East",
-        "US"
-      ],
-      "score": 0.4541,
-      "mentions": 6,
-      "diversity": 4
-    },
-    {
-      "rank": 6,
-      "headline": "Germany: 2 dead, several missing after apartment building collapses",
-      "summary": "A residential building has collapsed in Germany, with rescue teams confirming at least two deaths and searching for several missing people in the rubble. Emergency responders are working to access trapped individuals as authorities investigate the cause of the structural failure.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/germany-2-dead-several-missing-after-apartment-building-collapses/a-80303577?maca=en-rss-en-all-1573-xml-mrss"
-        },
-        {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/europe/article/3379526/block-flats-collapses-germany-11-people-missing"
-        },
-        {
-          "name": "The Express Tribune",
-          "link": "https://tribune.com.pk/story/2647814/one-dead-four-injured-after-apartment-building-collapses-in-western-germany"
-        }
-      ],
-      "source_count": 4,
-      "regions": [
-        "Germany",
-        "Hong Kong",
-        "Pakistan",
-        "Southeast Asia"
-      ],
-      "score": 0.3375,
-      "mentions": 4,
-      "diversity": 4
-    },
-    {
-      "rank": 7,
-      "headline": "Building in Istanbul collapses onto highway during demolition",
-      "summary": "An 11-storey building in Istanbul collapsed onto a highway during its planned demolition, disrupting traffic and prompting an immediate emergency response. The incident raises questions about demolition safety protocols and oversight in the city's ongoing urban development projects.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition?traffic_source=rss"
-        },
-        {
-          "name": "Euronews",
-          "link": "https://www.euronews.com/video/2026/12/28/11-storey-building-collapses-onto-busy-istanbul-highway"
-        },
-        {
-          "name": "Africanews",
-          "link": "http://www.africanews.com/2026/12/28/11-storey-building-collapses-onto-busy-istanbul-highway/"
+          "link": "https://www.thehindu.com/news/international/several-dead-as-powerful-storm-hits-east-coast-with-rain-and-snow/article71867329.ece"
         }
       ],
       "source_count": 3,
       "regions": [
-        "Africa",
-        "Europe",
-        "Middle East"
+        "Germany",
+        "India",
+        "UK"
       ],
-      "score": 0.3141,
+      "score": 0.35,
       "mentions": 3,
-      "diversity": 3
+      "diversity": 2
+    },
+    {
+      "rank": 7,
+      "headline": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+      "summary": "Mongolia has installed an 11-year-old boy as the head of its Buddhist church, a ceremonial role that carries significant cultural weight in the nation. China has criticized the enthronement, viewing it as a challenge to Beijing's authority over Tibetan Buddhism and Mongolia's religious affairs.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/an-11-year-old-takes-mongolia-s-highest-buddhist-throne/a-80314543?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "Euronews",
+          "link": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Europe",
+        "Germany",
+        "US"
+      ],
+      "score": 0.35,
+      "mentions": 3,
+      "diversity": 2
     },
     {
       "rank": 8,
-      "headline": "At least 21 dead in crowd crush at rapper's concert in Cameroon",
-      "summary": "A crowd crush at a French rapper's concert in Cameroon kills at least 21 people, with the incident occurring as fans gathered before the performance began. Cameroon's authorities attribute the stampede to poor organization, pointing to inadequate crowd management as the underlying cause.",
+      "headline": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "summary": "Pope Francis has added a Chow Chow puppy named Max to the Vatican household, bringing a new animal companion to his residence. The breed's distinctive lion-like appearance and fluffy coat make it a notable addition to the papal community.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/several-dead-in-crowd-crush-at-rapper-concert-in-cameroon/article71863133.ece"
-        },
-        {
-          "name": "Euronews",
-          "link": "https://www.euronews.com/video/2026/12/28/cameroon-death-toll-rises-to-21-after-crowd-crush-before-french-rap-stars-concert"
-        },
-        {
-          "name": "Sydney Morning Herald",
-          "link": "https://www.smh.com.au/world/africa/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon-authorities-say-20261228-p61oxx.html?ref=rss&utm_medium=rss&utm_source=rss_world"
-        }
-      ],
-      "source_count": 5,
-      "regions": [
-        "Africa",
-        "Australia",
-        "Europe",
-        "India",
-        "Southeast Asia"
-      ],
-      "score": 0.2815,
-      "mentions": 6,
-      "diversity": 5
-    },
-    {
-      "rank": 9,
-      "headline": "Radomir Saicic, from chemistry professor to Serbia's President",
-      "summary": "Radomir Saicic, a chemistry professor backed by Serbia's student movement, wins the presidential election with a decisive majority. His victory reflects significant electoral momentum behind a candidate outside the traditional political establishment.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/radomir-saicic-from-chemistry-professor-to-serbias-president/article71863789.ece"
-        },
-        {
-          "name": "Euronews",
-          "link": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
-        },
-        {
-          "name": "The Globe and Mail",
-          "link": "https://www.theglobeandmail.com/world/article-serbia-election-saicic-victory-student-movement/"
-        }
-      ],
-      "source_count": 8,
-      "regions": [
-        "Africa",
-        "Canada",
-        "Eastern Europe",
-        "Europe",
-        "India",
-        "North Africa",
-        "Southeast Asia",
-        "Ukraine"
-      ],
-      "score": 0.2433,
-      "mentions": 11,
-      "diversity": 6
-    },
-    {
-      "rank": 10,
-      "headline": "6 People Are Injured in Shooting at Sikh Temple in California",
-      "summary": "A shooting at a Sikh temple in California resulted in six people being hospitalized with injuries. Authorities arrested a suspect in connection with the incident at the gurdwara.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html"
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/united-states-canada/article/3379597/shooting-california-sikh-temple-leaves-6-hospitalised"
+          "link": "https://www.scmp.com/news/world/europe/article/3379704/pope-leo-welcomes-new-puppy-lion-mane-max-his-household"
         },
         {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/shooting-at-gurdwara-in-california-one-arrested/article71864024.ece"
+          "name": "The Globe and Mail",
+          "link": "https://www.theglobeandmail.com/world/article-pope-leo-welcomes-new-puppy-into-household/"
         }
       ],
-      "source_count": 5,
+      "source_count": 4,
       "regions": [
+        "Canada",
         "Hong Kong",
-        "India",
-        "Pakistan",
         "Southeast Asia",
-        "US"
+        "UK"
       ],
-      "score": 0.2387,
+      "score": 0.341,
       "mentions": 6,
       "diversity": 4
+    },
+    {
+      "rank": 9,
+      "headline": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
+      "summary": "Iran and Iraq are navigating disagreements over Iraq's efforts to disarm Iran-backed militia groups operating within its borders. Iran has simultaneously increased military support to its militia allies, suggesting it views the Iraqi government's disarmament push as a threat to its regional influence.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss"
+        },
+        {
+          "name": "The Express Tribune",
+          "link": "https://tribune.com.pk/story/2648005/tehran-sees-misunderstandings-with-baghdad-amid-push-to-disarm-armed-groups"
+        },
+        {
+          "name": "The Straits Times",
+          "link": "https://www.straitstimes.com/world/middle-east/iran-boosts-arms-and-cash-to-iraqi-militia-ally-facing-government-pressure"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Middle East",
+        "Pakistan",
+        "Southeast Asia"
+      ],
+      "score": 0.2965,
+      "mentions": 4,
+      "diversity": 3
+    },
+    {
+      "rank": 10,
+      "headline": "Spain's King Felipe asks conservative leader Feijoo to form government",
+      "summary": "Spain's King Felipe has formally asked Alberto Núñez Feijoo, leader of the conservative People's Party, to attempt forming a new government following recent elections. Feijoo now faces the challenge of securing parliamentary support to become prime minister, a process that will test his ability to build coalitions with other parties in the fragmented Spanish legislature.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The Straits Times",
+          "link": "https://www.straitstimes.com/world/europe/spanish-king-nominates-conservative-feijoo-for-premiership-bid"
+        },
+        {
+          "name": "Bangkok Post",
+          "link": "https://www.bangkokpost.com/world/3379662/spanish-king-asks-conservative-leader-to-form-government"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Germany",
+        "Southeast Asia",
+        "Thailand"
+      ],
+      "score": 0.2333,
+      "mentions": 3,
+      "diversity": 2
     }
   ]
 }
