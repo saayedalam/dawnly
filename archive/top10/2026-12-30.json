@@ -1,0 +1,349 @@
+{
+  "published_at": "2026-12-30T22:07:39.482547+00:00",
+  "story_count": 10,
+  "stories": [
+    {
+      "rank": 1,
+      "headline": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "summary": "Ukraine and Russia activate their second 48-hour ceasefire agreement, following an earlier pause in hostilities as negotiations continue over the conflict's future. The temporary halt allows both sides to regroup and assess positions while diplomatic talks proceed.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting"
+        }
+      ],
+      "source_count": 29,
+      "regions": [
+        "Africa",
+        "Asia-Pacific",
+        "Australia",
+        "Canada",
+        "Europe",
+        "Germany",
+        "Global",
+        "Hong Kong",
+        "India",
+        "Indonesia",
+        "Japan",
+        "Mexico",
+        "Middle East",
+        "New Zealand",
+        "North Africa",
+        "Pakistan",
+        "Russia",
+        "South Africa",
+        "South America",
+        "Southeast Asia",
+        "Thailand",
+        "UK",
+        "US",
+        "Ukraine"
+      ],
+      "score": 0.7268,
+      "mentions": 124,
+      "diversity": 10
+    },
+    {
+      "rank": 2,
+      "headline": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "summary": "Snap Inc. will pay up to $500 million to resolve US regulatory claims that its platform inadequately protected minors from predators and enabled excessive use among teenagers. The company commits to implementing platform changes designed to address youth safety and usage concerns as part of the settlement.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/snap-faces-multimillion-dollar-payout-over-youth-addiction-claims/a-80323137?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 8,
+      "regions": [
+        "Canada",
+        "Germany",
+        "Global",
+        "Hong Kong",
+        "Middle East",
+        "South Africa",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.4985,
+      "mentions": 8,
+      "diversity": 7
+    },
+    {
+      "rank": 3,
+      "headline": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "summary": "Francois-Henri Pinault, CEO of Kering (Gucci's parent company), apologized after leaked comments described the brand's highest-spending customers as \"cows to be milked,\" language that surfaced publicly and drew criticism. The incident highlights tensions between luxury brands' reliance on wealthy clientele and the public image risks when internal attitudes about customers become known.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/gucci-apologizes-for-leaked-cow-comments-about-customers/a-80320430?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/8110d108-6e20-4e38-9283-b09c7b2e0463?syn-25a6b1a6=1"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Australia",
+        "Germany",
+        "Hong Kong",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.4584,
+      "mentions": 6,
+      "diversity": 4
+    },
+    {
+      "rank": 4,
+      "headline": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+      "summary": "Israel struck a target in Tripoli on Monday, marking its first attack in Lebanon's northern region since June, with the military claiming it destroyed a weapons shipment bound for Hezbollah. Hezbollah disputed the allegation, suggesting the strike hit a civilian bus instead.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/israel-strikes-northern-lebanon-over-alleged-hezbollah-weapons/a-80322804?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "Middle East Eye",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-denies-arms-bus-hit-israel"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Germany",
+        "Middle East",
+        "Southeast Asia"
+      ],
+      "score": 0.4527,
+      "mentions": 6,
+      "diversity": 3
+    },
+    {
+      "rank": 5,
+      "headline": "Turkey's Russian S-400s out of country, clearing way for US F-35 deal",
+      "summary": "Turkey has removed its Russian S-400 air defense systems from the country, eliminating a major obstacle that prevented the United States from delivering F-35 fighter jets. The move resolves a years-long dispute with Washington, which viewed the Russian weapons as incompatible with NATO systems and a security risk for stealth aircraft technology.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/turkey-s-russian-s-400s-out-of-country-clearing-way-for-us-f-35-deal/a-80318841?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/europe/article/3379831/turkeys-russian-s-400-defence-systems-have-left-country-removing-hurdle-f-35s"
+        }
+      ],
+      "source_count": 7,
+      "regions": [
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Pakistan",
+        "Southeast Asia",
+        "US"
+      ],
+      "score": 0.4195,
+      "mentions": 7,
+      "diversity": 5
+    },
+    {
+      "rank": 6,
+      "headline": "Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'",
+      "summary": "A UK family has received a court sentence after authorities discovered 84 dogs living in extreme neglect within their home, where animals lacked proper food, sanitation, and medical care. The case highlights how hoarding situations can reach crisis levels before intervention, resulting in legal consequences and the need for animal welfare agencies to rehome the surviving dogs.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c9vg2z41vn68o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/europe/article/3379864/uk-family-sentenced-over-84-dogs-kept-filth-and-squalor"
+        },
+        {
+          "name": "The Straits Times",
+          "link": "https://www.straitstimes.com/world/europe/uk-family-sentenced-over-84-dogs-kept-in-filth-and-squalor"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Hong Kong",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.3557,
+      "mentions": 3,
+      "diversity": 3
+    },
+    {
+      "rank": 7,
+      "headline": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+      "summary": "Philomena Lee, an Irish adoption rights advocate whose decades-long search for her son inspired the Oscar-nominated film \"Philomena,\" has died at 93. Her campaign to expose institutional abuses in the adoption system brought international attention to the experiences of Irish mothers and children separated by church-run facilities.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/europe/article/3379861/philomena-lee-irish-mother-whose-search-son-inspired-oscar-nominated-film-dies-93"
+        },
+        {
+          "name": "The Straits Times",
+          "link": "https://www.straitstimes.com/world/europe/irish-adoption-rights-campaigner-philomena-lee-dies-aged-93"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Hong Kong",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.3557,
+      "mentions": 3,
+      "diversity": 3
+    },
+    {
+      "rank": 8,
+      "headline": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
+      "summary": "Sudan's Foreign Minister claims Ethiopia has permitted Sudanese rebel groups to operate from Ethiopian territory, escalating tensions between the neighboring nations during Sudan's ongoing civil conflict. Ethiopia counters that Sudan's military is attempting to draw it into the war, while regional bodies express concern over cross-border violence that has forced thousands to flee border areas.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/article71873456.ece"
+        },
+        {
+          "name": "Africanews",
+          "link": "http://www.africanews.com/2026/12/30/arab-league-unanimously-condemns-ethiopian-aggression-in-sudan/"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "Africa",
+        "India",
+        "Middle East"
+      ],
+      "score": 0.3557,
+      "mentions": 3,
+      "diversity": 3
+    },
+    {
+      "rank": 9,
+      "headline": "Tanker at Saudi refinery hit by projectile: maritime agency",
+      "summary": "A tanker at Saudi Arabia's Jizan refinery sustained damage from a projectile strike, according to maritime authorities monitoring regional shipping. Yemen's Houthi movement has claimed responsibility for attacks on Saudi energy infrastructure, part of an ongoing campaign that has also targeted civilian areas in Yemen.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/tanker-at-saudi-refinery-hit-by-projectile-maritime-agency/article71871453.ece"
+        },
+        {
+          "name": "The Express Tribune",
+          "link": "https://tribune.com.pk/story/2648109/tanker-struck-by-unknown-projectile-at-saudi-arabias-jizan-refinery-ukmto"
+        },
+        {
+          "name": "Middle East Eye",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/one-killed-and-dozens-wounded-houthi-missile-attack-taiz-local"
+        }
+      ],
+      "source_count": 4,
+      "regions": [
+        "India",
+        "Middle East",
+        "Pakistan",
+        "Southeast Asia"
+      ],
+      "score": 0.2763,
+      "mentions": 7,
+      "diversity": 3
+    },
+    {
+      "rank": 10,
+      "headline": "California Storm Threatens Heavy Rain and Flooding Through New Year’s Day",
+      "summary": "A multi-day atmospheric river system brings heavy rainfall and flood risks to California through January 1st, with impacts intensifying across different elevations. Higher elevations face avalanche dangers that have prompted Lake Tahoe resort closures, while lower regions prepare for flash flooding and sustained precipitation.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/california-winter-storm-rainfall-flood-updates-december-30-2026/article71871458.ece"
+        },
+        {
+          "name": "The Straits Times",
+          "link": "https://www.straitstimes.com/world/flash-floods-and-avalanches-possible-as-california-braces-for-multi-day-storm-system-through-new"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "India",
+        "Southeast Asia",
+        "US"
+      ],
+      "score": 0.2446,
+      "mentions": 5,
+      "diversity": 3
+    }
+  ]
+}
