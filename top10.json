@@ -1,11 +1,11 @@
 {
-  "published_at": "2026-12-30T22:07:39.482547+00:00",
+  "published_at": "2026-12-31T17:49:40.711163+00:00",
   "story_count": 10,
   "stories": [
     {
       "rank": 1,
-      "headline": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "summary": "Ukraine and Russia activate their second 48-hour ceasefire agreement, following an earlier pause in hostilities as negotiations continue over the conflict's future. The temporary halt allows both sides to regroup and assess positions while diplomatic talks proceed.",
+      "headline": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "summary": "Russia and Ukraine have exchanged approximately 700 prisoners as part of a New Year ceasefire agreement between the two countries. The swap marks a significant prisoner release during a period of reduced hostilities, though both sides have accused each other of truce violations.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
@@ -16,17 +16,15 @@
         },
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss"
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss"
         },
         {
           "name": "NPR News",
-          "link": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting"
+          "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
         }
       ],
-      "source_count": 29,
+      "source_count": 20,
       "regions": [
-        "Africa",
-        "Asia-Pacific",
         "Australia",
         "Canada",
         "Europe",
@@ -35,14 +33,8 @@
         "Hong Kong",
         "India",
         "Indonesia",
-        "Japan",
-        "Mexico",
         "Middle East",
-        "New Zealand",
-        "North Africa",
-        "Pakistan",
         "Russia",
-        "South Africa",
         "South America",
         "Southeast Asia",
         "Thailand",
@@ -50,299 +42,336 @@
         "US",
         "Ukraine"
       ],
-      "score": 0.7268,
-      "mentions": 124,
-      "diversity": 10
+      "score": 0.8103,
+      "mentions": 59,
+      "diversity": 9
     },
     {
       "rank": 2,
-      "headline": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "summary": "Snap Inc. will pay up to $500 million to resolve US regulatory claims that its platform inadequately protected minors from predators and enabled excessive use among teenagers. The company commits to implementing platform changes designed to address youth safety and usage concerns as part of the settlement.",
+      "headline": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "summary": "Cubans in Havana express frustration with their country's economic hardships while expressing skepticism that US military strikes will improve their situation. The strikes have left residents uncertain about whether confrontation between the two countries will lead to positive change or further instability.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss"
+          "link": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss"
         },
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/snap-faces-multimillion-dollar-payout-over-youth-addiction-claims/a-80323137?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-all-1573-xml-mrss"
         }
       ],
-      "source_count": 8,
+      "source_count": 21,
       "regions": [
+        "Africa",
+        "Asia-Pacific",
+        "Australia",
+        "Brazil",
         "Canada",
         "Germany",
         "Global",
         "Hong Kong",
+        "India",
+        "Indonesia",
         "Middle East",
+        "North Africa",
+        "Pakistan",
         "South Africa",
+        "South America",
         "Southeast Asia",
-        "UK"
+        "UK",
+        "US",
+        "Ukraine"
       ],
-      "score": 0.4985,
-      "mentions": 8,
-      "diversity": 7
+      "score": 0.7592,
+      "mentions": 31,
+      "diversity": 10
     },
     {
       "rank": 3,
-      "headline": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "summary": "Francois-Henri Pinault, CEO of Kering (Gucci's parent company), apologized after leaked comments described the brand's highest-spending customers as \"cows to be milked,\" language that surfaced publicly and drew criticism. The incident highlights tensions between luxury brands' reliance on wealthy clientele and the public image risks when internal attitudes about customers become known.",
+      "headline": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "summary": "Iran's foreign minister signals military readiness in response to reports that the Trump administration is considering significant strikes against Iranian targets. The escalating rhetoric reflects heightened tensions between the two countries, though no imminent military action has been confirmed.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/gucci-apologizes-for-leaked-cow-comments-about-customers/a-80320430?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
-          "name": "Financial Times",
-          "link": "https://www.ft.com/content/8110d108-6e20-4e38-9283-b09c7b2e0463?syn-25a6b1a6=1"
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html"
+        }
+      ],
+      "source_count": 14,
+      "regions": [
+        "Australia",
+        "Canada",
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "North Africa",
+        "Pakistan",
+        "Southeast Asia",
+        "Thailand",
+        "UK",
+        "US"
+      ],
+      "score": 0.6661,
+      "mentions": 21,
+      "diversity": 7
+    },
+    {
+      "rank": 4,
+      "headline": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "summary": "An avalanche has buried a village in Kashmir's Himalayan region, with confirmed deaths reaching at least 31 and dozens more reported missing. Rescue operations are underway as authorities work to locate survivors and assess the full extent of the disaster in the snow-affected area.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+        }
+      ],
+      "source_count": 12,
+      "regions": [
+        "Australia",
+        "Canada",
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "Middle East",
+        "North Africa",
+        "Pakistan",
+        "Thailand",
+        "UK",
+        "US"
+      ],
+      "score": 0.6547,
+      "mentions": 12,
+      "diversity": 7
+    },
+    {
+      "rank": 5,
+      "headline": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "summary": "A New Mexico investigation has documented that a UK woman was trafficked to Jeffrey Epstein's Zorro Ranch property, adding to documented abuses at the site. The report reveals that staff and law enforcement failed to act on observable signs of exploitation, representing significant investigative lapses in the years before Epstein's arrest.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says/article71874348.ece"
         }
       ],
       "source_count": 6,
       "regions": [
         "Australia",
-        "Germany",
-        "Hong Kong",
+        "Canada",
+        "India",
+        "Middle East",
         "Southeast Asia",
         "UK"
       ],
-      "score": 0.4584,
+      "score": 0.5611,
       "mentions": 6,
-      "diversity": 4
+      "diversity": 6
     },
     {
-      "rank": 4,
-      "headline": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
-      "summary": "Israel struck a target in Tripoli on Monday, marking its first attack in Lebanon's northern region since June, with the military claiming it destroyed a weapons shipment bound for Hezbollah. Hezbollah disputed the allegation, suggesting the strike hit a civilian bus instead.",
+      "rank": 6,
+      "headline": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "summary": "A tour bus carrying passengers on a New Year's trip to Georgia skidded off an icy highway in eastern Turkey, killing 23 people and injuring 25 others. The crash occurred during winter weather conditions on a route that connects Turkey to neighboring Georgia.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss"
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/israel-strikes-northern-lebanon-over-alleged-hezbollah-weapons/a-80322804?maca=en-rss-en-all-1573-xml-mrss"
-        },
-        {
-          "name": "Middle East Eye",
-          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-denies-arms-bus-hit-israel"
-        }
-      ],
-      "source_count": 5,
-      "regions": [
-        "Germany",
-        "Middle East",
-        "Southeast Asia"
-      ],
-      "score": 0.4527,
-      "mentions": 6,
-      "diversity": 3
-    },
-    {
-      "rank": 5,
-      "headline": "Turkey's Russian S-400s out of country, clearing way for US F-35 deal",
-      "summary": "Turkey has removed its Russian S-400 air defense systems from the country, eliminating a major obstacle that prevented the United States from delivering F-35 fighter jets. The move resolves a years-long dispute with Washington, which viewed the Russian weapons as incompatible with NATO systems and a security risk for stealth aircraft technology.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "link": "https://www.dw.com/en/turkey-s-russian-s-400s-out-of-country-clearing-way-for-us-f-35-deal/a-80318841?maca=en-rss-en-all-1573-xml-mrss"
+          "link": "https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
           "name": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html"
-        },
-        {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/europe/article/3379831/turkeys-russian-s-400-defence-systems-have-left-country-removing-hurdle-f-35s"
+          "link": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html"
         }
       ],
-      "source_count": 7,
+      "source_count": 9,
       "regions": [
         "Europe",
         "Germany",
         "Hong Kong",
         "India",
-        "Pakistan",
         "Southeast Asia",
+        "Thailand",
+        "UK",
         "US"
       ],
-      "score": 0.4195,
-      "mentions": 7,
+      "score": 0.5499,
+      "mentions": 10,
       "diversity": 5
     },
     {
-      "rank": 6,
-      "headline": "Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'",
-      "summary": "A UK family has received a court sentence after authorities discovered 84 dogs living in extreme neglect within their home, where animals lacked proper food, sanitation, and medical care. The case highlights how hoarding situations can reach crisis levels before intervention, resulting in legal consequences and the need for animal welfare agencies to rehome the surviving dogs.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/c9vg2z41vn68o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/europe/article/3379864/uk-family-sentenced-over-84-dogs-kept-filth-and-squalor"
-        },
-        {
-          "name": "The Straits Times",
-          "link": "https://www.straitstimes.com/world/europe/uk-family-sentenced-over-84-dogs-kept-in-filth-and-squalor"
-        }
-      ],
-      "source_count": 3,
-      "regions": [
-        "Hong Kong",
-        "Southeast Asia",
-        "UK"
-      ],
-      "score": 0.3557,
-      "mentions": 3,
-      "diversity": 3
-    },
-    {
       "rank": 7,
-      "headline": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-      "summary": "Philomena Lee, an Irish adoption rights advocate whose decades-long search for her son inspired the Oscar-nominated film \"Philomena,\" has died at 93. Her campaign to expose institutional abuses in the adoption system brought international attention to the experiences of Irish mothers and children separated by church-run facilities.",
+      "headline": "Trump signs legislation to ban Chinese cars from US market",
+      "summary": "The legislation prohibits Chinese automakers from selling vehicles in the United States through 2042, effectively extending the ban for approximately 15 years beyond the signing date. The measure reflects ongoing tensions over trade policy and domestic automotive industry protection.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "South China Morning Post",
-          "link": "https://www.scmp.com/news/world/europe/article/3379861/philomena-lee-irish-mother-whose-search-son-inspired-oscar-nominated-film-dies-93"
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
-          "name": "The Straits Times",
-          "link": "https://www.straitstimes.com/world/europe/irish-adoption-rights-campaigner-philomena-lee-dies-aged-93"
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/article71875976.ece"
         }
       ],
-      "source_count": 3,
+      "source_count": 5,
       "regions": [
+        "Germany",
         "Hong Kong",
+        "India",
         "Southeast Asia",
         "UK"
       ],
-      "score": 0.3557,
-      "mentions": 3,
-      "diversity": 3
+      "score": 0.5246,
+      "mentions": 7,
+      "diversity": 4
     },
     {
       "rank": 8,
-      "headline": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
-      "summary": "Sudan's Foreign Minister claims Ethiopia has permitted Sudanese rebel groups to operate from Ethiopian territory, escalating tensions between the neighboring nations during Sudan's ongoing civil conflict. Ethiopia counters that Sudan's military is attempting to draw it into the war, while regional bodies express concern over cross-border violence that has forced thousands to flee border areas.",
+      "headline": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
+      "summary": "A man in Hungary killed a 9-year-old Roma girl, with authorities investigating whether racist motivations played a role in the shooting. The incident has drawn attention to tensions between majority populations and Roma communities in Hungary, prompting official calls for restraint as the country responds to the death.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "Al Jazeera English",
-          "link": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss"
         },
         {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/article71873456.ece"
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/hungary-man-shoots-dead-9-year-old-roma-girl/a-80326055?maca=en-rss-en-all-1573-xml-mrss"
         },
         {
-          "name": "Africanews",
-          "link": "http://www.africanews.com/2026/12/30/arab-league-unanimously-condemns-ethiopian-aggression-in-sudan/"
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/europe/article/3379980/man-shoots-dead-girl-9-hungary-shocking-nation"
         }
       ],
-      "source_count": 3,
+      "source_count": 5,
       "regions": [
-        "Africa",
-        "India",
-        "Middle East"
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "Middle East",
+        "Southeast Asia"
       ],
-      "score": 0.3557,
-      "mentions": 3,
-      "diversity": 3
+      "score": 0.485,
+      "mentions": 5,
+      "diversity": 4
     },
     {
       "rank": 9,
-      "headline": "Tanker at Saudi refinery hit by projectile: maritime agency",
-      "summary": "A tanker at Saudi Arabia's Jizan refinery sustained damage from a projectile strike, according to maritime authorities monitoring regional shipping. Yemen's Houthi movement has claimed responsibility for attacks on Saudi energy infrastructure, part of an ongoing campaign that has also targeted civilian areas in Yemen.",
-      "is_grouped": false,
-      "angle_count": 1,
-      "angles": [],
-      "sources": [
-        {
-          "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/tanker-at-saudi-refinery-hit-by-projectile-maritime-agency/article71871453.ece"
-        },
-        {
-          "name": "The Express Tribune",
-          "link": "https://tribune.com.pk/story/2648109/tanker-struck-by-unknown-projectile-at-saudi-arabias-jizan-refinery-ukmto"
-        },
-        {
-          "name": "Middle East Eye",
-          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/one-killed-and-dozens-wounded-houthi-missile-attack-taiz-local"
-        }
-      ],
-      "source_count": 4,
-      "regions": [
-        "India",
-        "Middle East",
-        "Pakistan",
-        "Southeast Asia"
-      ],
-      "score": 0.2763,
-      "mentions": 7,
-      "diversity": 3
-    },
-    {
-      "rank": 10,
-      "headline": "California Storm Threatens Heavy Rain and Flooding Through New Year’s Day",
-      "summary": "A multi-day atmospheric river system brings heavy rainfall and flood risks to California through January 1st, with impacts intensifying across different elevations. Higher elevations face avalanche dangers that have prompted Lake Tahoe resort closures, while lower regions prepare for flash flooding and sustained precipitation.",
+      "headline": "N.S.A. Warns of A.I.’s Threat to Encryption for Messaging, Banking and More",
+      "summary": "The National Security Agency has identified cryptographic algorithms currently protecting messaging, banking, and other sensitive systems that artificial intelligence could eventually break, prompting urgent calls for companies to upgrade their encryption standards. This vulnerability does not pose an immediate threat but reflects growing concern about \"harvest now, decrypt later\" attacks, where adversaries collect encrypted data today to decrypt once quantum computing or advanced AI becomes sufficiently powerful.",
       "is_grouped": false,
       "angle_count": 1,
       "angles": [],
       "sources": [
         {
           "name": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html"
+          "link": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html"
+        },
+        {
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1"
         },
         {
           "name": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/california-winter-storm-rainfall-flood-updates-december-30-2026/article71871458.ece"
+          "link": "https://www.thehindu.com/news/international/after-weeks-of-speculation-nsa-identifies-vulnerablecryptographic-algorithms/article71875218.ece"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Global",
+        "India",
+        "North Africa",
+        "Southeast Asia",
+        "UK",
+        "US"
+      ],
+      "score": 0.3764,
+      "mentions": 7,
+      "diversity": 6
+    },
+    {
+      "rank": 10,
+      "headline": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
+      "summary": "Former Panama president Ricardo Martinelli receives a 10-year prison sentence for money laundering connected to the Odebrecht scandal, which exposed massive corruption across Latin America involving the Brazilian construction firm. The conviction addresses illicit funds that flowed through Panama's financial system during his 2009–2014 presidency.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/ex-panama-president-hit-with-10-year-jail-term-for-money-laundering/article71875121.ece"
         },
         {
           "name": "The Straits Times",
-          "link": "https://www.straitstimes.com/world/flash-floods-and-avalanches-possible-as-california-braces-for-multi-day-storm-system-through-new"
+          "link": "https://www.straitstimes.com/world/panama-sentences-ex-president-martinelli-to-10-years-in-prison-for-odebrecht-case"
         }
       ],
       "source_count": 3,
       "regions": [
         "India",
-        "Southeast Asia",
-        "US"
+        "Middle East",
+        "Southeast Asia"
       ],
-      "score": 0.2446,
-      "mentions": 5,
+      "score": 0.3672,
+      "mentions": 3,
       "diversity": 3
     }
   ]

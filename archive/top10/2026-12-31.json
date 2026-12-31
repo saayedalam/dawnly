@@ -1,0 +1,378 @@
+{
+  "published_at": "2026-12-31T17:49:40.711163+00:00",
+  "story_count": 10,
+  "stories": [
+    {
+      "rank": 1,
+      "headline": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "summary": "Russia and Ukraine have exchanged approximately 700 prisoners as part of a New Year ceasefire agreement between the two countries. The swap marks a significant prisoner release during a period of reduced hostilities, though both sides have accused each other of truce violations.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+        }
+      ],
+      "source_count": 20,
+      "regions": [
+        "Australia",
+        "Canada",
+        "Europe",
+        "Germany",
+        "Global",
+        "Hong Kong",
+        "India",
+        "Indonesia",
+        "Middle East",
+        "Russia",
+        "South America",
+        "Southeast Asia",
+        "Thailand",
+        "UK",
+        "US",
+        "Ukraine"
+      ],
+      "score": 0.8103,
+      "mentions": 59,
+      "diversity": 9
+    },
+    {
+      "rank": 2,
+      "headline": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "summary": "Cubans in Havana express frustration with their country's economic hardships while expressing skepticism that US military strikes will improve their situation. The strikes have left residents uncertain about whether confrontation between the two countries will lead to positive change or further instability.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 21,
+      "regions": [
+        "Africa",
+        "Asia-Pacific",
+        "Australia",
+        "Brazil",
+        "Canada",
+        "Germany",
+        "Global",
+        "Hong Kong",
+        "India",
+        "Indonesia",
+        "Middle East",
+        "North Africa",
+        "Pakistan",
+        "South Africa",
+        "South America",
+        "Southeast Asia",
+        "UK",
+        "US",
+        "Ukraine"
+      ],
+      "score": 0.7592,
+      "mentions": 31,
+      "diversity": 10
+    },
+    {
+      "rank": 3,
+      "headline": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "summary": "Iran's foreign minister signals military readiness in response to reports that the Trump administration is considering significant strikes against Iranian targets. The escalating rhetoric reflects heightened tensions between the two countries, though no imminent military action has been confirmed.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html"
+        }
+      ],
+      "source_count": 14,
+      "regions": [
+        "Australia",
+        "Canada",
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Middle East",
+        "North Africa",
+        "Pakistan",
+        "Southeast Asia",
+        "Thailand",
+        "UK",
+        "US"
+      ],
+      "score": 0.6661,
+      "mentions": 21,
+      "diversity": 7
+    },
+    {
+      "rank": 4,
+      "headline": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "summary": "An avalanche has buried a village in Kashmir's Himalayan region, with confirmed deaths reaching at least 31 and dozens more reported missing. Rescue operations are underway as authorities work to locate survivors and assess the full extent of the disaster in the snow-affected area.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+        }
+      ],
+      "source_count": 12,
+      "regions": [
+        "Australia",
+        "Canada",
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "Middle East",
+        "North Africa",
+        "Pakistan",
+        "Thailand",
+        "UK",
+        "US"
+      ],
+      "score": 0.6547,
+      "mentions": 12,
+      "diversity": 7
+    },
+    {
+      "rank": 5,
+      "headline": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "summary": "A New Mexico investigation has documented that a UK woman was trafficked to Jeffrey Epstein's Zorro Ranch property, adding to documented abuses at the site. The report reveals that staff and law enforcement failed to act on observable signs of exploitation, representing significant investigative lapses in the years before Epstein's arrest.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says/article71874348.ece"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Australia",
+        "Canada",
+        "India",
+        "Middle East",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.5611,
+      "mentions": 6,
+      "diversity": 6
+    },
+    {
+      "rank": 6,
+      "headline": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "summary": "A tour bus carrying passengers on a New Year's trip to Georgia skidded off an icy highway in eastern Turkey, killing 23 people and injuring 25 others. The crash occurred during winter weather conditions on a route that connects Turkey to neighboring Georgia.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html"
+        }
+      ],
+      "source_count": 9,
+      "regions": [
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Southeast Asia",
+        "Thailand",
+        "UK",
+        "US"
+      ],
+      "score": 0.5499,
+      "mentions": 10,
+      "diversity": 5
+    },
+    {
+      "rank": 7,
+      "headline": "Trump signs legislation to ban Chinese cars from US market",
+      "summary": "The legislation prohibits Chinese automakers from selling vehicles in the United States through 2042, effectively extending the ban for approximately 15 years beyond the signing date. The measure reflects ongoing tensions over trade policy and domestic automotive industry protection.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/article71875976.ece"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Germany",
+        "Hong Kong",
+        "India",
+        "Southeast Asia",
+        "UK"
+      ],
+      "score": 0.5246,
+      "mentions": 7,
+      "diversity": 4
+    },
+    {
+      "rank": 8,
+      "headline": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
+      "summary": "A man in Hungary killed a 9-year-old Roma girl, with authorities investigating whether racist motivations played a role in the shooting. The incident has drawn attention to tensions between majority populations and Roma communities in Hungary, prompting official calls for restraint as the country responds to the death.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/hungary-man-shoots-dead-9-year-old-roma-girl/a-80326055?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/europe/article/3379980/man-shoots-dead-girl-9-hungary-shocking-nation"
+        }
+      ],
+      "source_count": 5,
+      "regions": [
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "Middle East",
+        "Southeast Asia"
+      ],
+      "score": 0.485,
+      "mentions": 5,
+      "diversity": 4
+    },
+    {
+      "rank": 9,
+      "headline": "N.S.A. Warns of A.I.’s Threat to Encryption for Messaging, Banking and More",
+      "summary": "The National Security Agency has identified cryptographic algorithms currently protecting messaging, banking, and other sensitive systems that artificial intelligence could eventually break, prompting urgent calls for companies to upgrade their encryption standards. This vulnerability does not pose an immediate threat but reflects growing concern about \"harvest now, decrypt later\" attacks, where adversaries collect encrypted data today to decrypt once quantum computing or advanced AI becomes sufficiently powerful.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html"
+        },
+        {
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/after-weeks-of-speculation-nsa-identifies-vulnerablecryptographic-algorithms/article71875218.ece"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Global",
+        "India",
+        "North Africa",
+        "Southeast Asia",
+        "UK",
+        "US"
+      ],
+      "score": 0.3764,
+      "mentions": 7,
+      "diversity": 6
+    },
+    {
+      "rank": 10,
+      "headline": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
+      "summary": "Former Panama president Ricardo Martinelli receives a 10-year prison sentence for money laundering connected to the Odebrecht scandal, which exposed massive corruption across Latin America involving the Brazilian construction firm. The conviction addresses illicit funds that flowed through Panama's financial system during his 2009–2014 presidency.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/ex-panama-president-hit-with-10-year-jail-term-for-money-laundering/article71875121.ece"
+        },
+        {
+          "name": "The Straits Times",
+          "link": "https://www.straitstimes.com/world/panama-sentences-ex-president-martinelli-to-10-years-in-prison-for-odebrecht-case"
+        }
+      ],
+      "source_count": 3,
+      "regions": [
+        "India",
+        "Middle East",
+        "Southeast Asia"
+      ],
+      "score": 0.3672,
+      "mentions": 3,
+      "diversity": 3
+    }
+  ]
+}
