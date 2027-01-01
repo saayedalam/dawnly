@@ -1,0 +1,381 @@
+{
+  "published_at": "2027-01-01T18:03:56.479130+00:00",
+  "story_count": 10,
+  "stories": [
+    {
+      "rank": 1,
+      "headline": "Cuba navigates geopolitical pressures amid US tensions",
+      "summary": "Cuba and Nicaragua have acquired drone systems from China, according to U.S. intelligence briefings to Congress that assess the aircraft as operationally limited rather than an immediate threat to American security. The disclosure reflects growing military partnerships between Latin American nations and China, while Iran has denied parallel claims about weapons transfers to the region.",
+      "is_grouped": true,
+      "angle_count": 4,
+      "angles": [
+        {
+          "headline": "Cuba and Nicaragua depending on China for drone systems, US intelligence says",
+          "summary": "Cuba and Nicaragua have acquired drone systems from China, according to U.S. intelligence briefings to Congress that assess the aircraft as operationally limited rather than an immediate threat to American security. The disclosure reflects growing military partnerships between Latin American nations and China, while Iran has denied parallel claims about weapons transfers to the region."
+        },
+        {
+          "headline": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+          "summary": "Raúl Castro states that Cuba will surmount its current difficulties in his first public remarks since a U.S. military action. Trump suggests the Castro family could depart Cuba, though Castro's comments indicate the government plans to remain and address the challenges ahead."
+        },
+        {
+          "headline": "Watch: BBC reports from inside Havana shipyard targeted by US strikes",
+          "summary": "The BBC has gained access to document damage at a Havana shipyard following recent U.S. military strikes on the Cuban facility. Cuba is simultaneously increasing military presence in Havana while signaling openness to diplomatic discussions, even as Trump indicates he has not excluded the possibility of military intervention."
+        }
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says"
+        },
+        {
+          "name": "The Globe and Mail",
+          "link": "https://www.theglobeandmail.com/world/article-intel-agencies-brief-us-congress-cuba-drone-program/"
+        },
+        {
+          "name": "Africanews",
+          "link": "http://www.africanews.com/2027/01/01/iran-denies-sending-weapons-to-cuba-following-us-claim/"
+        }
+      ],
+      "source_count": 16,
+      "regions": [
+        "Africa",
+        "Australia",
+        "Brazil",
+        "Canada",
+        "Europe",
+        "Global",
+        "Hong Kong",
+        "India",
+        "Indonesia",
+        "Middle East",
+        "North Africa",
+        "Southeast Asia",
+        "UK",
+        "Ukraine"
+      ],
+      "score": 0.4513,
+      "mentions": 21,
+      "diversity": 14
+    },
+    {
+      "rank": 2,
+      "headline": "In pictures: World rings in new year with spectacular celebrations",
+      "summary": "Communities across the globe marked the transition to 2027 with fireworks, concerts, and public gatherings in major cities and towns. The celebrations reflected a mix of festive tradition and collective hopes for peace and positive change in the year ahead.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/new-year-s-eve-how-the-world-ushered-in-2027/live-80324032?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 9,
+      "regions": [
+        "Africa",
+        "Australia",
+        "Europe",
+        "Germany",
+        "India",
+        "Southeast Asia",
+        "UK",
+        "US",
+        "Ukraine"
+      ],
+      "score": 0.8642,
+      "mentions": 14,
+      "diversity": 6
+    },
+    {
+      "rank": 3,
+      "headline": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
+      "summary": "Russian strikes killed six people in Ukraine on New Year's Day despite both nations agreeing to a temporary ceasefire, according to Kyiv's account. The attack illustrates the pattern of hostilities continuing during agreed pauses, with both sides regularly accusing each other of violations.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations/article71879908.ece"
+        }
+      ],
+      "source_count": 7,
+      "regions": [
+        "Canada",
+        "Europe",
+        "India",
+        "Middle East",
+        "Southeast Asia",
+        "UK",
+        "Ukraine"
+      ],
+      "score": 0.835,
+      "mentions": 20,
+      "diversity": 5
+    },
+    {
+      "rank": 4,
+      "headline": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "summary": "Villagers in Kashmir have been conducting rescue efforts for days following multiple avalanches that have killed at least 72 people across the region. The death toll includes entire families, with search operations continuing to locate survivors and recover those still missing beneath the snow.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/india-news-race-to-find-dozens-missing-under-snow-in-kashmir/live-80329519?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 11,
+      "regions": [
+        "Europe",
+        "Germany",
+        "Hong Kong",
+        "Indonesia",
+        "Middle East",
+        "North Africa",
+        "Pakistan",
+        "Thailand",
+        "UK",
+        "US"
+      ],
+      "score": 0.7487,
+      "mentions": 13,
+      "diversity": 6
+    },
+    {
+      "rank": 5,
+      "headline": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "summary": "Israeli military strikes across Gaza on a single day result in at least 18 Palestinian deaths, according to local medical personnel and eyewitnesses at the scene. The casualty toll marks the highest reported daily death count since Gadi Eisenkot took command of Israeli military operations.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 9,
+      "regions": [
+        "Canada",
+        "Germany",
+        "India",
+        "Middle East",
+        "Pakistan",
+        "Southeast Asia",
+        "UK",
+        "US"
+      ],
+      "score": 0.7447,
+      "mentions": 11,
+      "diversity": 5
+    },
+    {
+      "rank": 6,
+      "headline": "Pope Leo warns against ‘worship of power’ in New Year address",
+      "summary": "Pope Leo frames the world's current crises as rooted in a dangerous prioritization of power over spiritual values in his New Year address. He calls for peace and renewed faith as antidotes to this dynamic, while specifically highlighting violence against Christians in Mozambique as an urgent case requiring protection and justice.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss"
+        },
+        {
+          "name": "NPR News",
+          "link": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/pope-leo-calls-for-peace-and-salvation-in-new-year-s-message/a-80332013?maca=en-rss-en-all-1573-xml-mrss"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Africa",
+        "Germany",
+        "Middle East",
+        "Southeast Asia",
+        "Thailand",
+        "US"
+      ],
+      "score": 0.7313,
+      "mentions": 7,
+      "diversity": 5
+    },
+    {
+      "rank": 7,
+      "headline": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+      "summary": "Trump has increased tariffs on Canadian automobiles from 25% to 35%, intensifying trade tensions between the two countries and affecting a sector already strained by previous trade disputes. The move directly impacts Canadian auto manufacturers and suppliers, as well as US consumers who may face higher vehicle prices.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html"
+        }
+      ],
+      "source_count": 7,
+      "regions": [
+        "Canada",
+        "Germany",
+        "India",
+        "Middle East",
+        "Southeast Asia",
+        "US",
+        "Ukraine"
+      ],
+      "score": 0.666,
+      "mentions": 8,
+      "diversity": 5
+    },
+    {
+      "rank": 8,
+      "headline": "Lifelong smoking ban for under-18s starts in UK",
+      "summary": "The UK begins enforcing a law that prevents anyone born on or after January 1, 2009 from legally purchasing cigarettes for the rest of their lives, making Britain the first European nation to implement such a generational ban. The measure aims to create a smoke-free population by gradually raising the legal purchasing age rather than imposing an outright ban on all tobacco sales.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "South China Morning Post",
+          "link": "https://www.scmp.com/news/world/europe/article/3380019/beginning-end-smoking-uks-new-cigarette-ban-takes-effect"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation/article71878935.ece"
+        }
+      ],
+      "source_count": 7,
+      "regions": [
+        "Canada",
+        "Hong Kong",
+        "India",
+        "Indonesia",
+        "Southeast Asia",
+        "Thailand",
+        "UK"
+      ],
+      "score": 0.546,
+      "mentions": 8,
+      "diversity": 5
+    },
+    {
+      "rank": 9,
+      "headline": "Trump says ‘nothing imminent’ on Iran",
+      "summary": "Trump states that military action against Iran is not immediately planned, amid recent unexplained explosions at Iranian sites and tensions over nuclear and regional policy. Iran has indicated openness to diplomatic talks even as the U.S. maintains pressure through military positioning and rhetoric.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "Financial Times",
+          "link": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800"
+        },
+        {
+          "name": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/trump-says-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/article71878970.ece"
+        },
+        {
+          "name": "Euronews",
+          "link": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving"
+        }
+      ],
+      "source_count": 8,
+      "regions": [
+        "Australia",
+        "Europe",
+        "India",
+        "Middle East",
+        "North Africa",
+        "Southeast Asia",
+        "UK",
+        "Ukraine"
+      ],
+      "score": 0.5346,
+      "mentions": 10,
+      "diversity": 5
+    },
+    {
+      "rank": 10,
+      "headline": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "summary": "A Swiss ski resort community marks one year since a nightclub fire in Crans-Montana killed 41 people, gathering to remember the victims and acknowledge the ongoing recovery process. Survivors and families describe their healing as incremental progress, emphasizing resilience in the face of loss.",
+      "is_grouped": false,
+      "angle_count": 1,
+      "angles": [],
+      "sources": [
+        {
+          "name": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "link": "https://www.dw.com/en/switzerland-remembers-crans-montana-bar-fire-victims-1-year-on/a-80330454?maca=en-rss-en-all-1573-xml-mrss"
+        },
+        {
+          "name": "Euronews",
+          "link": "https://www.euronews.com/video/2027/01/01/switzerland-remembers-41-victims-of-crans-montana-bar-fire"
+        }
+      ],
+      "source_count": 6,
+      "regions": [
+        "Canada",
+        "Europe",
+        "Germany",
+        "Southeast Asia",
+        "Thailand",
+        "UK"
+      ],
+      "score": 0.5113,
+      "mentions": 7,
+      "diversity": 3
+    }
+  ]
+}
